@@ -1,0 +1,68 @@
+filters:
+  and:
+    - 'type == "prayerbook"'
+    - 'order'
+
+formulas:
+  checked: 'if(hebrew_checked, "✓ " + date(hebrew_checked).format("D MMM YYYY"), "to check")'
+
+properties:
+  note.part:
+    displayName: Part
+  note.status:
+    displayName: Status
+  note.hebrew_source:
+    displayName: "Hebrew source"
+  note.english:
+    displayName: English
+  note.has_short_form:
+    displayName: "Short form ◆"
+  note.status_note:
+    displayName: Notes
+  formula.checked:
+    displayName: "Hebrew checked"
+
+views:
+  - type: table
+    name: "All texts"
+    sort:
+      - property: order
+        direction: ASC
+    order:
+      - file.name
+      - part
+      - status
+      - formula.checked
+      - hebrew_source
+      - english
+      - has_short_form
+      - status_note
+    summaries:
+      hebrew_checked: Filled
+
+  - type: table
+    name: "Hebrew to check"
+    filters:
+      and:
+        - '!hebrew_checked'
+    sort:
+      - property: order
+        direction: ASC
+    order:
+      - file.name
+      - hebrew_source
+      - status_note
+
+  - type: table
+    name: "By part"
+    groupBy:
+      property: part
+      direction: ASC
+    sort:
+      - property: order
+        direction: ASC
+    order:
+      - file.name
+      - status
+      - formula.checked
+      - has_short_form

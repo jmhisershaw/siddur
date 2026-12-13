@@ -1,0 +1,39 @@
+.siddur-today{--st-lit:#6b3fa0;padding:0 0 40px!important;font-size:16px;line-height:1.5}
+.siddur-today .st-band{background:#18233f;color:#f3f5fb;padding:14px 16px 16px;border-bottom:6px solid var(--st-lit)}
+.siddur-today .st-nav{display:flex;gap:8px;margin-bottom:10px}
+.siddur-today .st-nav button{min-height:40px;min-width:48px;border-radius:10px;background:#ffffff1f;color:#f3f5fb;border:1px solid #ffffff40;box-shadow:none}
+.siddur-today .st-title{font-size:24px;font-weight:700;line-height:1.15}
+.siddur-today .st-heb{font-size:26px;margin:6px 0 2px;text-align:right;font-family:"SBL BibLit","Frank Ruhl Libre","Times New Roman",serif}
+.siddur-today .st-meta{color:#c9cfe2;font-size:14px}
+.siddur-today .st-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.siddur-today .st-chips span{background:#ffffff1c;border-radius:999px;padding:3px 10px;font-size:13px}
+.siddur-today .st-alert{margin:12px 16px 0;padding:10px 12px;border-left:5px solid #c4452c;background:var(--background-secondary);border-radius:8px}
+.siddur-today .st-alert.c{border-left-color:var(--st-lit)}
+.siddur-today .st-key{margin:12px 16px;color:var(--text-muted);font-size:13px}
+.siddur-today .add{color:#1f8a63}.siddur-today .omit{color:#c4452c}.siddur-today .swap{color:var(--st-lit)}
+.siddur-today .st-hour{margin:12px 16px;border:1px solid var(--background-modifier-border);border-radius:12px;overflow:hidden}
+.siddur-today .st-hour.cur{border-color:var(--st-lit);box-shadow:0 0 0 2px var(--st-lit)}
+.siddur-today .st-top{background:var(--background-secondary);padding:10px 14px}
+.siddur-today .st-h2{font-size:20px;font-weight:700}
+.siddur-today .st-sub,.siddur-today .st-win{font-size:13px;color:var(--text-muted)}
+.siddur-today .st-win b{color:var(--text-normal)}
+.siddur-today ol.st-items{list-style:none;margin:0;padding:0}
+.siddur-today ol.st-items li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:6px;padding:8px 14px;border-top:1px solid var(--background-modifier-border)}
+.siddur-today ol.st-items li:first-child{border-top:0}
+.siddur-today .mk{font-weight:700;text-align:center}
+.siddur-today li.add .mk{color:#1f8a63}.siddur-today li.omit .mk{color:#c4452c}.siddur-today li.swap .mk{color:var(--st-lit)}
+.siddur-today li.add .tx{font-weight:600}.siddur-today li.opt .tx{color:var(--text-muted)}
+.siddur-today .src{display:block;font-size:13px}
+.siddur-today a.st-link{color:var(--text-accent);text-decoration:underline;cursor:pointer}
+.siddur-today .st-card{margin:12px 16px;border:1px solid var(--background-modifier-border);border-radius:12px;padding:12px 14px}
+.siddur-today .st-h3{font-size:18px;font-weight:700;margin-bottom:6px}
+.siddur-today .st-card ul{margin:0;padding-left:18px}
+.siddur-today .st-times{width:100%;border-collapse:collapse}
+.siddur-today .st-times td{padding:4px 0;border-top:1px solid var(--background-modifier-border)}
+.siddur-today .st-times td:last-child{text-align:right;font-weight:600}
+.siddur-today .st-up{display:grid;grid-template-columns:90px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--background-modifier-border)}
+.siddur-today .st-d{font-size:13px;color:var(--text-muted)}
+.siddur-today .st-tag{display:inline-block;margin-right:8px}
+.siddur-today .st-tag.j::before{content:"✡ ";color:#2d5fb5}
+.siddur-today .st-tag.c::before{content:"✝ ";color:var(--st-lit)}
+.siddur-today .st-tag.f{font-weight:600}
