@@ -74,6 +74,10 @@ status_note: "draft – check Hebrew against siddur"
 
 > Notice v. 9, "But you, LORD, are on high for ever," at the centre of the psalm, and the divine name seven times. On its structure and its Sabbath setting, see Sarna (1962), Friedmann (2020) and Tucker (2019) in Zotero.
 
+> [!music]- Sung: Psalm 92 (Vulgate 91), Bonum est (Latin, tone 8G)
+> ![[ps-091-bonum-est.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+
 ### 3. Shalom Aleichem
 | עברית | English |
 | --- | --- |

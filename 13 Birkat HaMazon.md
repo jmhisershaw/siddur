@@ -27,6 +27,10 @@ status_note: "draft – from Sefaria"
 | הַזֹּרְעִים בְּדִמְעָה בְּרִנָּה יִקְצֹרוּ׃<br>*Hazorim bedimah berinah yiktzoru.* | <sup>5</sup> Those who sow in tears will reap with songs of joy. |
 | הָלוֹךְ יֵלֵךְ וּבָכֹה נֹשֵׂא מֶשֶׁךְ־הַזָּרַע בֹּא־יָבוֹא בְרִנָּה נֹשֵׂא אֲלֻמֹּתָיו׃<br>*Haloch yelech uvacho nose meshech-hazara bo-yavo verinah nose alumotav.* | <sup>6</sup> He who goes out weeping, bearing the seed for sowing, will come home with songs of joy, carrying his sheaves. |
 
+> [!music]- Sung: Psalm 126 (Vulgate 125), In convertendo (Latin, tone 8G)
+> ![[ps-125-in-convertendo.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+
 ### On weekdays: Psalm 137
 | עברית | English |
 | --- | --- |
@@ -41,6 +45,10 @@ status_note: "draft – from Sefaria"
 | אַשְׁרֵי שֶׁיֹּאחֵז וְנִפֵּץ אֶת־עֹלָלַיִךְ אֶל־הַסָּלַע׃<br>*Ashrei sheyochez venipetz et-olalayich el-hasala.* | <sup>9</sup> Happy the one who seizes your little ones and dashes them against the rock. |
 
 > The weekday psalm remembers Jerusalem at every meal. Its last verses are a cry of the wounded, not a model to follow; the Church's Liturgy of the Hours leaves out such cursing verses. You may end at verse 6.
+
+> [!music]- Sung: Psalm 137 (Vulgate 136), Super flumina (Latin, tone 8G)
+> ![[ps-136-super-flumina.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
 
 ## Zimun – the invitation *(when three or more have eaten)*
 | עברית | English |

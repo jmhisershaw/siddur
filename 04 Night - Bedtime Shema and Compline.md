@@ -85,6 +85,14 @@ hebrew_checked:
 | שְׂאוּ־יְדֵכֶם קֹדֶשׁ וּבָרֲכוּ אֶת־יְהוָה׃<br>*Se'u-yedechem kodesh uvarachu et-Adonai.* | Lift up your hands to the holy place, and bless the LORD. |
 | יְבָרֶכְךָ יְהוָה מִצִּיּוֹן עֹשֵׂה שָׁמַיִם וָאָרֶץ׃<br>*Yevarechcha Adonai mitzion oseh shamayim va'aretz.* | May the LORD bless you from Zion, the maker of heaven and earth. (Ps 134) |
 
+> [!music]- Sung: Psalm 4:9–10, In pace in idipsum (Latin, tone 8G)
+> ![[ps-004-in-pace.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+
+> [!music]- Sung: Psalm 134 (Vulgate 133), Ecce nunc (Latin, tone 8G)
+> ![[ps-133-ecce-nunc.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+
 ### Every night: Psalm 91 ◆
 *Prayed in the bedtime Shema and at Sunday Compline. ◆ Short form: verses 1–2 and 11.*
 
@@ -108,6 +116,10 @@ hebrew_checked:
 | אֹרֶךְ יָמִים אַשְׂבִּיעֵהוּ וְאַרְאֵהוּ בִּישׁוּעָתִי׃<br>*Orech yamim asbi'ehu ve'arehu bishu'ati.* | With length of days I will satisfy him and show him my salvation." |
 
 > **Second Temple note.** At Qumran, 11QApocryphal Psalms (11Q11) closes a collection of apotropaic songs with Ps 91, read as protection against demons. The bedtime Shema and Compline keep that same use. Ps 91:11–12 is the verse the tempter quotes in Matt 4:6 and Luke 4:10–11.
+
+> [!music]- Sung: Psalm 91 (Vulgate 90), Qui habitat (Latin, tone 8G)
+> ![[ps-090-qui-habitat.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
 
 ---
 
@@ -140,6 +152,10 @@ See [[08 The Shema and Its Blessings#Hashkiveinu – Lay us down in peace]].
 — כָּבוֹד לָאָב וְלַבֵּן וּלְרוּחַ הַקֹּדֶשׁ. *Glory to the Father, and to the Son, and to the Holy Spirit.*
 — Into your hands, Lord, I commend my spirit.
 
+> [!music]- Sung: In manus tuas (chant, mode 6)
+> ![[in-manus-tuas.png]]
+> *Score:* Liber Usualis (1961), p. 269, via GregoBase.
+
 ## 7. Nunc Dimittis – Song of Simeon (Luke 2:29–32) ◆
 *Antiphon:* Save us, Lord, while we are awake; protect us while we sleep; that we may keep watch with Christ and rest with him in peace.
 *(Salva nos, Domine, vigilantes, custodi nos dormientes, ut vigilemus cum Christo et requiescamus in pace.)*
@@ -159,6 +175,10 @@ and the glory of your people Israel.
 *Antiphon repeated.*
 
 > An old Jew holding a child in the Temple, praying to be let go in peace: a fitting prayer for a father at bedtime.
+
+> [!music]- Sung: Salva nos and Nunc dimittis (Latin, mode 3, tone 3a)
+> ![[nunc-dimittis-3a.png]]
+> *Score:* Antiphon: Liber Usualis (1961), p. 271, via GregoBase; canticle: Latin Vulgate text, pointed (jgabc, public domain), in tone 3a. Repeat the antiphon after the Gloria Patri. [Sung recording](https://www.gregorian-chant-hymns.com/hymns-2/salve-nos-and-nunc-dimittis.html)
 
 ## 8. Concluding prayer ◆
 *Visita, quaesumus (traditional Compline prayer):*
@@ -199,6 +219,11 @@ Eia ergo, advocata nostra, illos tuos misericordes oculos ad nos converte.
 Et Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende.
 O clemens, O pia, O dulcis Virgo Maria.
 
+> [!music]- Sung: Salve Regina (simple tone, mode 5)
+> ![[salve-regina-simple.png]]
+> *Score:* Liber Usualis (1961), p. 279, via GregoBase. [Sung recording](https://www.gregorian-chant-hymns.com/hymns-2/salve-regina-simple.html)
+
+
 *Hail, holy Queen, mother of mercy, our life, our sweetness and our hope. To you we cry, the exiled children of Eve; to you we send up our sighs, mourning and weeping in this valley of tears. Turn then, our advocate, your eyes of mercy toward us, and after this exile show us Jesus, the blessed fruit of your womb. O clement, O loving, O sweet Virgin Mary.*
 
 **In Hebrew** *(the Saint James Vicariate's Hebrew Rosary; my English from the Hebrew)*
@@ -223,6 +248,11 @@ Alma Redemptoris Mater, quae pervia caeli porta manes, et stella maris,
 succurre cadenti, surgere qui curat, populo:
 tu quae genuisti, natura mirante, tuum sanctum Genitorem,
 Virgo prius ac posterius, Gabrielis ab ore sumens illud Ave, peccatorum miserere.
+
+> [!music]- Sung: Alma Redemptoris Mater (simple tone, mode 5)
+> ![[alma-redemptoris-simple.png]]
+> *Score:* Liber Usualis (1961), p. 277, via GregoBase. [Sung recording](https://www.gregorian-chant-hymns.com/hymns-2/alma-redemptoris-mater.html)
+
 
 *Loving Mother of the Redeemer, open gate of heaven and star of the sea, help your fallen people who strive to rise. You who, while nature marvelled, gave birth to your holy Creator, virgin before and after, who received Gabriel's Ave: have mercy on sinners.*
 

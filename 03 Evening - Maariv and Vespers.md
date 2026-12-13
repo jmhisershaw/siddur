@@ -54,6 +54,10 @@ therefore the whole world glorifies you.
 
 > Ps 141 has been the Church's evening psalm since at least the 4th century (Chrysostom), and it names the Temple's *minchat erev*.
 
+> [!music]- Sung: Psalm 141 (Vulgate 140), Domine clamavi (Latin, tone 8c)
+> ![[ps-140-domine-clamavi.png]]
+> *Score:* Antiphon Domine clamavi: Liber Usualis (1961), p. 303, via GregoBase; Latin Vulgate text, pointed (jgabc, public domain); tone 8c to match the antiphon.
+
 ## 3. Evening psalm
 - **Full:** the Vespers psalms for the day (Universalis).
 - ◆ **Short:** Psalm 121 (below), or Psalm 134 (see [[04 Night - Bedtime Shema and Compline]]).
@@ -69,6 +73,10 @@ therefore the whole world glorifies you.
 | יוֹמָם הַשֶּׁמֶשׁ לֹא־יַכֶּכָּה וְיָרֵחַ בַּלָּיְלָה׃<br>*Yomam hashemesh lo-yakekah veyareach balaylah.* | The sun shall not strike you by day, nor the moon by night. |
 | יְהוָה יִשְׁמָרְךָ מִכָּל־רָע יִשְׁמֹר אֶת־נַפְשֶׁךָ׃<br>*Adonai yishmarcha mikol-ra yishmor et-nafshecha.* | The LORD will guard you from all evil; he will guard your life. |
 | יְהוָה יִשְׁמָר־צֵאתְךָ וּבוֹאֶךָ מֵעַתָּה וְעַד־עוֹלָם׃<br>*Adonai yishmar-tzetcha uvo'echa me'atah ve'ad-olam.* | The LORD will guard your going out and your coming in, from now and for ever. |
+
+> [!music]- Sung: Psalm 121 (Vulgate 120), Levavi oculos (Latin, tone 8G)
+> ![[ps-120-levavi.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
 
 ---
 
@@ -116,6 +124,10 @@ as he spoke to our fathers, to Abraham and to his seed for ever.
 
 > A place where your devotion and your husband's meet: Mary as a daughter of Israel, singing Israel's hope.
 
+> [!music]- Sung: Magnificat (Latin, solemn tone 8G)
+> ![[magnificat-8G.png]]
+> *Score:* Antiphonale Monasticum (1934), p. 1221, via GregoBase.
+
 ## 7-b. Spiritual communion (optional)
 *On days without Mass, or before reception, when you cannot yet receive.* *Hebrew: Saint James Vicariate Mass texts, with יְהוָה where the Vicariate prints ה׳. English: my translation of the Hebrew.*
 
@@ -162,6 +174,10 @@ Let us pray to God, who remembers his covenant for ever:
 | --- | --- |
 | לְמַעַן יֵשׁוּעַ רַבֵּנוּ, בִּזְכוּת וּזְכֻיּוֹת שֶׁלּוֹ,<br>*Lema'an Yeshua rabenu, bizchut uzchuyot shelo,* | For the sake of Yeshua our Master, by his merit and his virtues, |
 | יִהְיוּ לְרָצוֹן אִמְרֵי־פִי וְהֶגְיוֹן לִבִּי לְפָנֶיךָ יְהוָה צוּרִי וְגֹאֲלִי.<br>*Yihyu leratzon imrei-fi vehegyon libi lefanecha Adonai tzuri vego'ali.* | may the words of my mouth and the meditation of my heart be acceptable before you, O LORD, my rock and my redeemer. |
+
+> [!music]- Sung: Pater noster (Latin, Office tone)
+> ![[pater-noster.png]]
+> *Score:* Antiphonale Monasticum (1934), p. 1236, via GregoBase.
 
 ## 10. Concluding prayer ◆
 *Collect of the day, or:*

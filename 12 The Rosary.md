@@ -41,6 +41,10 @@ hebrew_checked:
 
 *The Vicariate's Mass text, as in the hours; in the Rosary the doxology is not added. The Vicariate's printed Rosary has the variant forms שִׁמְךָ, מַלְכוּתְךָ, נִיסָּיוֹן.*
 
+> [!music]- Sung: Pater noster (Latin, Office tone)
+> ![[pater-noster.png]]
+> *Score:* Antiphonale Monasticum (1934), p. 1236, via GregoBase.
+
 ### Hail Mary – שִׂמְחִי מִרְיָם
 | עברית | English |
 | --- | --- |
@@ -52,6 +56,10 @@ hebrew_checked:
 > *Hebrew for the Hail Mary and Glory Be: the Saint James Vicariate's Hebrew Rosary (screens from their video, shared by Aaron, 13 Dec 2026), with ה׳ written יְהוָה. The Vicariate's Hail Mary opens* שִׂמְחִי מִרְיָם, *"Rejoice, Mary": Gabriel's χαῖρε (Luke 1:28) heard as the prophets' call to Daughter Zion,* שִׂמְחִי וְעָלְזִי בְּכָל־לֵב בַּת יְרוּשָׁלִָם *(Zeph 3:14; cf. Zech 9:9). Mary greeted as Zion herself (compare Ratzinger, Daughter Zion). The other common Hebrew form,* שָׁלוֹם לָךְ מִרְיָם, *is the one on the Katnut d'Katnut blog.*
 >
 > The first half is Scripture: Gabriel's greeting (Luke 1:28) and Elisabeth's blessing (Luke 1:42). Compare Elisabeth's words with Deborah's blessing of Jael, "most blessed of women" (Judg 5:24), and Uzziah's of Judith (Jdt 13:18).
+
+> [!music]- Sung: Ave Maria (Latin, mode 1)
+> ![[ave-maria.png]]
+> *Score:* Liber Usualis (1961), p. 1861, via GregoBase. [Sung recording](https://www.gregorian-chant-hymns.com/hymns-2/ave-maria.html)
 
 ### Glory Be
 | עברית | English |

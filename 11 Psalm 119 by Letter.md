@@ -27,6 +27,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>7</sup> אוֹדְךָ בְּיֹשֶׁר לֵבָב בְּלָמְדִי מִשְׁפְּטֵי צִדְקֶךָ׃<br>*Odcha beyosher levav belamdi mishpetei tzidkecha.* | I will praise You with a sincere heart as I learn Your just rules. |
 | <sup>8</sup> אֶת־חֻקֶּיךָ אֶשְׁמֹר אַל־תַּעַזְבֵנִי עַד־מְאֹד׃<br>*Et-chukecha eshmor al-ta'azveni ad-me'od.* | I will keep Your laws; do not utterly forsake me. |
 
+> [!music]- Sung: א Aleph (Latin, tone 2D)
+> ![[ps-118-01-aleph.png]]
+> *Score:* Vulgate Psalm 118:1–8, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
+
 ## ב Bet (vv. 9–16)
 
 | עברית | English |
@@ -39,6 +43,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>14</sup> בְּדֶרֶךְ עֵדְוֹתֶיךָ שַׂשְׂתִּי כְּעַל כָּל־הוֹן׃<br>*Bederech edvotecha sasti ke'al kol-hon.* | I rejoice over the way of Your decrees as over all riches. |
 | <sup>15</sup> בְּפִקֻּדֶיךָ אָשִׂיחָה וְאַבִּיטָה אֹרְחֹתֶיךָ׃<br>*Befikudecha asichah ve'abitah orchotecha.* | I study Your precepts; I regard Your ways; |
 | <sup>16</sup> בְּחֻקֹּתֶיךָ אֶשְׁתַּעֲשָׁע לֹא אֶשְׁכַּח דְּבָרֶךָ׃<br>*Bechukotecha eshta'asha lo eshkach devarecha.* | I take delight in Your laws; I will not neglect Your word. |
+
+> [!music]- Sung: ב Bet (Latin, tone 2D)
+> ![[ps-118-02-beth.png]]
+> *Score:* Vulgate Psalm 118:9–16, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
 
 ## ג Gimel (vv. 17–24)
 
@@ -53,6 +61,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>23</sup> גַּם יָשְׁבוּ שָׂרִים בִּי נִדְבָּרוּ עַבְדְּךָ יָשִׂיחַ בְּחֻקֶּיךָ׃<br>*Gam yashvu sarim bi nidbaru avdecha yasiach bechukecha.* | Though princes meet and speak against me, Your servant studies Your laws. |
 | <sup>24</sup> גַּם־עֵדֹתֶיךָ שַׁעֲשֻׁעָי אַנְשֵׁי עֲצָתִי׃<br>*Gam-edotecha sha'ashu'ai anshei atzati.* | For Your decrees are my delight, my intimate companions. |
 
+> [!music]- Sung: ג Gimel (Latin, tone 2D)
+> ![[ps-118-03-gimel.png]]
+> *Score:* Vulgate Psalm 118:17–24, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
+
 ## ד Dalet (vv. 25–32)
 
 | עברית | English |
@@ -65,6 +77,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>30</sup> דֶּרֶךְ־אֱמוּנָה בָחָרְתִּי מִשְׁפָּטֶיךָ שִׁוִּיתִי׃<br>*Derech-emunah vacharti mishpatecha shiviti.* | I have chosen the way of faithfulness; I have set Your rules before me. |
 | <sup>31</sup> דָּבַקְתִּי בְעֵדְוֹתֶיךָ יְהוָה אַל־תְּבִישֵׁנִי׃<br>*Davakti ve'edvotecha Adonai al-tevisheni.* | I cling to Your decrees; O LORD, do not put me to shame. |
 | <sup>32</sup> דֶּרֶךְ־מִצְוֹתֶיךָ אָרוּץ כִּי תַרְחִיב לִבִּי׃<br>*Derech-mitzvotecha arutz ki tarchiv libi.* | I eagerly pursue Your commandments, for You broaden my understanding. |
+
+> [!music]- Sung: ד Dalet (Latin, tone 2D)
+> ![[ps-118-04-daleth.png]]
+> *Score:* Vulgate Psalm 118:25–32, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
 
 ## ה He (vv. 33–40)
 
@@ -79,6 +95,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>39</sup> הַעֲבֵר חֶרְפָּתִי אֲשֶׁר יָגֹרְתִּי כִּי מִשְׁפָּטֶיךָ טוֹבִים׃<br>*Ha'aver cherpati asher yagorti ki mishpatecha tovim.* | Remove the taunt that I dread, for Your rules are good. |
 | <sup>40</sup> הִנֵּה תָּאַבְתִּי לְפִקֻּדֶיךָ בְּצִדְקָתְךָ חַיֵּנִי׃<br>*Hineh ta'avti lefikudecha betzidkatcha chayeni.* | See, I have longed for Your precepts; by Your righteousness preserve me. |
 
+> [!music]- Sung: ה He (Latin, tone 2D)
+> ![[ps-118-05-he.png]]
+> *Score:* Vulgate Psalm 118:33–40, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
+
 ## ו Vav (vv. 41–48)
 
 | עברית | English |
@@ -91,6 +111,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>46</sup> וַאֲדַבְּרָה בְעֵדֹתֶיךָ נֶגֶד מְלָכִים וְלֹא אֵבוֹשׁ׃<br>*Va'adabrah ve'edotecha neged melachim velo evosh.* | I will speak of Your decrees, and not be ashamed in the presence of kings. |
 | <sup>47</sup> וְאֶשְׁתַּעֲשַׁע בְּמִצְוֹתֶיךָ אֲשֶׁר אָהָבְתִּי׃<br>*Ve'eshta'asha bemitzvotecha asher ahavti.* | I will delight in Your commandments, which I love. |
 | <sup>48</sup> וְאֶשָּׂא־כַפַּי אֶל־מִצְוֹתֶיךָ אֲשֶׁר אָהָבְתִּי וְאָשִׂיחָה בְחֻקֶּיךָ׃<br>*Ve'esa-chapai el-mitzvotecha asher ahavti ve'asichah vechukecha.* | I reach out for Your commandments, which I love; I study Your laws. |
+
+> [!music]- Sung: ו Vav (Latin, tone 2D)
+> ![[ps-118-06-vau.png]]
+> *Score:* Vulgate Psalm 118:41–48, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
 
 ## ז Zayin (vv. 49–56)
 
@@ -105,6 +129,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>55</sup> זָכַרְתִּי בַלַּיְלָה שִׁמְךָ יְהוָה וָאֶשְׁמְרָה תּוֹרָתֶךָ׃<br>*Zacharti valaylah shimcha Adonai va'eshmerah toratecha.* | I remember Your name at night, O LORD, and obey Your teaching. |
 | <sup>56</sup> זֹאת הָיְתָה־לִּי כִּי פִקֻּדֶיךָ נָצָרְתִּי׃<br>*Zot haytah-li ki fikudecha natzarti.* | This has been my lot, for I have observed Your precepts. |
 
+> [!music]- Sung: ז Zayin (Latin, tone 2D)
+> ![[ps-118-07-zain.png]]
+> *Score:* Vulgate Psalm 118:49–56, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
+
 ## ח Chet (vv. 57–64)
 
 | עברית | English |
@@ -117,6 +145,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>62</sup> חֲצוֹת־לַיְלָה אָקוּם לְהוֹדוֹת לָךְ עַל מִשְׁפְּטֵי צִדְקֶךָ׃<br>*Chatzot-laylah akum lehodot lach al mishpetei tzidkecha.* | I arise at midnight to praise You for Your just rules. |
 | <sup>63</sup> חָבֵר אָנִי לְכָל־אֲשֶׁר יְרֵאוּךָ וּלְשֹׁמְרֵי פִּקּוּדֶיךָ׃<br>*Chaver ani lechol-asher yere'ucha ulshomrei pikudecha.* | I am a companion to all who fear You, to those who keep Your precepts. |
 | <sup>64</sup> חַסְדְּךָ יְהוָה מָלְאָה הָאָרֶץ חֻקֶּיךָ לַמְּדֵנִי׃<br>*Chasdecha Adonai malah ha'aretz chukecha lamedeni.* | Your steadfast love, O LORD, fills the earth; teach me Your laws. |
+
+> [!music]- Sung: ח Chet (Latin, tone 2D)
+> ![[ps-118-08-heth.png]]
+> *Score:* Vulgate Psalm 118:57–64, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
 
 ## ט Tet (vv. 65–72)
 
@@ -131,6 +163,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>71</sup> טוֹב־לִי כִי־עֻנֵּיתִי לְמַעַן אֶלְמַד חֻקֶּיךָ׃<br>*Tov-li chi-uneiti lema'an elmad chukecha.* | It was good for me that I was humbled, so that I might learn Your laws. |
 | <sup>72</sup> טוֹב־לִי תוֹרַת־פִּיךָ מֵאַלְפֵי זָהָב וָכָסֶף׃<br>*Tov-li torat-picha me'alfei zahav vachasef.* | I prefer the teaching You proclaimed to thousands of gold and silver pieces. |
 
+> [!music]- Sung: ט Tet (Latin, tone 2D)
+> ![[ps-118-09-teth.png]]
+> *Score:* Vulgate Psalm 118:65–72, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
+
 ## י Yod (vv. 73–80)
 
 | עברית | English |
@@ -143,6 +179,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>78</sup> יֵבֹשׁוּ זֵדִים כִּי־שֶׁקֶר עִוְּתוּנִי אֲנִי אָשִׂיחַ בְּפִקּוּדֶיךָ׃<br>*Yevoshu zedim ki-sheker ivetuni ani asiach befikudecha.* | Let the insolent be dismayed, for they have wronged me without cause; I will study Your precepts. |
 | <sup>79</sup> יָשׁוּבוּ לִי יְרֵאֶיךָ וְיֹדְעֵי עֵדֹתֶיךָ׃<br>*Yashuvu li yere'echa veyodei edotecha.* | May those who fear You, those who know Your decrees, turn again to me. |
 | <sup>80</sup> יְהִי־לִבִּי תָמִים בְּחֻקֶּיךָ לְמַעַן לֹא אֵבוֹשׁ׃<br>*Yehi-libi tamim bechukecha lema'an lo evosh.* | May I wholeheartedly follow Your laws so that I do not come to grief. |
+
+> [!music]- Sung: י Yod (Latin, tone 2D)
+> ![[ps-118-10-jod.png]]
+> *Score:* Vulgate Psalm 118:73–80, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
 
 ## כ Kaf (vv. 81–88)
 
@@ -157,6 +197,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>87</sup> כִּמְעַט כִּלּוּנִי בָאָרֶץ וַאֲנִי לֹא־עָזַבְתִּי פִקֻּודֶיךָ׃<br>*Kimat kiluni va'aretz va'ani lo-azavti fikuvdecha.* | Though they almost wiped me off the earth, I did not abandon Your precepts. |
 | <sup>88</sup> כְּחַסְדְּךָ חַיֵּנִי וְאֶשְׁמְרָה עֵדוּת פִּיךָ׃<br>*Kechasdecha chayeni ve'eshmerah edut picha.* | As befits Your steadfast love, preserve me, so that I may keep the decree You proclaimed. |
 
+> [!music]- Sung: כ Kaf (Latin, tone 2D)
+> ![[ps-118-11-caph.png]]
+> *Score:* Vulgate Psalm 118:81–88, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
+
 ## ל Lamed (vv. 89–96)
 
 | עברית | English |
@@ -169,6 +213,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>94</sup> לְךָ־אֲנִי הוֹשִׁיעֵנִי כִּי פִקּוּדֶיךָ דָרָשְׁתִּי׃<br>*Lecha-ani hoshi'eni ki fikudecha darashti.* | I am Yours; save me! For I have turned to Your precepts. |
 | <sup>95</sup> לִי קִוּוּ רְשָׁעִים לְאַבְּדֵנִי עֵדֹתֶיךָ אֶתְבּוֹנָן׃<br>*Li kiuu resha'im le'abdeni edotecha etbonan.* | The wicked hope to destroy me, but I ponder Your decrees. |
 | <sup>96</sup> לְכָל תִּכְלָה רָאִיתִי קֵץ רְחָבָה מִצְוָתְךָ מְאֹד׃<br>*Lechol tichlah ra'iti ketz rechavah mitzvatcha me'od.* | I have seen that all things have their limit, but Your commandment is broad beyond measure. |
+
+> [!music]- Sung: ל Lamed (Latin, tone 2D)
+> ![[ps-118-12-lamed.png]]
+> *Score:* Vulgate Psalm 118:89–96, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
 
 ## מ Mem (vv. 97–104)
 
@@ -183,6 +231,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>103</sup> מַה־נִּמְלְצוּ לְחִכִּי אִמְרָתֶךָ מִדְּבַשׁ לְפִי׃<br>*Mah-nimletzu lechiki imratecha midevash lefi.* | How pleasing is Your word to my palate, sweeter than honey. |
 | <sup>104</sup> מִפִּקּוּדֶיךָ אֶתְבּוֹנָן עַל־כֵּן שָׂנֵאתִי כָּל־אֹרַח שָׁקֶר׃<br>*Mipikudecha etbonan al-ken saneti kol-orach shaker.* | I ponder Your precepts; therefore I hate every false way. |
 
+> [!music]- Sung: מ Mem (Latin, tone 2D)
+> ![[ps-118-13-mem.png]]
+> *Score:* Vulgate Psalm 118:97–104, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
+
 ## נ Nun (vv. 105–112)
 
 | עברית | English |
@@ -195,6 +247,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>110</sup> נָתְנוּ רְשָׁעִים פַּח לִי וּמִפִּקּוּדֶיךָ לֹא תָעִיתִי׃<br>*Natnu resha'im pach li umipikudecha lo ta'iti.* | Though the wicked have set a trap for me, I have not strayed from Your precepts. |
 | <sup>111</sup> נָחַלְתִּי עֵדְוֹתֶיךָ לְעוֹלָם כִּי־שְׂשׂוֹן לִבִּי הֵמָּה׃<br>*Nachalti edvotecha le'olam ki-seson libi hemah.* | Your decrees are my eternal heritage; they are my heart’s delight. |
 | <sup>112</sup> נָטִיתִי לִבִּי לַעֲשׂוֹת חֻקֶּיךָ לְעוֹלָם עֵקֶב׃<br>*Natiti libi la'asot chukecha le'olam ekev.* | I am resolved to follow Your laws to the utmost forever. |
+
+> [!music]- Sung: נ Nun (Latin, tone 2D)
+> ![[ps-118-14-nun.png]]
+> *Score:* Vulgate Psalm 118:105–112, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
 
 ## ס Samekh (vv. 113–120)
 
@@ -209,6 +265,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>119</sup> סִגִים הִשְׁבַּתָּ כָל־רִשְׁעֵי־אָרֶץ לָכֵן אָהַבְתִּי עֵדֹתֶיךָ׃<br>*Sigim hishbata chol-rishei-aretz lachen ahavti edotecha.* | You do away with the wicked as if they were dross; rightly do I love Your decrees. |
 | <sup>120</sup> סָמַר מִפַּחְדְּךָ בְשָׂרִי וּמִמִּשְׁפָּטֶיךָ יָרֵאתִי׃<br>*Samar mipachdecha vesari umimishpatecha yareti.* | My flesh creeps from fear of You; I am in awe of Your rulings. |
 
+> [!music]- Sung: ס Samekh (Latin, tone 2D)
+> ![[ps-118-15-samech.png]]
+> *Score:* Vulgate Psalm 118:113–120, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
+
 ## ע Ayin (vv. 121–128)
 
 | עברית | English |
@@ -221,6 +281,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>126</sup> עֵת לַעֲשׂוֹת לַיהוָה הֵפֵרוּ תּוֹרָתֶךָ׃<br>*Et la'asot la'Adonai heferu toratecha.* | It is a time to act for the LORD, for they have violated Your teaching. |
 | <sup>127</sup> עַל־כֵּן אָהַבְתִּי מִצְוֹתֶיךָ מִזָּהָב וּמִפָּז׃<br>*Al-ken ahavti mitzvotecha mizahav umipaz.* | Rightly do I love Your commandments more than gold, even fine gold. |
 | <sup>128</sup> עַל־כֵּן כָּל־פִּקּוּדֵי כֹל יִשָּׁרְתִּי כָּל־אֹרַח שֶׁקֶר שָׂנֵאתִי׃<br>*Al-ken kol-pikudei chol yisharti kol-orach sheker saneti.* | Truly by all [Your] precepts I walk straight; I hate every false way. |
+
+> [!music]- Sung: ע Ayin (Latin, tone 2D)
+> ![[ps-118-16-ain.png]]
+> *Score:* Vulgate Psalm 118:121–128, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
 
 ## פ Pe (vv. 129–136)
 
@@ -235,6 +299,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>135</sup> פָּנֶיךָ הָאֵר בְּעַבְדֶּךָ וְלַמְּדֵנִי אֶת־חֻקֶּיךָ׃<br>*Panecha ha'er be'avdecha velamedeni et-chukecha.* | Show favor to Your servant, and teach me Your laws. |
 | <sup>136</sup> פַּלְגֵי־מַיִם יָרְדוּ עֵינָי עַל לֹא־שָׁמְרוּ תוֹרָתֶךָ׃<br>*Palgei-mayim yardu einai al lo-shamru toratecha.* | My eyes shed streams of water because men do not obey Your teaching. |
 
+> [!music]- Sung: פ Pe (Latin, tone 2D)
+> ![[ps-118-17-phe.png]]
+> *Score:* Vulgate Psalm 118:129–136, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
+
 ## צ Tsade (vv. 137–144)
 
 | עברית | English |
@@ -247,6 +315,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>142</sup> צִדְקָתְךָ צֶדֶק לְעוֹלָם וְתוֹרָתְךָ אֱמֶת׃<br>*Tzidkatcha tzedek le'olam vetoratcha emet.* | Your righteousness is eternal; Your teaching is true. |
 | <sup>143</sup> צַר־וּמָצוֹק מְצָאוּנִי מִצְוֹתֶיךָ שַׁעֲשֻׁעָי׃<br>*Tzar-umatzok metza'uni mitzvotecha sha'ashu'ai.* | Though anguish and distress come upon me, Your commandments are my delight. |
 | <sup>144</sup> צֶדֶק עֵדְוֹתֶיךָ לְעוֹלָם הֲבִינֵנִי וְאֶחְיֶה׃<br>*Tzedek edvotecha le'olam havineni ve'echyeh.* | Your righteous decrees are eternal; give me understanding, that I might live. |
+
+> [!music]- Sung: צ Tsade (Latin, tone 2D)
+> ![[ps-118-18-sade.png]]
+> *Score:* Vulgate Psalm 118:137–144, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
 
 ## ק Qof (vv. 145–152)
 
@@ -261,6 +333,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>151</sup> קָרוֹב אַתָּה יְהוָה וְכָל־מִצְוֹתֶיךָ אֱמֶת׃<br>*Karov atah Adonai vechol-mitzvotecha emet.* | You, O LORD, are near, and all Your commandments are true. |
 | <sup>152</sup> קֶדֶם יָדַעְתִּי מֵעֵדֹתֶיךָ כִּי לְעוֹלָם יְסַדְתָּם׃<br>*Kedem yada'ti me'edotecha ki le'olam yesadtam.* | I know from Your decrees of old that You have established them forever. |
 
+> [!music]- Sung: ק Qof (Latin, tone 2D)
+> ![[ps-118-19-coph.png]]
+> *Score:* Vulgate Psalm 118:145–152, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
+
 ## ר Resh (vv. 153–160)
 
 | עברית | English |
@@ -273,6 +349,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>158</sup> רָאִיתִי בֹגְדִים וָאֶתְקוֹטָטָה אֲשֶׁר אִמְרָתְךָ לֹא שָׁמָרוּ׃<br>*Ra'iti vogdim va'etkotatah asher imratcha lo shamaru.* | I have seen traitors and loathed them, because they did not keep Your word in mind. |
 | <sup>159</sup> רְאֵה כִּי־פִקּוּדֶיךָ אָהָבְתִּי יְהוָה כְּחַסְדְּךָ חַיֵּנִי׃<br>*Re'eh ki-fikudecha ahavti Adonai kechasdecha chayeni.* | See that I have loved Your precepts; O LORD, preserve me, as befits Your steadfast love. |
 | <sup>160</sup> רֹאשׁ־דְּבָרְךָ אֱמֶת וּלְעוֹלָם כָּל־מִשְׁפַּט צִדְקֶךָ׃<br>*Rosh-devarcha emet ulolam kol-mishpat tzidkecha.* | Truth is the essence of Your word; Your just rules are eternal. |
+
+> [!music]- Sung: ר Resh (Latin, tone 2D)
+> ![[ps-118-20-res.png]]
+> *Score:* Vulgate Psalm 118:153–160, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
 
 ## ש Shin (vv. 161–168)
 
@@ -287,6 +367,10 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>167</sup> שָׁמְרָה נַפְשִׁי עֵדֹתֶיךָ וָאֹהֲבֵם מְאֹד׃<br>*Shamrah nafshi edotecha va'ohavem me'od.* | I obey Your decrees and love them greatly. |
 | <sup>168</sup> שָׁמַרְתִּי פִקּוּדֶיךָ וְעֵדֹתֶיךָ כִּי כָל־דְּרָכַי נֶגְדֶּךָ׃<br>*Shamarti fikudecha ve'edotecha ki chol-derachai negdecha.* | I obey Your precepts and decrees; all my ways are before You. |
 
+> [!music]- Sung: ש Shin (Latin, tone 2D)
+> ![[ps-118-21-sin.png]]
+> *Score:* Vulgate Psalm 118:161–168, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.
+
 ## ת Tav (vv. 169–176)
 
 | עברית | English |
@@ -299,3 +383,7 @@ status_note: "Hebrew from BHSA; English NJPS (Sefaria)"
 | <sup>174</sup> תָּאַבְתִּי לִישׁוּעָתְךָ יְהוָה וְתוֹרָתְךָ שַׁעֲשֻׁעָי׃<br>*Ta'avti lishu'atcha Adonai vetoratcha sha'ashu'ai.* | I have longed for Your deliverance, O LORD; Your teaching is my delight. |
 | <sup>175</sup> תְּחִי־נַפְשִׁי וּתְהַלְלֶךָּ וּמִשְׁפָּטֶךָ יַעֲזְרֻנִי׃<br>*Techi-nafshi uthaleleka umishpatecha ya'azruni.* | Let me live, that I may praise You; may Your rules be my help; |
 | <sup>176</sup> תָּעִיתִי כְּשֶׂה אֹבֵד בַּקֵּשׁ עַבְדֶּךָ כִּי מִצְוֹתֶיךָ לֹא שָׁכָחְתִּי׃<br>*Ta'iti keseh oved bakesh avdecha ki mitzvotecha lo shachachti.* | I have strayed like a lost sheep; search for Your servant, for I have not neglected Your commandments. |
+
+> [!music]- Sung: ת Tav (Latin, tone 2D)
+> ![[ps-118-22-tau.png]]
+> *Score:* Vulgate Psalm 118:169–176, pointed (jgabc, public domain); tone 2D, after the antiphon Deduc me, Domine in the monastic psalter.

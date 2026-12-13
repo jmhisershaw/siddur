@@ -33,6 +33,10 @@ status_note: "draft – Hebrew BHSA and Sefaria; English NJPS and my own"
 | <sup>8</sup> לְהוֹשִׁיבִי עִם־נְדִיבִים עִם נְדִיבֵי עַמּוֹ׃<br>*Lehoshivi im-nedivim im nedivei amo.* | to set them with the great, with the great men of His people. |
 | <sup>9</sup> מוֹשִׁיבִי עֲקֶרֶת הַבַּיִת אֵם־הַבָּנִים שְׂמֵחָה הַלְלוּ־יָהּ׃<br>*Moshivi akeret habayit em-habanim semechah halelu-Yah.* | He sets the childless woman among her household as a happy mother of children. Hallelujah. |
 
+> [!music]- Sung: Psalm 113 (Vulgate 112), Laudate pueri (Latin, tone 7c)
+> ![[hallel-112-laudate-pueri.png]]
+> *Score:* Antiphon Sit nomen Domini: Antiphonale Monasticum (1934), p. 126, via GregoBase; Latin Vulgate text, pointed (jgabc, public domain); tone 7c.
+
 ## Psalm 114
 | עברית | English |
 | --- | --- |
@@ -44,6 +48,10 @@ status_note: "draft – Hebrew BHSA and Sefaria; English NJPS and my own"
 | <sup>6</sup> הֶהָרִים תִּרְקְדוּ כְאֵילִים גְּבָעוֹת כִּבְנֵי־צֹאן׃<br>*Heharim tirkedu che'eilim geva'ot kivnei-tzon.* | mountains, that you skipped like rams, hills, like sheep? |
 | <sup>7</sup> מִלִּפְנֵי אָדוֹן חוּלִי אָרֶץ מִלִּפְנֵי אֱלוֹהַּ יַעֲקֹב׃<br>*Milifnei adon chuli aretz milifnei eloah ya'akov.* | Tremble, O earth, at the presence of the Lord, at the presence of the God of Jacob, |
 | <sup>8</sup> הַהֹפְכִי הַצּוּר אֲגַם־מָיִם חַלָּמִישׁ לְמַעְיְנוֹ־מָיִם׃<br>*Hahofchi hatzur agam-mayim chalamish lema'yeno-mayim.* | who turned the rock into a pool of water, the flinty rock into a fountain. |
+
+> [!music]- Sung: Psalm 114 (Vulgate 113:1–8), In exitu Israël (Latin, tonus peregrinus)
+> ![[hallel-113a-in-exitu.png]]
+> *Score:* Antiphon Nos qui vivimus: Antiphonale Monasticum (1934), p. 132, via GregoBase; Latin Vulgate text, pointed (jgabc, public domain); tonus peregrinus, the tone traditionally kept for this psalm.
 
 ## Psalm 115
 *Half Hallel: leave out verses 1–11 and begin at verse 12.*
@@ -68,6 +76,10 @@ status_note: "draft – Hebrew BHSA and Sefaria; English NJPS and my own"
 | <sup>16</sup> הַשָּׁמַיִם שָׁמַיִם לַיהוָה וְהָאָרֶץ נָתַן לִבְנֵי־אָדָם׃<br>*Hashamayim shamayim la'Adonai veha'aretz natan livnei-adam.* | The heavens belong to the LORD, but the earth He gave over to man. |
 | <sup>17</sup> לֹא הַמֵּתִים יְהַלְלוּ־יָהּ וְלֹא כָּל־יֹרְדֵי דוּמָה׃<br>*Lo hametim yehalelu-Yah velo kol-yordei dumah.* | The dead cannot praise the LORD, nor any who go down into silence. |
 | <sup>18</sup> וַאֲנַחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּ־יָהּ׃<br>*Va'anachnu nevarech Yah me'atah ve'ad-olam halelu-Yah.* | But we will bless the LORD now and forever. Hallelujah. |
+
+> [!music]- Sung: Psalm 115 (Vulgate 113:9–26), Non nobis (Latin, tonus peregrinus)
+> ![[hallel-113b-non-nobis.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); continues In exitu in the tonus peregrinus. Repeat the antiphon Nos qui vivimus at the end.
 
 ## Psalm 116
 *Half Hallel: leave out verses 1–11 and begin at verse 12.*
@@ -94,11 +106,23 @@ status_note: "draft – Hebrew BHSA and Sefaria; English NJPS and my own"
 | <sup>18</sup> נְדָרַי לַיהוָה אֲשַׁלֵּם נֶגְדָה־נָּא לְכָל־עַמּוֹ׃<br>*Nedarai la'Adonai ashalem negdah-na lechol-amo.* | I will pay my vows to the LORD in the presence of all His people, |
 | <sup>19</sup> בְּחַצְרוֹת בֵּית יְהוָה בְּתוֹכֵכִי יְרוּשָׁלִָם הַלְלוּ־יָהּ׃<br>*Bechatzrot beit Adonai betochechi Yerushalayim halelu-Yah.* | in the courts of the house of the LORD, in the midst of Jerusalem. Hallelujah. |
 
+> [!music]- Sung: Psalm 116:1–9 (Vulgate 114), Dilexi (Latin, tone 8G)
+> ![[hallel-114-dilexi.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+
+> [!music]- Sung: Psalm 116:10–19 (Vulgate 115), Credidi (Latin, tone 8G)
+> ![[hallel-115-credidi.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+
 ## Psalm 117
 | עברית | English |
 | --- | --- |
 | <sup>1</sup> הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים׃<br>*Halelu et-Adonai kol-goyim shabchuhu kol-ha'umim.* | Praise the LORD, all you nations; extol Him, all you peoples, |
 | <sup>2</sup> כִּי גָבַר עָלֵינוּ חַסְדּוֹ וֶאֱמֶת־יְהוָה לְעוֹלָם הַלְלוּ־יָהּ׃<br>*Ki gavar aleinu chasdo ve'emet-Adonai le'olam halelu-Yah.* | for great is His steadfast love toward us; the faithfulness of the LORD endures forever. Hallelujah. |
+
+> [!music]- Sung: Psalm 117 (Vulgate 116), Laudate Dominum (Latin, tone 8G)
+> ![[hallel-116-laudate-dominum.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
 
 ## Psalm 118
 *Verses 21–29 are each said twice. Verse 25 is said in halves, each half twice.*
@@ -136,6 +160,10 @@ status_note: "draft – Hebrew BHSA and Sefaria; English NJPS and my own"
 | <sup>29</sup> הוֹדוּ לַיהוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ׃<br>*Hodu la'Adonai ki-tov ki le'olam chasdo.* | Praise the LORD for He is good, His steadfast love is eternal. |
 
 > Psalm 118 is the Hallel the crowds sang as Yeshua entered Jerusalem (vv. 25–26; Matt 21:9), and the psalm he sang with his disciples after the Passover meal (Matt 26:30). Verse 22, the rejected stone, is the verse he applied to himself (Matt 21:42; Acts 4:11; 1 Pet 2:7).
+
+> [!music]- Sung: Psalm 118 (Vulgate 117), Confitemini (Latin, tone 3g2)
+> ![[hallel-117-confitemini.png]]
+> *Score:* Antiphon Confitemini Domino: Antiphonale Romanum (1912), p. 137, via GregoBase; Latin Vulgate text, pointed (jgabc, public domain); tone 3g2.
 
 ## Blessing after
 | עברית | English |

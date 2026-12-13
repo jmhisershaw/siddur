@@ -140,6 +140,10 @@ hebrew_checked:
 
 > Ps 95 also opens Kabbalat Shabbat on Friday night, and Hebrews 3–4 reads it as an invitation to God's Sabbath rest.
 
+> [!music]- Sung: Venite with Advent invitatory (Latin, mode 2)
+> ![[venite.png]]
+> *Score:* Antiphon Regem venturum: Liber nocturnalis (1930), p. 57; Venite: Nocturnale Romanum (2002), p. XXII; via GregoBase. Repeat the antiphon as marked.
+
 ---
 
 ## III. Psalms of praise
@@ -157,6 +161,10 @@ hebrew_checked:
 | כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ הַלְלוּ־יָהּ׃<br>*Kol haneshamah tehalel Yah halelu-Yah.* | Let everything that has breath praise the LORD. Hallelujah! |
 
 > *With a toddler:* drum and dance are in the text. Let her bang something.
+
+> [!music]- Sung: Psalm 150, Laudate Dominum (Latin, tone 8G)
+> ![[ps-150.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
 
 ### Gloria (Shabbat, Sundays and feasts)
 *Not in Advent or Lent, except on solemnities.* *Hebrew: Saint James Vicariate Mass texts, with יְהוָה where the Vicariate prints ה׳. English: my translation of the Hebrew.*
@@ -180,6 +188,10 @@ hebrew_checked:
 > "There is none holy but you" echoes Hannah's song, אֵין־קָדוֹשׁ כַּיהוָה (1 Sam 2:2).
 
 ---
+
+> [!music]- Sung: Gloria VIII, de Angelis (Latin, mode 5)
+> ![[gloria-viii.png]]
+> *Score:* Liber Usualis (1961), p. 37, via GregoBase.
 
 ## IV. The Shema and its blessings
 ![[08 The Shema and Its Blessings#Yotzer Or – Creator of light]]
@@ -241,6 +253,10 @@ and to guide our feet into the way of peace.
 
 ---
 
+> [!music]- Sung: Benedictus (Latin, tone 8G)
+> ![[benedictus-8G.png]]
+> *Score:* Set to the simple tone 8G as the Liber Usualis (1961) sets it, pp. 212 and 776; Vulgate text.
+
 ## VII-b. The Apostles' Creed (full days, Sundays)
 *Israel's confession (the Shema) and the Church's, in one hour. It is said here rather than after the Shema, so as not to interrupt between "who redeemed Israel" and the Amidah.* *Hebrew: Saint James Vicariate Mass texts, with יְהוָה where the Vicariate prints ה׳. English: my translation of the Hebrew.*
 
@@ -276,6 +292,10 @@ Let us pray to the God of Abraham, Isaac and Jacob:
 | *(optional)* כִּי לְךָ הַמַּמְלָכָה, הַגְּבוּרָה וְהַתִּפְאֶרֶת לְעוֹלְמֵי עוֹלָמִים.<br>*Ki lecha hamamlachah, hagevurah vehatiferet le'olmei olamim.* | *(optional)* For yours are the kingdom, the power and the glory, for ever and ever. |
 
 > *Hebrew: the text prayed at Mass by the Saint James Vicariate for Hebrew-speaking Catholics in Israel (Vicariate Mass texts, "הוחדה").* "Lead us not into the hands of temptation" (*lidei nisayon*) is the exact phrase of the morning blessing "who removes sleep" (above; b. Ber. 60b). *Lechem chukenu* is from Prov 30:8. The Vicariate's Rosary prints the same prayer with the forms שִׁמְךָ, מַלְכוּתְךָ and נִיסָּיוֹן; either may be prayed.
+
+> [!music]- Sung: Pater noster (Latin, Office tone)
+> ![[pater-noster.png]]
+> *Score:* Antiphonale Monasticum (1934), p. 1236, via GregoBase.
 
 *After the Our Father, at any hour:*
 

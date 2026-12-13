@@ -63,6 +63,10 @@ hebrew_checked:
 > **For the Second Temple scholar.** The MT acrostic lacks a *nun* line. 11QPsᵃ (11Q5) supplies one with אלוהים. The LXX supplies it too, at Ps 144:13 LXX, but with κύριος: πιστὸς κύριος ἐν τοῖς λόγοις αὐτοῦ καὶ ὅσιος ἐν πᾶσι τοῖς ἔργοις αὐτοῦ (CATSS, in the vault's BHSA note on Ps 145:13). The siddur leaves it out, as the MT does. Praying it marks the difference in versions. The Talmud (b. Ber. 4b) says whoever says Ps 145 three times a day is "a son of the world to come," because of its alphabet and verse 16.
 > At meal-times, verse 16 is a good grace for your daughter: open your hand.
 
+> [!music]- Sung: Psalm 145 (Vulgate 144), Exaltabo te (Latin, tone 8G)
+> ![[ps-144-exaltabo.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+
 ---
 
 ## 3. Midday psalm: Psalm 119
