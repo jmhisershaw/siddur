@@ -65,6 +65,9 @@ status_note: "draft – from Sefaria"
 
 > **Open decision (see Change Log).** *Avenge before our eyes the spilled blood of your servants* is Ps 79:10, the cry of the martyrs that Revelation also hears (Rev 6:10). The book has already shaped the twelfth blessing of the Amidah by Yeshua's teaching on enemies. Choose whether to say this line as Scripture's own cry and leave vengeance to God (Rom 12:19), or to leave it out. The line above it, *for those who went through fire and water*, is from Ps 66:12.
 
+> [!music]- Sung (Hebrew): Avinu Malkeinu
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [Avinu Malkeinu](https://www.zemirotdatabase.org/view_song.php?id=237)
+
 ## Aneinu on fast days
 *In the Afternoon Amidah, inside Shome'a Tefillah: see [[07 The Amidah#16. Shome'a Tefillah – Hear our prayer]].*
 

@@ -23,6 +23,9 @@ hebrew_checked:
 | מוֹדָה אֲנִי לְפָנֶיךָ מֶלֶךְ חַי וְקַיָּם,<br>*Modah ani lefanecha melech chai vekayam,* | I give thanks before you, living and enduring King, |
 | שֶׁהֶחֱזַרְתָּ בִּי נִשְׁמָתִי בְּחֶמְלָה, רַבָּה אֱמוּנָתֶךָ.<br>*Shehechezarta bi nishmati bechemlah, rabah emunatecha.* | for you have returned my soul to me in mercy. Great is your faithfulness (Lam 3:23). |
 
+> [!music]- Sung (Hebrew): Modeh Ani
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [Modeh Ani](https://www.zemirotdatabase.org/view_song.php?id=446)
+
 
 ### Washing the hands
 | עברית                                                                                                              | English                                                                                                                                          |

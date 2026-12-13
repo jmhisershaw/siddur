@@ -203,6 +203,9 @@ May the all-powerful Lord grant us a restful night and a peaceful death. **Amen.
 
 *(Point to each side as you say it; children love this.)*
 
+> [!music]- Sung (Hebrew): Beshem Adonai (the angels)
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [B'sheim Hashem](https://www.zemirotdatabase.org/view_song.php?id=18)
+
 ### Guardian angel prayer
 Angel of God, my guardian dear,
 to whom God's love commits me here,

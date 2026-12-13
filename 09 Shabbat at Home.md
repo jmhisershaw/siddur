@@ -26,6 +26,9 @@ status_note: "draft – check Hebrew against siddur"
 
 *Then a silent prayer for the family. Many women pray for their children here.*
 
+> [!music]- Sung (Hebrew): Candle-lighting blessing
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [Blessing on Sabbath candles](https://www.zemirotdatabase.org/view_song.php?id=533)
+
 ### 2. Kabbalat Shabbat (short form)
 - Psalm 95 (see [[01 Morning - Shacharit and Lauds#Psalm 95 – Venite]]).
 - *Lecha Dodi* (below).
@@ -49,6 +52,9 @@ status_note: "draft – check Hebrew against siddur"
 | *(turn to the door and bow)* בּוֹאִי בְשָׁלוֹם עֲטֶרֶת בַּעְלָהּ, גַּם בְּשִׂמְחָה וּבְצָהֳלָה, תּוֹךְ אֱמוּנֵי עַם סְגֻלָּה, בּוֹאִי כַלָּה, בּוֹאִי כַלָּה, בּוֹאִי כַלָּה שַׁבָּת מַלְכְּתָא.<br>*Bo'i veshalom ateret ba'lah, gam besimchah uvtzaholah, toch emunei am segulah, bo'i chalah, bo'i chalah, bo'i chalah shabat malketa.* | *(turn to the door and bow)* Come in peace, crown of her husband, in joy and in gladness, among the faithful of the treasured people: come, O bride; come, O bride; come, O bride, Shabbat the Queen. |
 
 > The son of Jesse the Bethlehemite (verse 4) and the man descended from Perez (verse 8) are the Messiah of David's line (Ruth 4:18–22; Matt 1:3–6).
+
+> [!music]- Sung (Hebrew): Lecha Dodi
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [Lecha Dodi](https://www.zemirotdatabase.org/view_song.php?id=68)
 
 ### Psalm 92 – A song for the Sabbath day
 *Text: BHSA (ETCBC), qere in 92:16; my translation.*
@@ -74,6 +80,9 @@ status_note: "draft – check Hebrew against siddur"
 
 > Notice v. 9, "But you, LORD, are on high for ever," at the centre of the psalm, and the divine name seven times. On its structure and its Sabbath setting, see Sarna (1962), Friedmann (2020) and Tucker (2019) in Zotero.
 
+> [!music]- Sung (Hebrew): Mizmor shir leyom haShabbat
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [Psalm 92](https://www.zemirotdatabase.org/view_song.php?id=337)
+
 > [!music]- Sung: Psalm 92 (Vulgate 91), Bonum est (Latin, tone 8G)
 > ![[ps-091-bonum-est.png]]
 > *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
@@ -89,6 +98,9 @@ status_note: "draft – check Hebrew against siddur"
 | צֵאתְכֶם לְשָׁלוֹם מַלְאֲכֵי הַשָּׁלוֹם, מַלְאֲכֵי עֶלְיוֹן, מִמֶּלֶךְ מַלְכֵי הַמְּלָכִים, הַקָּדוֹשׁ בָּרוּךְ הוּא.<br>*Tzetchem leshalom malachei hashalom, malachei elyon, mimelech malchei hamelachim, hakadosh baruch hu.* | Go in peace, angels of peace, angels of the Most High, from the King of the kings of kings, the Holy One, blessed be he. |
 | כִּי מַלְאָכָיו יְצַוֶּה־לָּךְ לִשְׁמָרְךָ בְּכָל־דְּרָכֶיךָ׃<br>*Ki malachav yetzaveh-lach lishmarcha bechol-derachecha.* | For he will command his angels concerning you, to guard you in all your ways (Ps 91:11). |
 | יְהוָה יִשְׁמָר־צֵאתְךָ וּבוֹאֶךָ מֵעַתָּה וְעַד־עוֹלָם׃<br>*Adonai yishmar-tzetcha uvo'echa me'atah ve'ad-olam.* | The LORD will guard your going out and your coming in, from now and for ever (Ps 121:8). |
+
+> [!music]- Sung (Hebrew): Shalom Aleichem
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [Shalom Aleichem](https://www.zemirotdatabase.org/view_song.php?id=91)
 
 ### 4. Blessing our daughter
 See [[03 Evening - Maariv and Vespers#11. Blessing the children]].
@@ -121,6 +133,9 @@ See [[03 Evening - Maariv and Vespers#11. Blessing the children]].
 | שֶׁקֶר הַחֵן וְהֶבֶל הַיֹּפִי אִשָּׁה יִרְאַת־יְהוָה הִיא תִתְהַלָּל׃<br>*Sheker hachen vehevel hayofi ishah yirat-Adonai hi tithalal.* | <sup>30</sup> Charm is deceitful and beauty is fleeting; a woman who fears the LORD, she shall be praised. |
 | תְּנוּ־לָהּ מִפְּרִי יָדֶיהָ וִיהַלְלוּהָ בַשְּׁעָרִים מַעֲשֶׂיהָ׃<br>*Tenu-lah mipri yadeha vihalelua vashe'arim ma'aseha.* | <sup>31</sup> Give her of the fruit of her hands, and let her works praise her in the gates. |
 
+> [!music]- Sung (Hebrew): Eshet Chayil
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [Eshet Chayil](https://www.zemirotdatabase.org/view_song.php?id=92)
+
 ### 6. Kiddush
 *Stand and raise the cup.*
 
@@ -140,6 +155,9 @@ See [[03 Evening - Maariv and Vespers#11. Blessing the children]].
 | כִּי בָנוּ בָחַרְתָּ וְאוֹתָנוּ קִדַּשְׁתָּ מִכָּל הָעַמִּים,<br>*Ki vanu vacharta ve'otanu kidashta mikol ha'amim,* | For you chose us and sanctified us from all the peoples, |
 | וְשַׁבַּת קָדְשְׁךָ בְּאַהֲבָה וּבְרָצוֹן הִנְחַלְתָּנוּ.<br>*Veshabat kodshecha be'ahavah uvratzon hinchaltanu.* | and in love and favour gave us your holy Sabbath as an inheritance. |
 | בָּרוּךְ אַתָּה יְהוָה, מְקַדֵּשׁ הַשַּׁבָּת.<br>*Baruch atah Adonai, mekadesh hashabat.* | Blessed are you, LORD, who sanctifies the Sabbath. |
+
+> [!music]- Sung (Hebrew): Kiddush
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [Kiddush for Friday night](https://www.zemirotdatabase.org/view_song.php?id=313)
 
 ### 7. Washing and bread
 | עברית | English |
@@ -178,6 +196,9 @@ See [[03 Evening - Maariv and Vespers#11. Blessing the children]].
 *Extinguish the candle in the wine. Sing "Eliyahu ha-Navi" (Elijah, herald of the Messiah: Mal 3:23; Matt 17:10–13).*
 
 **Then go to the vigil Mass.** The first day of the week begins at dusk, as it did for the women at the tomb "as the first day of the week was dawning" (Matt 28:1).
+
+> [!music]- Sung (Hebrew): Havdalah and Eliyahu ha-Navi
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [Havdalah](https://www.zemirotdatabase.org/view_song.php?id=255) · [Eliyahu ha-Navi](https://www.zemirotdatabase.org/view_song.php?id=78)
 
 ---
 

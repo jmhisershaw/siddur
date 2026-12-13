@@ -27,6 +27,9 @@ status_note: "draft – from Sefaria"
 | הַזֹּרְעִים בְּדִמְעָה בְּרִנָּה יִקְצֹרוּ׃<br>*Hazorim bedimah berinah yiktzoru.* | <sup>5</sup> Those who sow in tears will reap with songs of joy. |
 | הָלוֹךְ יֵלֵךְ וּבָכֹה נֹשֵׂא מֶשֶׁךְ־הַזָּרַע בֹּא־יָבוֹא בְרִנָּה נֹשֵׂא אֲלֻמֹּתָיו׃<br>*Haloch yelech uvacho nose meshech-hazara bo-yavo verinah nose alumotav.* | <sup>6</sup> He who goes out weeping, bearing the seed for sowing, will come home with songs of joy, carrying his sheaves. |
 
+> [!music]- Sung (Hebrew): Shir HaMaalot
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [Psalm 126](https://www.zemirotdatabase.org/view_song.php?id=112) · [Shir HaMaalot (another tune)](https://www.zemirotdatabase.org/view_song.php?id=1452)
+
 > [!music]- Sung: Psalm 126 (Vulgate 125), In convertendo (Latin, tone 8G)
 > ![[ps-125-in-convertendo.png]]
 > *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
