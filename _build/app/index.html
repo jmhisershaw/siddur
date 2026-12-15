@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Siddur and Office</title>
+<meta name="claude:search" content="A private prayer-book app that opens to the prayers for the current hour of the day, with morning, afternoon, evening and night services, Hebrew and English side by side, and collapsible chant scores. It shows the day's date in two calendars, what to add or leave out today, times of day, and a contents page for the whole book. Like a breviary or daily siddur app.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": []}</script>
+<meta name="theme-color" content="#4b2a6b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--lit:#5b2d86;--bg:light-dark(#fdfcfb,#141118);--ink:light-dark(#1d1a22,#ece8f0);--mute:light-dark(#6d6676,#a49cae);--line:light-dark(#e6e1ea,#2c2733);--card:light-dark(#f5f2f7,#1d1922);--add:light-dark(#1f7a45,#7fd3a0);--omit:light-dark(#b3261e,#ff9a92)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+button,.ui{font-family:Inter,system-ui,sans-serif}
+a{color:var(--lit)}
+@media (prefers-color-scheme:dark){a{color:color-mix(in srgb,var(--lit) 45%,white)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+html{scroll-padding-top:120px;scroll-behavior:smooth}
+</style>
+</head>
+<body>
+
+<style>
+.band{background:var(--lit);color:#fff;padding:calc(env(safe-area-inset-top) + 14px) 18px 18px}
+.band .in{max-width:760px;margin:0 auto}
+.nav{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+.nav button{background:rgba(255,255,255,.16);color:#fff;border:0;border-radius:22px;min-width:44px;height:40px;font-size:15px;padding:0 14px;cursor:pointer}
+.nav button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.nav .sp{flex:1}
+.nav #form[aria-pressed=true]{background:#fff;color:var(--lit)}
+.date{font:600 30px/1.1 "Source Serif 4",serif;margin:2px 0 6px}
+.hd{font:500 21px/1.3 "Frank Ruhl Libre",serif;direction:rtl;text-align:left;opacity:.95}
+.meta{font:500 14px/1.45 Inter,sans-serif;opacity:.9;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips span{background:rgba(255,255,255,.18);border-radius:14px;padding:3px 10px;font:500 13px Inter,sans-serif}
+</style>
+<header class="band"><div class="in">
+  <div class="nav"><button id="prev" aria-label="Previous day">‹</button><button id="today">Today</button><button id="next" aria-label="Next day">›</button><span class="sp"></span><button id="inst" hidden>Install as app</button><button id="form" aria-pressed="false">Short form ◆</button></div>
+  <div class="date" id="date">Siddur and Office</div>
+  <div class="hd" id="hdate"></div>
+  <div class="meta" id="meta"></div>
+  <div class="chips" id="chips"></div>
+</div></header>
+
+<style>
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;overflow-x:auto;scrollbar-width:none;padding:0 8px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;font:600 15px Inter,sans-serif;color:var(--mute);text-decoration:none;padding:14px 12px 12px;border-bottom:3px solid transparent}
+.tabs a[aria-current=page]{color:var(--ink);border-color:var(--lit)}
+.tabs a .now{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lit);margin-left:6px;vertical-align:2px}
+main{max-width:760px;margin:0 auto;padding:18px 18px calc(60px + env(safe-area-inset-bottom))}
+</style>
+<nav class="tabs ui" id="tabs"></nav>
+<main id="view"><p>Loading the book…</p></main>
+
+<style>
+.guide{background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:22px}
+.guide h2{font:600 22px/1.2 "Source Serif 4",serif;margin:0}
+.guide .win{font:500 14px Inter,sans-serif;color:var(--mute);margin:4px 0 8px}
+.guide ul{list-style:none;margin:0;padding:0}
+.guide li{display:grid;grid-template-columns:22px 1fr;gap:4px;padding:7px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.4}
+.guide li:first-child{border-top:0}
+.guide .mk{font:600 15px Inter,sans-serif;color:var(--mute)}
+.guide li.add .mk{color:var(--add)}.guide li.omit .mk{color:var(--omit)}.guide li.swap .mk{color:var(--lit)}
+.guide li.opt{color:var(--mute)}
+.guide button.go{all:unset;cursor:pointer;display:block;font:500 13px Inter,sans-serif;color:var(--lit);margin-top:2px}
+.guide button.go:focus-visible{outline:2px solid var(--lit)}
+.alert{border-left:4px solid var(--omit);background:var(--card);padding:10px 14px;border-radius:8px;margin-bottom:12px;font-size:15px}
+h2.sec,h3.sec,h4.sec{font-family:"Source Serif 4",serif;line-height:1.25;scroll-margin-top:120px}
+h2.sec{font-size:25px;margin:34px 0 8px;color:var(--lit)}
+h3.sec{font-size:20px;margin:26px 0 6px}
+h4.sec{font-size:17px;margin:20px 0 4px}
+.dia{color:var(--lit);font-size:.75em;margin-left:6px;vertical-align:2px}
+.ctx{color:var(--mute)}
+table.bi{width:100%;border-collapse:collapse;margin:10px 0 16px}
+table.bi th{font:600 13px Inter,sans-serif;color:var(--mute);text-align:start;padding:4px 8px;border-bottom:1px solid var(--line)}
+table.bi td{vertical-align:top;padding:9px 8px;border-bottom:1px solid var(--line)}
+td.he{font:500 22px/1.55 "Frank Ruhl Libre",serif;width:52%}
+td.he .tl{display:block;font:italic 15px/1.45 "Source Serif 4",serif;color:var(--mute);text-align:left;margin-top:4px}
+td.he sup,td sup{font-size:.6em;color:var(--mute)}
+@media(max-width:640px){table.bi thead{display:none}table.bi tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}table.bi td{display:block;border:0;padding:2px 0;width:auto}td.he{font-size:23px}}
+blockquote{margin:14px 0;padding:2px 0 2px 14px;border-left:3px solid var(--line);color:var(--mute);font-size:15.5px}
+details.music{margin:14px 0;border:1px solid var(--line);border-radius:12px;padding:0 14px}
+details.music summary{cursor:pointer;font:600 14px/1.4 Inter,sans-serif;padding:12px 0;color:var(--lit);list-style:none}
+details.music summary::before{content:"♪ ";}
+details.music[open] summary{border-bottom:1px solid var(--line);margin-bottom:10px}
+details.music img{width:100%;height:auto;background:#fff;border-radius:6px;display:block}
+details.music p{font-size:14px;color:var(--mute)}
+a.xref{text-decoration-thickness:1px}
+.card{background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:16px}
+.card h2{font:600 19px/1.2 "Source Serif 4",serif;margin:0 0 8px}
+.card ul{margin:0;padding-left:18px}
+.times{width:100%;border-collapse:collapse;font:500 15px Inter,sans-serif}
+.times td{padding:6px 0;border-top:1px solid var(--line)}.times td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.up{display:grid;grid-template-columns:92px 1fr;gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.up .d{font:500 13px/1.35 Inter,sans-serif;color:var(--mute)}
+.toc a{display:block;padding:13px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:18px}
+.toc a span{display:block;font:500 13px Inter,sans-serif;color:var(--mute)}
+.reader{position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;display:none}
+.reader.open{display:block}
+.reader .bar{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:calc(env(safe-area-inset-top) + 6px) 12px 6px;z-index:2}
+.reader .bar button{font:600 15px Inter,sans-serif;background:var(--card);color:var(--ink);border:0;border-radius:20px;height:40px;padding:0 16px;cursor:pointer}
+.reader .bar b{font:600 15px Inter,sans-serif;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reader .body{max-width:760px;margin:0 auto;padding:8px 18px 60px}
+.flash{animation:fl 1.6s ease}@keyframes fl{0%{background:color-mix(in srgb,var(--lit) 20%,transparent)}100%{background:transparent}}
+</style>
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="rtitle"><div class="bar ui"><button id="rclose">‹ Back</button><b id="rtitle"></b></div><div class="body" id="rbody"></div></div>
+
+<script src="engine.js"></script>
+<script>
+{
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const COL={violet:"#5b2d86",rose:"#b4567e",white:"#8a6a12",red:"#a3202a",green:"#2b6e44",black:"#3a3a3a",purple:"#5b2d86",gold:"#8a6a12"};
+const HOURS=[["morning","Morning","m"],["afternoon","Afternoon","a"],["evening","Evening","e"],["night","Night","n"],["day","Day",null],["book","Book",null]];
+const MK={add:"+",omit:"−",swap:"⇄"};
+let BOOK=null,cur=null,short=store.get("siddur-short",false);
+const $=id=>document.getElementById(id);
+const fmt=t=>t?TD.fmt(t):"—";
+const localDay=()=>{const n=new Date();return TD.mk(n.getFullYear(),n.getMonth()+1,n.getDate())};
+const norm=x=>String(x||"").toLowerCase().replace(/\s*◆$/,"").replace(/\s*\(.*$/,"").trim();
+
+// which hour is it now? Morning to noon; Afternoon to sunset (or 18:00 if earlier); Evening to 20:30; Night after
+function hourNow(Z){const n=new Date(),h=n.getHours()+n.getMinutes()/60;
+  if(h<4)return"night"; if(h<12)return"morning";
+  const ss=Z.sunset?Math.min(Z.sunset.getHours()+Z.sunset.getMinutes()/60,18):18;
+  if(h<ss)return"afternoon"; if(h<20.5)return"evening"; return"night";}
+function planDay(){const n=new Date();const d=localDay();return n.getHours()<4?TD.add(d,-1):d}
+
+function findSec(key,s){const secs=BOOK[key].sections;if(!s)return -1;const t=norm(s);
+  let i=secs.findIndex(x=>x.lv&&norm(x.h)===t);if(i<0)i=secs.findIndex(x=>x.lv&&norm(x.h).startsWith(t.split(" ").slice(0,3).join(" ")));return i}
+
+function renderNote(key,useShort,prefix){
+  const secs=BOOK[key].sections;let out="";
+  secs.forEach((s,i)=>{
+    const show=!useShort||s.short,ctx=useShort&&!s.short&&s.ctx;
+    if(!show&&!ctx)return;
+    if(s.lv){const L=Math.min(s.lv,4);out+=`<h${L} class="sec${ctx?" ctx":""}" id="${prefix}-${key}-${i}">${esc(s.h)}${s.dia?'<span class="dia" aria-label="short form">◆</span>':""}</h${L}>`;}
+    if(show&&s.html&&!(s.lv===0&&useShort))out+=s.html;
+  });
+  return out||"<p>Nothing in the short form here; switch to Full.</p>";
+}
+
+function band(p){
+  const C=p.C,J=p.J,d=cur,isT=TD.iso(d)===TD.iso(localDay());
+  const col=COL[String(C.colour).toLowerCase()]||"#5b2d86";
+  document.documentElement.style.setProperty("--lit",col);
+  document.querySelector('meta[name=theme-color]').content=col;
+  $("date").textContent=(isT?"Today, ":"")+new Intl.DateTimeFormat("en-GB",{timeZone:"UTC",weekday:"long",day:"numeric",month:"long"}).format(d);
+  $("hdate").textContent=J.he;
+  $("meta").textContent=[C.name,C.season].filter(Boolean).join(" · ")+" · "+J.label;
+  const chips=J.e.filter(e=>e.c!=="M").map(e=>e.c==="P"?"Parashat "+e.t:e.t);if(J.omer)chips.push("Omer day "+J.omer);
+  $("chips").innerHTML=chips.map(c=>`<span>${esc(c)}</span>`).join("");
+  $("form").setAttribute("aria-pressed",String(short));$("form").title=short?"Showing the short forms; tap for the full forms":"Showing the full forms; tap for the short forms only";
+}
+
+function tabs(active,nowH){
+  $("tabs").innerHTML=HOURS.map(([id,t])=>`<a href="#${id}"${id===active?' aria-current="page"':""}>${t}${id===nowH?'<span class="now" aria-label="now"></span>':""}</a>`).join("");
+}
+
+function item(i,own){
+  const go=i.f&&BOOK[i.f]?`<button class="go" data-f="${i.f}" data-s="${esc(i.s||"")}" data-own="${i.f===own?1:0}">${i.f===own?"Go to":"Open"} · ${esc(i.s?i.s.replace(/ ◆$/,""):BOOK[i.f].name)}</button>`:"";
+  return `<li class="${i.k||""}${i.opt?" opt":""}"><span class="mk">${MK[i.k]||"•"}</span><span>${esc(i.t)}${go}</span></li>`;
+}
+
+function render(){
+  if(!BOOK)return;
+  const p=TD.plan(cur);band(p);
+  const isT=TD.iso(cur)===TD.iso(planDay());
+  const nowH=isT?hourNow(p.Z):null;
+  let id=(location.hash||"").slice(1);if(!HOURS.some(h=>h[0]===id))id=nowH||"morning";
+  tabs(id,nowH);
+  const v=$("view");
+  if(["morning","afternoon","evening","night"].includes(id)){
+    const H=p.hours.find(h=>h.id===id),key=HOURS.find(h=>h[0]===id)[2];
+    const win=[H.from&&"from "+fmt(H.from),H.until&&"until "+fmt(H.until)].filter(Boolean).join(" ")+(H.times||[]).map(t=>` · ${t[0]} ${fmt(t[1])}`).join("");
+    const alerts=id==="morning"?p.fasts.map(x=>`<div class="alert"><b>${esc(x.name)}${x.tomorrow?" (tomorrow)":""}</b>: from ${fmt(x.begins)} until ${fmt(x.ends)}</div>`).join(""):"";
+    v.innerHTML=alerts+`<section class="guide"><h2>${esc(H.title)} · ${esc(H.sub)}</h2><div class="win ui">${esc(win)}${H.heb?" · prayers of "+esc(H.heb):""}</div><ul>${H.items.map(i=>item(i,key)).join("")}</ul></section>`+renderNote(key,short,"h");
+  } else if(id==="day"){
+    const V=p.C.vic,Z=p.Z;
+    const rows=[["Dawn",Z.alot],["Sunrise",Z.sunrise],["Shema by",Z.shma],["Amidah by",Z.tefila],["Midday",Z.chatzot],["Mincha from",Z.minchaG],["Sunset",Z.sunset],["Nightfall",Z.tzeit],["Midnight",Z.chatzotNight]];
+    if(p.J.wd===5)rows.splice(6,0,["Shabbat candles",Z.candles]);
+    const up=TD.upcoming(cur,28).map(u=>`<div class="up"><span class="d">${esc(u.wd.slice(0,3))} ${esc(u.date.slice(8)+"/"+u.date.slice(5,7))}<br>${esc(u.heb.replace(/ \d{4}$/,""))}</span><span>${u.tags.map(t=>esc(t.t)).join("<br>")}</span></div>`).join("");
+    v.innerHTML=p.fasts.map(x=>`<div class="alert"><b>${esc(x.name)}${x.tomorrow?" (tomorrow)":""}</b>: from ${fmt(x.begins)} until ${fmt(x.ends)}</div>`).join("")+
+      (p.church.length?`<div class="card"><h2>Penance</h2><ul>${p.church.map(c=>`<li>${esc(c)}</li>`).join("")}</ul></div>`:"")+
+      `<section class="guide"><h2>Through the day</h2><ul>${p.day.map(i=>item(i,null)).join("")}</ul></section>`+
+      `<div class="card"><h2>Readings and saints</h2>${V?`<p><b>${esc(V.t)}</b>${V.r?"<br>"+esc(V.r):""}${V.ga?"<br>Great Advent: "+esc(V.ga):""}</p>`:"<p>No entry.</p>"}</div>`+
+      `<div class="card"><h2>Times in St Andrews</h2><table class="times">${rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]?fmt(r[1]):"none tonight"}</td></tr>`).join("")}</table></div>`+
+      `<div class="card"><h2>Coming up</h2>${up||"<p>Nothing marked.</p>"}</div>`;
+  } else {
+    v.innerHTML=`<div class="toc">${Object.entries(BOOK).map(([k,b])=>`<a href="#" data-f="${k}" data-s=""><b>${esc(b.title)}</b><span>${b.sections.filter(s=>s.lv===2).length} sections</span></a>`).join("")}</div>`;
+  }
+}
+
+function openReader(key,s){
+  $("rtitle").textContent=BOOK[key].title;
+  $("rbody").innerHTML=renderNote(key,false,"r");
+  const r=$("reader");r.classList.add("open");r.scrollTop=0;document.body.style.overflow="hidden";
+  const i=findSec(key,s);if(i>=0){const el=$(`r-${key}-${i}`);if(el){r.scrollTop=el.offsetTop-70;el.classList.add("flash")}}
+  $("rclose").focus();
+}
+function closeReader(){$("reader").classList.remove("open");document.body.style.overflow=""}
+
+function jump(key,s,own){
+  if(own){const i=findSec(key,s);let el=i>=0&&$(`h-${key}-${i}`);
+    if(!el&&short&&i>=0){short=false;store.set("siddur-short",false);render();el=$(`h-${key}-${i}`)}
+    if(el){el.scrollIntoView();el.classList.add("flash");return}}
+  openReader(key,s);
+}
+
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-f]");if(!b)return;e.preventDefault();
+  jump(b.dataset.f,b.dataset.s,b.dataset.own==="1");
+});
+$("rclose").addEventListener("click",closeReader);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeReader()});
+$("prev").addEventListener("click",()=>{cur=TD.add(cur,-1);render()});
+$("next").addEventListener("click",()=>{cur=TD.add(cur,1);render()});
+$("today").addEventListener("click",()=>{cur=planDay();history.replaceState(null,"",location.pathname);render();scrollTo(0,0)});
+$("form").addEventListener("click",()=>{short=!short;store.set("siddur-short",short);render()});
+addEventListener("hashchange",()=>{closeReader();render();scrollTo(0,0)});
+setInterval(()=>{if(!document.hidden&&TD.iso(cur)===TD.iso(planDay()))render()},5*60000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden){const was=TD.iso(cur);if(was!==TD.iso(planDay())&&was===TD.iso(TD.add(planDay(),-1)))cur=planDay();render()}});
+
+cur=planDay();
+fetch("book.json").then(r=>r.json()).then(b=>{BOOK=b;render()}).catch(()=>{$("view").innerHTML="<p>Could not load the book. Check your connection and reload.</p>"});
+}
+</script>
+<script type="module">
+{
+const d=await (window.claude?.use?.("desktop")||Promise.resolve(null)).catch(()=>null);
+if(d?.app){
+  const c=document.createElement("canvas");c.width=c.height=256;const x=c.getContext("2d");
+  x.fillStyle="#5b2d86";x.fillRect(0,0,256,256);
+  x.fillStyle="#fff";x.beginPath();x.moveTo(128,78);x.quadraticCurveTo(92,60,48,66);x.lineTo(48,188);x.quadraticCurveTo(92,182,128,198);x.closePath();x.fill();
+  x.beginPath();x.moveTo(128,78);x.quadraticCurveTo(164,60,208,66);x.lineTo(208,188);x.quadraticCurveTo(164,182,128,198);x.closePath();x.fill();
+  x.strokeStyle="#5b2d86";x.lineWidth=6;x.beginPath();x.moveTo(128,80);x.lineTo(128,196);x.stroke();
+  x.fillStyle="#d9b8ff";x.beginPath();x.moveTo(128,24);x.lineTo(142,40);x.lineTo(128,56);x.lineTo(114,40);x.closePath();x.fill();
+  d.app.dock.setIcon(c.toDataURL("image/png")).catch(console.error);
+  d.window.setOptions({width:820,height:1000,minWidth:380,minHeight:520}).catch(console.error);
+}else if(d?.install){
+  const b=document.getElementById("inst");
+  const offer=st=>{if(st==="opened"||st==="cancelled")return;const open=st==="installed"&&d.install.open;
+    if(open||st==="available"){b.hidden=false;b.textContent=open?"Open app":"Install as app";b.onclick=()=>d.install[open?"open":"request"]().then(offer,console.error)}else b.hidden=true};
+  offer(await d.install.state().catch(()=>"unavailable"));
+}
+}
+</script>
+</body>
+</html>
