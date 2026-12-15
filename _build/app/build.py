@@ -97,12 +97,25 @@ def callouts(md):
     return "\n".join(out)
 
 
+def obsidianish(md):
+    """Obsidian starts a list, table or quote without a blank line before it; Markdown does not."""
+    out, prev = [], ""
+    for line in md.split("\n"):
+        starts = re.match(r"^\s*([-*+] |\d+[.)] |\||>)", line)
+        prev_same = re.match(r"^\s*([-*+] |\d+[.)] |\||>)", prev)
+        if starts and prev.strip() and not prev_same:
+            out.append("")
+        out.append(line)
+        prev = line
+    return "\n".join(out)
+
+
 def md2html(md):
-    h = markdown.markdown(md, extensions=["tables", "sane_lists"])
+    h = markdown.markdown(obsidianish(md), extensions=["tables", "sane_lists", "nl2br"])
     # bilingual tables: stack on phones; Hebrew cells right-to-left; transliteration on its own line
     h = h.replace("<table>", '<table class="bi">')
     h = re.sub(r"<td>(.*?)</td>", lambda m: ('<td class="he" lang="he" dir="rtl">' if HEB.match(re.sub(r"<[^>]+>", "", m.group(1)).lstrip("( *")) else "<td>") + m.group(1) + "</td>", h, flags=re.S)
-    h = re.sub(r"<br\s*/?>\s*<em>(.*?)</em>", r'<em class="tl" dir="ltr">\1</em>', h)
+    h = re.sub(r"(<td[^>]*>)(.*?)(</td>)", lambda m: m.group(1) + re.sub(r"<br\s*/?>\s*<em>(.*?)</em>", r'<em class="tl" dir="ltr">\1</em>', m.group(2)) + m.group(3), h, flags=re.S)
     return h
 
 

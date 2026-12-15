@@ -71,6 +71,7 @@ main{max-width:760px;margin:0 auto;padding:18px 18px calc(60px + env(safe-area-i
 .guide .mk{font:700 15px Satoshi,sans-serif;color:var(--mute)}
 .guide li.add .mk{color:var(--add)}.guide li.omit .mk{color:var(--omit)}.guide li.swap .mk{color:var(--lit)}
 .guide li.opt{color:var(--mute)}
+.guide a.go{display:block;font:500 13px Satoshi,sans-serif;color:var(--lit);margin-top:3px;text-underline-offset:3px;text-decoration-thickness:1px}
 .guide button.go{all:unset;cursor:pointer;display:block;font:500 13px Satoshi,sans-serif;color:var(--lit);margin-top:3px;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .guide button.go:focus-visible{outline:2px solid var(--lit)}
 .alert{border-left:3px solid var(--omit);background:var(--card);padding:10px 14px;margin-bottom:14px;font-size:15px}
@@ -136,6 +137,40 @@ function hourNow(Z){const n=new Date(),h=n.getHours()+n.getMinutes()/60;
   if(h<ss)return"afternoon"; if(h<20.5)return"evening"; return"night";}
 function planDay(){const n=new Date();const d=localDay();return n.getHours()<4?TD.add(d,-1):d}
 
+
+// Four-week psalter, Morning and Evening Prayer (Liturgy Office of England and Wales table; Greek/Vulgate numbering as in Collins)
+const PS={
+1:{v:["140","141","Phil 2"],0:[["62","Dan 3:57–88, 56","149"],["109","113a","Rev 19"]],1:[["5","1 Chr 29","28"],["10","14","Eph 1"]],2:[["23","Tob 13","32"],["19","20","Rev 4"]],3:[["35","Jdt 16","46"],["26 i","26 ii","Col 1"]],4:[["56","Jer 31","47"],["29","31","Rev 11"]],5:[["50","Is 45","99"],["40","45","Rev 15"]],6:[["118 (145–152)","Ex 15","116"],null]},
+2:{v:["118 (105–112)","15","Phil 2"],0:[["117","Dan 3:52–57","150"],["109","113b","Rev 19"]],1:[["41","Sir 36","18a"],["44 i","44 ii","Eph 1"]],2:[["42","Is 38","64"],["48 i","48 ii","Rev 4"]],3:[["76","1 Sam 2","96"],["61","66","Col 1"]],4:[["79","Is 12","80"],["71 i","71 ii","Rev 11"]],5:[["50","Hab 3","147"],["114","120","Rev 15"]],6:[["91","Deut 32","8"],null]},
+3:{v:["112","115","Phil 2"],0:[["92","Dan 3:57–88, 56","148"],["109","110","Rev 19"]],1:[["83","Is 2","95"],["122","123","Eph 1"]],2:[["84","Is 26","66"],["124","130","Rev 4"]],3:[["85","Is 33","97"],["125","126","Col 1"]],4:[["86","Is 40","98"],["131 i","131 ii","Rev 11"]],5:[["50","Jer 14","99"],["134 i","134 ii","Rev 15"]],6:[["118 (145–152)","Wis 9","116"],null]},
+4:{v:["121","129","Phil 2"],0:[["117","Dan 3:52–57","150"],["109","111","Rev 19"]],1:[["89","Is 42","134"],["135 i","135 ii","Eph 1"]],2:[["100","Dan 3","143"],["136","137","Rev 4"]],3:[["107","Is 61","145"],["138 i","138 ii","Col 1"]],4:[["142","Is 66","146"],["143 i","143 ii","Rev 11"]],5:[["50","Tob 13","147"],["144 i","144 ii","Rev 15"]],6:[["91","Ezek 36","8"],null]}};
+// Greek/Vulgate psalm number -> Hebrew (the book's numbering)
+function heb(ref){if(ref==="18a")return "Ps 19:2–7 (18A)";const m=/^(\d+)(a|b)?(?:\s+(i|ii)|\s*\((.+)\))?$/.exec(ref);if(!m)return ref;
+  const n=+m[1],part=m[2],sec=m[3],vv=m[4];
+  const H=n<=8?n:n===9?"9–10":n<=112?n+1:n===113?(part==="a"?114:part==="b"?115:"114–115"):n===114?"116:1–9":n===115?"116:10–19":n<=145?n+1:n===146?"147:1–11":n===147?"147:12–20":n;
+  const g=n+(part&&n!==113?part.toUpperCase():"");
+  return "Ps "+H+(vv?":"+vv:"")+(part&&n!==113?part.toUpperCase():"")+(sec?" "+sec:"")+(String(H)===String(n)&&!part?"":" ("+g+")");}
+const fmtRef=x=>/^\d+(a|b)?(\s+(i|ii)|\s*\(.+\))?$/.test(x)?heb(x):x;
+function psalterWeek(d){const C=TD.cday(d),w=d.getUTCDay();
+  if(C.season==="Advent")return C.week;
+  if(C.season==="Lent"||C.season==="Holy Week")return C.week<=0?4:((C.week-1)%4)+1;
+  if(C.season==="Easter")return ((C.week-1)%4)+1;
+  if(C.season==="Ordinary Time"){let n=C.week;if(!n){const sun=TD.add(d,-w);n=TD.cday(sun).week;if(!n)return 0;if(w===0)n=TD.cday(d).week}return ((n-1)%4)+1}
+  return 0;}
+function isProper(d){const C=TD.cday(d);return C.rank==="Solemnity"||C.rank==="Feast"||C.season==="Christmas"||C.season==="Easter Triduum"||(C.season==="Easter"&&C.octave)||!psalterWeek(d)}
+function officeItem(d,hour){
+  const C=TD.cday(d),wd=d.getUTCDay();
+  let day=d,label=hour==="morning"?"Lauds psalms":"Vespers psalms",refs=null;
+  if(hour==="evening"&&wd===6){day=TD.add(d,1);label="Vespers psalms (first Vespers of Sunday)";}
+  const wk=psalterWeek(day),Cd=TD.cday(day);
+  if(!isProper(day)){
+    if(hour==="morning")refs=PS[wk][wd][0];
+    else if(wd===6)refs=PS[wk].v;
+    else{refs=PS[wk][wd][1].slice();if(wd===0&&(Cd.season==="Lent"||Cd.season==="Holy Week"))refs[2]="1 Pet 2";}
+  }
+  const t=refs?`${label}, Week ${["","I","II","III","IV"][wk]}: ${refs.map(fmtRef).join("; ")}`:`${label}: proper to ${Cd.name||Cd.season} (see your breviary)`;
+  return {t};
+}
 function findSec(key,s){const secs=BOOK[key].sections;if(!s)return -1;const t=norm(s);
   let i=secs.findIndex(x=>x.lv&&norm(x.h)===t);if(i<0)i=secs.findIndex(x=>x.lv&&norm(x.h).startsWith(t.split(" ").slice(0,3).join(" ")));return i}
 
@@ -188,7 +223,10 @@ function render(){
     const H=p.hours.find(h=>h.id===id),key=HOURS.find(h=>h[0]===id)[2];
     const win=[H.from&&"from "+fmt(H.from),H.until&&"until "+fmt(H.until)].filter(Boolean).join(" ")+(H.times||[]).map(t=>` · ${t[0]} ${fmt(t[1])}`).join("");
     const alerts=id==="morning"?p.fasts.map(x=>`<div class="alert"><b>${esc(x.name)}${x.tomorrow?" (tomorrow)":""}</b>: from ${fmt(x.begins)} until ${fmt(x.ends)}</div>`).join(""):"";
-    v.innerHTML=alerts+`<section class="guide"><h2>${esc(H.title)} · ${esc(H.sub)}</h2><div class="win ui">${esc(win)}${H.heb?" · prayers of "+esc(H.heb):""}</div><ul>${H.items.map(i=>item(i,key)).join("")}</ul></section>`+renderNote(key,short,"h");
+    let its=H.items.map(i=>item(i,key));
+    if(id==="morning"||id==="evening"){const o=officeItem(cur,id),at=id==="morning"?H.items.findIndex(i=>/Invitatory/.test(i.t))+1:H.items.findIndex(i=>/Lucernarium/.test(i.t))+1;
+      its.splice(Math.max(at,0),0,`<li class="add"><span class="mk">+</span><span>${esc(o.t)}</span></li>`);}
+    v.innerHTML=alerts+`<section class="guide"><h2>${esc(H.title)} · ${esc(H.sub)}</h2><div class="win ui">${esc(win)}${H.heb?" · prayers of "+esc(H.heb):""}</div><ul>${its.join("")}</ul></section>`+renderNote(key,short,"h");
   } else if(id==="day"){
     const V=p.C.vic,Z=p.Z;
     const rows=[["Dawn",Z.alot],["Sunrise",Z.sunrise],["Shema by",Z.shma],["Amidah by",Z.tefila],["Midday",Z.chatzot],["Mincha from",Z.minchaG],["Sunset",Z.sunset],["Nightfall",Z.tzeit],["Midnight",Z.chatzotNight]];
