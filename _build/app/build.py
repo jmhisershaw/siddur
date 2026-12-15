@@ -137,6 +137,7 @@ def build_file(key):
 def main():
     os.makedirs(os.path.join(OUT, "Music"), exist_ok=True)
     shutil.copy(os.path.join(HERE, "index.html"), os.path.join(OUT, "index.html"))
+    shutil.copytree(os.path.join(HERE, "fonts"), os.path.join(OUT, "fonts"), dirs_exist_ok=True)
     book = {k: build_file(k) for k in KEYS}
     json.dump(book, open(os.path.join(OUT, "book.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     used = set()
