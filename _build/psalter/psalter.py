@@ -17,21 +17,81 @@ def P(h, v=None, g=None): return ("ps", h, v, g)
 def K(ref, title, heb=None): return ("cant", ref, title, heb)   # heb: Sefaria ref if a Hebrew original exists
 
 WEEK1 = [
-    ("Sunday", "Evening Prayer I (Saturday evening)", [P(141, None, "140"), P(142, None, "141"), K("Phil 2:6–11", "Christ, God's holy servant")]),
-    ("Sunday", "Morning Prayer", [P(63, "2-9", "62"), K("Dan 3:57–88, 56", "Let all creation praise the Lord"), P(149, None, "149")]),
-    ("Sunday", "Evening Prayer II", [P(110, "1-5,7", "109"), P(114, None, "113A"), K("Rev 19:1–7", "The wedding of the Lamb (in Lent: 1 Pet 2:21–24)")]),
-    ("Monday", "Morning Prayer", [P(5, "2-10,12-13", "5"), K("1 Chr 29:10–13", "Glory and honour are due to God alone", "1 Chronicles 29:10-13"), P(29, None, "28")]),
-    ("Monday", "Evening Prayer", [P(11, None, "10"), P(15, None, "14"), K("Eph 1:3–10", "God our Saviour")]),
-    ("Tuesday", "Morning Prayer", [P(24, None, "23"), K("Tob 13:1–8", "God punishes and saves")]  + [P(33, None, "32")]),
-    ("Tuesday", "Evening Prayer", [P(20, None, "19"), P(21, "2-8,14", "20"), K("Rev 4:11; 5:9, 10, 12", "Hymn of the redeemed")]),
-    ("Wednesday", "Morning Prayer", [P(36, None, "35"), K("Jdt 16:1–2, 13–15", "God, creator of the world and protector of his people"), P(47, None, "46")]),
-    ("Wednesday", "Evening Prayer", [P(27, "1-6", "26 i"), P(27, "7-14", "26 ii"), K("Col 1:12–20", "Christ the firstborn of all creation")]),
-    ("Thursday", "Morning Prayer", [P(57, None, "56"), K("Jer 31:10–14", "The happiness of a people that has been redeemed", "Jeremiah 31:10-14"), P(48, None, "47")]),
-    ("Thursday", "Evening Prayer", [P(30, None, "29"), P(32, None, "31"), K("Rev 11:17–18; 12:10b–12a", "The judgement of God")]),
-    ("Friday", "Morning Prayer", [P(51, None, "50"), K("Is 45:15–25", "People of all nations will turn to the Lord", "Isaiah 45:15-25"), P(100, None, "99")]),
-    ("Friday", "Evening Prayer", [P(41, None, "40"), P(46, None, "45"), K("Rev 15:3–4", "Hymn of adoration")]),
-    ("Saturday", "Morning Prayer", [P(119, "145-152", "118 (145–152)"), K("Ex 15:1–4a, 8–13, 17–18", "Hymn of victory after crossing the Red Sea", "Exodus 15:1-18"), P(117, None, "116")]),
+    ("Sunday", "Evening Prayer I (Saturday evening)", [P(141, None, "140"), P(142, None, "141"), K("Phil 2:6–11", "Christ emptied himself and is exalted")]),
+    ("Sunday", "Morning Prayer", [P(63, "2-9", "62"), K("Dan 3:57–88, 56", "All creation blesses the Lord (Song of the Three)"), P(149, None, "149")]),
+    ("Sunday", "Evening Prayer II", [P(110, "1-5,7", "109"), P(114, None, "113A"), K("Rev 19:1–7", "Alleluia: the marriage feast of the Lamb (in Lent: 1 Pet 2:21–24)")]),
+    ("Monday", "Morning Prayer", [P(5, "2-10,12-13", "5"), K("1 Chr 29:10–13", "David blesses the Lord before the assembly", "1 Chronicles 29:10-13"), P(29, None, "28")]),
+    ("Monday", "Evening Prayer", [P(11, None, "10"), P(15, None, "14"), K("Eph 1:3–10", "Blessed be the God who chose us in Christ")]),
+    ("Tuesday", "Morning Prayer", [P(24, None, "23"), K("Tob 13:1–8", "Tobit's song of the God who afflicts and heals")]  + [P(33, None, "32")]),
+    ("Tuesday", "Evening Prayer", [P(20, None, "19"), P(21, "2-8,14", "20"), K("Rev 4:11; 5:9, 10, 12", "Worthy is the Lamb who was slain")]),
+    ("Wednesday", "Morning Prayer", [P(36, None, "35"), K("Jdt 16:1–2, 13–15", "Judith's new song"), P(47, None, "46")]),
+    ("Wednesday", "Evening Prayer", [P(27, "1-6", "26 i"), P(27, "7-14", "26 ii"), K("Col 1:12–20", "Christ, image of the invisible God")]),
+    ("Thursday", "Morning Prayer", [P(57, None, "56"), K("Jer 31:10–14", "The Lord gathers scattered Israel", "Jeremiah 31:10-14"), P(48, None, "47")]),
+    ("Thursday", "Evening Prayer", [P(30, None, "29"), P(32, None, "31"), K("Rev 11:17–18; 12:10b–12a", "The kingdom of our God has come")]),
+    ("Friday", "Morning Prayer", [P(51, None, "50"), K("Is 45:15–25", "Turn to me and be saved, all the ends of the earth", "Isaiah 45:15-25"), P(100, None, "99")]),
+    ("Friday", "Evening Prayer", [P(41, None, "40"), P(46, None, "45"), K("Rev 15:3–4", "The song of Moses and the Lamb")]),
+    ("Saturday", "Morning Prayer", [P(119, "145-152", "118 (145–152)"), K("Ex 15:1–4a, 8–13, 17–18", "The song of the sea", "Exodus 15:1-18"), P(117, None, "116")]),
 ]
+
+PHIL = K("Phil 2:6–11", "Christ emptied himself and is exalted")
+REV19 = K("Rev 19:1–7", "Alleluia: the marriage feast of the Lamb (in Lent: 1 Pet 2:21–24)")
+EPH = K("Eph 1:3–10", "Blessed be the God who chose us in Christ")
+REV4 = K("Rev 4:11; 5:9, 10, 12", "Worthy is the Lamb who was slain")
+COL = K("Col 1:12–20", "Christ, image of the invisible God")
+REV11 = K("Rev 11:17–18; 12:10b–12a", "The kingdom of our God has come")
+REV15 = K("Rev 15:3–4", "The song of Moses and the Lamb")
+DAN3A = K("Dan 3:57–88, 56", "All creation blesses the Lord (Song of the Three)")
+DAN3B = K("Dan 3:52–57", "Blessed are you, Lord, God of our fathers (Song of the Three)")
+
+WEEK2 = [
+    ("Sunday", "Evening Prayer I (Saturday evening)", [P(119, "105-112", "118 (105–112)"), P(16, None, "15"), PHIL]),
+    ("Sunday", "Morning Prayer", [P(118, None, "117"), DAN3B, P(150, None, "150")]),
+    ("Sunday", "Evening Prayer II", [P(110, "1-5,7", "109"), P(115, None, "113B"), REV19]),
+    ("Monday", "Morning Prayer", [P(42, "2-12", "41"), K("Sir 36:1–7, 13–16", "Have mercy on us, Lord, and gather all the tribes of Jacob"), P(19, "2-7", "18A")]),
+    ("Monday", "Evening Prayer", [P(45, "2-10", "44 i"), P(45, "11-18", "44 ii"), EPH]),
+    ("Tuesday", "Morning Prayer", [P(43, None, "42"), K("Is 38:10–14, 17–20", "Hezekiah's prayer when he recovered", "Isaiah 38:10-20"), P(65, "2-14", "64")]),
+    ("Tuesday", "Evening Prayer", [P(49, "2-13", "48 i"), P(49, "14-21", "48 ii"), REV4]),
+    ("Wednesday", "Morning Prayer", [P(77, "2-21", "76"), K("1 Sam 2:1–10", "Hannah's song", "1 Samuel 2:1-10"), P(97, None, "96")]),
+    ("Wednesday", "Evening Prayer", [P(62, "2-13", "61"), P(67, "2-8", "66"), COL]),
+    ("Thursday", "Morning Prayer", [P(80, "2-20", "79"), K("Is 12:1–6", "Draw water with joy from the springs of salvation", "Isaiah 12:1-6"), P(81, "2-17", "80")]),
+    ("Thursday", "Evening Prayer", [P(72, "1-11", "71 i"), P(72, "12-19", "71 ii"), REV11]),
+    ("Friday", "Morning Prayer", [P(51, "3-21", "50"), K("Hab 3:2–4, 13a, 15–19", "Habakkuk's prayer: in wrath remember mercy", "Habakkuk 3:2-19"), P(147, "12-20", "147")]),
+    ("Friday", "Evening Prayer", [P(116, "1-9", "114"), P(121, None, "120"), REV15]),
+    ("Saturday", "Morning Prayer", [P(92, "2-16", "91"), K("Deut 32:1–12", "The song of Moses: the Lord's care for his people", "Deuteronomy 32:1-12"), P(8, "2-10", "8")]),
+]
+WEEK3 = [
+    ("Sunday", "Evening Prayer I (Saturday evening)", [P(113, None, "112"), P(116, "10-19", "115"), PHIL]),
+    ("Sunday", "Morning Prayer", [P(93, None, "92"), DAN3A, P(148, None, "148")]),
+    ("Sunday", "Evening Prayer II", [P(110, "1-5,7", "109"), P(111, None, "110"), REV19]),
+    ("Monday", "Morning Prayer", [P(84, "2-13", "83"), K("Is 2:2–5", "The mountain of the Lord's house", "Isaiah 2:2-5"), P(96, None, "95")]),
+    ("Monday", "Evening Prayer", [P(123, None, "122"), P(124, None, "123"), EPH]),
+    ("Tuesday", "Morning Prayer", [P(85, "2-14", "84"), K("Is 26:1–4, 7–9, 12", "A strong city: the song of the righteous", "Isaiah 26:1-12"), P(67, "2-8", "66")]),
+    ("Tuesday", "Evening Prayer", [P(125, None, "124"), P(131, None, "130"), REV4]),
+    ("Wednesday", "Morning Prayer", [P(86, None, "85"), K("Is 33:13–16", "Who can dwell with the devouring fire?", "Isaiah 33:13-16"), P(98, None, "97")]),
+    ("Wednesday", "Evening Prayer", [P(126, None, "125"), P(127, None, "126"), COL]),
+    ("Thursday", "Morning Prayer", [P(87, None, "86"), K("Is 40:10–17", "The Lord comes as shepherd and creator", "Isaiah 40:10-17"), P(99, None, "98")]),
+    ("Thursday", "Evening Prayer", [P(132, "1-10", "131 i"), P(132, "11-18", "131 ii"), REV11]),
+    ("Friday", "Morning Prayer", [P(51, "3-21", "50"), K("Jer 14:17–21", "Lament in time of famine and war", "Jeremiah 14:17-21"), P(100, None, "99")]),
+    ("Friday", "Evening Prayer", [P(135, "1-12", "134 i"), P(135, "13-21", "134 ii"), REV15]),
+    ("Saturday", "Morning Prayer", [P(119, "145-152", "118 (145–152)"), K("Wis 9:1–6, 9–11", "Solomon's prayer for wisdom"), P(117, None, "116")]),
+]
+WEEK4 = [
+    ("Sunday", "Evening Prayer I (Saturday evening)", [P(122, None, "121"), P(130, None, "129"), PHIL]),
+    ("Sunday", "Morning Prayer", [P(118, None, "117"), DAN3B, P(150, None, "150")]),
+    ("Sunday", "Evening Prayer II", [P(110, "1-5,7", "109"), P(112, None, "111"), REV19]),
+    ("Monday", "Morning Prayer", [P(90, None, "89"), K("Is 42:10–16", "Sing to the Lord a new song", "Isaiah 42:10-16"), P(135, "1-12", "134")]),
+    ("Monday", "Evening Prayer", [P(136, "1-9", "135 i"), P(136, "10-26", "135 ii"), EPH]),
+    ("Tuesday", "Morning Prayer", [P(101, None, "100"), K("Dan 3:26, 27, 29, 34–41", "Azariah's prayer in the furnace"), P(144, "1-10", "143")]),
+    ("Tuesday", "Evening Prayer", [P(137, "1-6", "136"), P(138, None, "137"), REV4]),
+    ("Wednesday", "Morning Prayer", [P(108, "2-7", "107"), K("Is 61:10–62:5", "Jerusalem clothed in salvation", ["Isaiah 61:10-11", "Isaiah 62:1-5"]), P(146, None, "145")]),
+    ("Wednesday", "Evening Prayer", [P(139, "1-12", "138 i"), P(139, "13-18,23-24", "138 ii"), COL]),
+    ("Thursday", "Morning Prayer", [P(143, "1-11", "142"), K("Is 66:10–14a", "Rejoice with Jerusalem", "Isaiah 66:10-14"), P(147, "1-11", "146")]),
+    ("Thursday", "Evening Prayer", [P(144, "1-8", "143 i"), P(144, "9-15", "143 ii"), REV11]),
+    ("Friday", "Morning Prayer", [P(51, "3-21", "50"), K("Tob 13:8–11, 13–15", "Jerusalem rebuilt: Tobit's song"), P(147, "12-20", "147")]),
+    ("Friday", "Evening Prayer", [P(145, "1-13", "144 i"), P(145, "14-21", "144 ii"), REV15]),
+    ("Saturday", "Morning Prayer", [P(92, "2-16", "91"), K("Ezek 36:24–28", "A new heart and a new spirit", "Ezekiel 36:24-28"), P(8, "2-10", "8")]),
+]
+
 # NB verse selections marked here (63:2-9, 110:1-5,7, 5:2-10,12-13, 21:2-8,14) are the Liturgy of the Hours'
 # omissions as far as known; each psalm is flagged 'check verses against the breviary' in the note.
 
@@ -90,13 +150,15 @@ def cant_block(ref, title, heb):
     lines = [f"#### Canticle: {ref}", f"*{title}*", "",
              "> [!antiphon] Antiphon (Collins)", "> *Paste from Morning and Evening Prayer.*", ""]
     if heb:
-        d, text = sefaria(heb)
-        vs = flatten(text)
-        a = int(re.search(r":(\d+)", heb).group(1))
-        rows = ["| עברית |", "| --- |"] + [f"| <sup>{a + k}</sup> {clean(v)}<br>*{translit(clean(v))}* |" for k, v in enumerate(vs)]
-        lines += rows + ["", "*Hebrew given for the whole passage; the breviary uses the verses in the reference above.*", ""]
+        rows = ["| עברית |", "| --- |"]
+        for hr in ([heb] if isinstance(heb, str) else heb):
+            d, text = sefaria(hr)
+            vs = flatten(text)
+            ch, a = re.search(r"(\d+):(\d+)", hr).groups()
+            rows += [f"| <sup>{ch}:{int(a) + k}</sup> {clean(v)}<br>*{translit(clean(v))}* |" for k, v in enumerate(vs)]
+        lines += rows + ["", "*Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*", ""]
     else:
-        lines += ["*No Hebrew original in the Tanakh (Greek text). English and Latin to follow.*", ""]
+        lines += ["*No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*", ""]
     lines += ["> [!nrsv]- English (NRSV)", "> *Paste from your NRSV.*", ""]
     return "\n".join(lines)
 
@@ -119,7 +181,7 @@ has_short_form: false
 hebrew_source: ["Sefaria Tanach with Nikkud"]
 english: ["NRSV (to paste)"]
 hebrew_checked:
-status_note: "Week I drafted 15 Dec 2026; Weeks II–IV, canticle texts and Latin chant to follow. Verse selections to check against the breviary."
+status_note: "Weeks I–IV drafted 15 Dec 2026; Greek canticle texts and Latin chant to follow. Verse selections to check against the breviary."
 ---
 # The Psalter of Morning and Evening Prayer
 
@@ -132,6 +194,6 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 """
 
 if __name__ == "__main__":
-    body = FRONT + "\n" + build(1, WEEK1) + "\n"
+    body = FRONT + "\n" + "\n".join(build(i + 1, w) for i, w in enumerate([WEEK1, WEEK2, WEEK3, WEEK4])) + "\n"
     open("/home/claude/psalter/17 Psalter.md", "w", encoding="utf-8").write(body)
     print(len(body.splitlines()), "lines;", body.count("#### "), "psalms and canticles")

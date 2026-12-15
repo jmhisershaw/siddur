@@ -24,3 +24,9 @@ app/    The phone/desktop web app (a private claude.ai artifact)
                    Then republish app/site/ to the artifact.
 
 Generated files (app/site/, gb/, jgabc/) are not kept here.
+
+psalter/  The Lauds and Vespers psalter (../17 Psalter.md)
+  psalter.py       The four weeks (Liturgy Office of England and Wales table), Hebrew from Sefaria's
+                   "Tanach with Nikkud" (public domain), empty slots for Collins antiphons and NRSV.
+                   python3 psalter.py   (needs internet access to sefaria.org)
+  translit.py      Transliteration in the book's style (98.7% word agreement with the book's own lines).
