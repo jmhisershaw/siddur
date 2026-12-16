@@ -15,7 +15,8 @@ hebrew_checked:
 
 ---
 
-## I. On waking
+## Before the Office: on waking
+*Said on waking, before the hour itself begins.*
 
 ### Modeh Ani ◆
 | עברית | English |
@@ -25,7 +26,6 @@ hebrew_checked:
 
 > [!music]- Sung (Hebrew): Modeh Ani
 > No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [Modeh Ani](https://www.zemirotdatabase.org/view_song.php?id=446)
-
 
 ### Washing the hands
 | עברית                                                                                                              | English                                                                                                                                          |
@@ -77,7 +77,7 @@ hebrew_checked:
 > Blind, captive, bowed down: compare Luke 4:18 (Isa 61:1).
 
 ### Birchot HaTorah – Blessings over the Torah ◆
-*Say these before any study. They make the day's research a commandment fulfilled.*
+*Say these once each morning, before reading Scripture. They cover the day's Torah, however little time there is for it.*
 
 | עברית | English |
 | --- | --- |
@@ -89,7 +89,7 @@ hebrew_checked:
 | בָּרוּךְ אַתָּה יְהוָה אֱלֹהֵינוּ מֶלֶךְ הָעוֹלָם, אֲשֶׁר בָּחַר בָּנוּ מִכָּל הָעַמִּים וְנָתַן לָנוּ אֶת־תּוֹרָתוֹ.<br>*Baruch atah Adonai eloheinu melech ha'olam, asher bachar banu mikol ha'amim venatan lanu et-torato.* | Blessed are you, LORD our God, King of the universe, who chose us from all the peoples and gave us his Torah. |
 | בָּרוּךְ אַתָּה יְהוָה, נוֹתֵן הַתּוֹרָה.<br>*Baruch atah Adonai, noten hatorah.* | Blessed are you, LORD, Giver of the Torah. |
 
-*Then read the priestly blessing (Num 6:24–26) as the first Torah study of the day.*
+*Then read the priestly blessing (Num 6:24–26) as the day's first words of Torah.*
 
 ---
 
@@ -106,7 +106,7 @@ hebrew_checked:
 
 > *Hebrew: Aaron Eby,* First Steps in Messianic Jewish Prayer *(First Fruits of Zion), composed by FFOZ on the model of the Hasidic declarations of attachment said before prayer; my English. Built from John 6:35, 1:9, Heb 5:9, John 15:4–5, 14:10–11, 17:21 and 2 Cor 13:13.*
 
-## II. The invitatory (the shared hinge) ◆
+## 1. Introduction and invitatory ◆
 *Sign the lips with the cross.*
 
 | עברית | English |
@@ -114,7 +114,6 @@ hebrew_checked:
 | אֲדֹנָי שְׂפָתַי תִּפְתָּח, וּפִי יַגִּיד תְּהִלָּתֶךָ.<br>*Adonai sefatai tiftach, ufi yagid tehilatecha.* | O Lord, open my lips, and my mouth shall declare your praise. (Ps 51:17) |
 
 *Domine, labia mea aperies, et os meum annuntiabit laudem tuam.*
-
 
 | עברית | English |
 | --- | --- |
@@ -124,8 +123,93 @@ hebrew_checked:
 
 > *Hebrew: the Saint James Vicariate's Hebrew Rosary (see [[12 The Rosary#Glory Be]]).*
 
+### Invitatory antiphon
+*Say the antiphon before Psalm 95, and again after it (and after each section, if you sing it).*
+
+*Antiphons: the seasonal invitatories of the Roman Office, in Latin; English my translation. In Ordinary Time the breviary varies the antiphon by week and day; the two here are the traditional Sunday and weekday ones. If Collins gives a different one, use it.*
+
+#### Advent, to 16 December
+%% when: inv-adv1 %%
+*Regem venturum Dominum, venite, adoremus.*
+
+The Lord, the King who is to come: come, let us adore him.
+
+#### Advent, 17 to 24 December
+%% when: inv-adv2 %%
+*Prope est iam Dominus: venite, adoremus.*
+
+The Lord is now close at hand: come, let us adore him.
+
+> [!music]- Sung: Prope est iam Dominus (Latin)
+> ![[inv-prope-est.png]]
+> *Score:* Liber nocturnalis (1930), via GregoBase.
+
+#### Christmas, to 5 January
+%% when: inv-xmas %%
+*Christus natus est nobis: venite, adoremus.*
+
+Christ is born for us: come, let us adore him.
+
+> [!music]- Sung: Christus natus est nobis (Latin)
+> ![[inv-christus-natus.png]]
+> *Score:* Liber nocturnalis (1930), via GregoBase.
+
+#### Epiphany to the Baptism of the Lord
+%% when: inv-epiph %%
+*Christus apparuit nobis: venite, adoremus.*
+
+Christ has appeared to us: come, let us adore him.
+
+> [!music]- Sung: Christus apparuit nobis (Latin)
+> ![[inv-christus-apparuit.png]]
+> *Score:* Liber Usualis (1961), p. 368, via GregoBase.
+
+#### Lent
+%% when: inv-lent %%
+*Christum Dominum, pro nobis tentatum et passum, venite, adoremus.*
+
+Christ the Lord, tempted and suffering for us: come, let us adore him.
+
+#### Holy Week and the Triduum
+%% when: inv-hw %%
+*Christum Dominum, pro nobis passum, venite, adoremus.*
+
+Christ the Lord, who suffered for us: come, let us adore him.
+
+#### Easter
+%% when: inv-easter %%
+*Surrexit Dominus vere, alleluia.*
+
+The Lord is risen indeed, alleluia.
+
+#### Pentecost
+%% when: inv-pent %%
+*Alleluia, Spiritus Domini replevit orbem terrarum: venite, adoremus, alleluia.*
+
+Alleluia, the Spirit of the Lord has filled the whole world: come, let us adore him, alleluia.
+
+#### Sundays and solemnities in Ordinary Time
+%% when: inv-otsun %%
+*Populus Domini et oves pascuae eius: venite, adoremus.*
+
+We are the Lord's people, the sheep of his pasture: come, let us adore him (Ps 95:7).
+
+> [!music]- Sung: Populus Domini et oves pascuae eius (Latin)
+> ![[inv-populus-domini.png]]
+> *Score:* Liber nocturnalis (1930), via GregoBase.
+
+#### Weekdays in Ordinary Time
+%% when: inv-otwk %%
+*Dominum, qui fecit nos, venite, adoremus.*
+
+The Lord who made us: come, let us adore him (Ps 95:6).
+
+> [!music]- Sung: Dominum (Latin)
+> ![[inv-dominum-qui-fecit.png]]
+> *Score:* Liber nocturnalis (1930), via GregoBase.
+
 ### Psalm 95 – Venite
-*Antiphon (Advent):* The Lord, the King who is to come: come, let us adore him.
+*With the invitatory antiphon above.*
 
 | עברית | English |
 | --- | --- |
@@ -143,33 +227,20 @@ hebrew_checked:
 
 > Ps 95 also opens Kabbalat Shabbat on Friday night, and Hebrews 3–4 reads it as an invitation to God's Sabbath rest.
 
-> [!music]- Sung: Venite with Advent invitatory (Latin, mode 2)
+*English: Psalm 95, in your Bible.*
+
+> [!music]- Sung: Venite with the Advent invitatory (Latin, mode 2)
 > ![[venite.png]]
-> *Score:* Antiphon Regem venturum: Liber nocturnalis (1930), p. 57; Venite: Nocturnale Romanum (2002), p. XXII; via GregoBase. Repeat the antiphon as marked.
+> *Score:* Antiphon Regem venturum: Liber nocturnalis (1930), p. 57; Venite: Nocturnale Romanum (2002), p. XXII; via GregoBase. Repeat the antiphon as marked. The Venite is in mode 2, so the 17–24 December antiphon fits it too; in other seasons say the psalm, or sing the antiphon alone.
 
 ---
 
-## III. Psalms of praise
-- **Full:** the Lauds psalms for the day (four-week psalter, via Universalis). They end, as Pesukei de-Zimra does, with the *Laudate* psalms (Pss 148–150).
-- ◆ **Short:** Psalm 150.
+## 2. Hymn
 
-### Psalm 150 ◆
-| עברית | English |
-| --- | --- |
-| הַלְלוּ יָהּ הַלְלוּ־אֵל בְּקָדְשׁוֹ הַלְלוּהוּ בִּרְקִיעַ עֻזּוֹ׃<br>*Halelu Yah halelu-el bekodsho haleluhu birkia uzo.* | Hallelujah! Praise God in his sanctuary; praise him in his mighty firmament. |
-| הַלְלוּהוּ בִגְבוּרֹתָיו הַלְלוּהוּ כְּרֹב גֻּדְלוֹ׃<br>*Haleluhu vigvurotav haleluhu kerov gudlo.* | Praise him for his mighty deeds; praise him for his abundant greatness. |
-| הַלְלוּהוּ בְּתֵקַע שׁוֹפָר הַלְלוּהוּ בְּנֵבֶל וְכִנּוֹר׃<br>*Haleluhu beteka shofar haleluhu benevel vechinor.* | Praise him with the blast of the shofar; praise him with harp and lyre. |
-| הַלְלוּהוּ בְתֹף וּמָחוֹל הַלְלוּהוּ בְּמִנִּים וְעוּגָב׃<br>*Haleluhu vetof umachol haleluhu beminim ve'ugav.* | Praise him with drum and dance; praise him with strings and pipe. |
-| הַלְלוּהוּ בְצִלְצְלֵי־שָׁמַע הַלְלוּהוּ בְּצִלְצְלֵי תְרוּעָה׃<br>*Haleluhu vetziltzelei-shama haleluhu betziltzelei teru'ah.* | Praise him with sounding cymbals; praise him with clashing cymbals. |
-| כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ הַלְלוּ־יָהּ׃<br>*Kol haneshamah tehalel Yah halelu-Yah.* | Let everything that has breath praise the LORD. Hallelujah! |
-
-> *With a toddler:* drum and dance are in the text. Let her bang something.
-
-> [!music]- Sung: Psalm 150, Laudate Dominum (Latin, tone 8G)
-> ![[ps-150.png]]
-> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+*A hymn from Morning and Evening Prayer. On Shabbat, Sundays and feasts, the Gloria: the Church's great morning hymn, still sung at daybreak in the Eastern Church.*
 
 ### Gloria (Shabbat, Sundays and feasts)
+%% when: gloria %%
 *Not in Advent or Lent, except on solemnities.* *Hebrew: Saint James Vicariate Mass texts, with יְהוָה where the Vicariate prints ה׳. English: my translation of the Hebrew.*
 
 | עברית | English |
@@ -196,7 +267,30 @@ hebrew_checked:
 > ![[gloria-viii.png]]
 > *Score:* Liber Usualis (1961), p. 37, via GregoBase.
 
-## IV. The Shema and its blessings
+## 3. Psalmody
+
+- **Full:** the psalms of the day from [[17 Psalter]], each with its antiphon: a psalm, an Old Testament canticle and a psalm. The app sets them out here.
+- ◆ **Short:** Psalm 150, the last of the *Laudate* psalms with which Pesukei de-Zimra ends.
+
+### Psalm 150 ◆
+| עברית | English |
+| --- | --- |
+| הַלְלוּ יָהּ הַלְלוּ־אֵל בְּקָדְשׁוֹ הַלְלוּהוּ בִּרְקִיעַ עֻזּוֹ׃<br>*Halelu Yah halelu-el bekodsho haleluhu birkia uzo.* | Hallelujah! Praise God in his sanctuary; praise him in his mighty firmament. |
+| הַלְלוּהוּ בִגְבוּרֹתָיו הַלְלוּהוּ כְּרֹב גֻּדְלוֹ׃<br>*Haleluhu vigvurotav haleluhu kerov gudlo.* | Praise him for his mighty deeds; praise him for his abundant greatness. |
+| הַלְלוּהוּ בְּתֵקַע שׁוֹפָר הַלְלוּהוּ בְּנֵבֶל וְכִנּוֹר׃<br>*Haleluhu beteka shofar haleluhu benevel vechinor.* | Praise him with the blast of the shofar; praise him with harp and lyre. |
+| הַלְלוּהוּ בְתֹף וּמָחוֹל הַלְלוּהוּ בְּמִנִּים וְעוּגָב׃<br>*Haleluhu vetof umachol haleluhu beminim ve'ugav.* | Praise him with drum and dance; praise him with strings and pipe. |
+| הַלְלוּהוּ בְצִלְצְלֵי־שָׁמַע הַלְלוּהוּ בְּצִלְצְלֵי תְרוּעָה׃<br>*Haleluhu vetziltzelei-shama haleluhu betziltzelei teru'ah.* | Praise him with sounding cymbals; praise him with clashing cymbals. |
+| כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ הַלְלוּ־יָהּ׃<br>*Kol haneshamah tehalel Yah halelu-Yah.* | Let everything that has breath praise the LORD. Hallelujah! |
+
+> *With a toddler:* drum and dance are in the text. Let her bang something.
+
+*English: Psalm 150, in your Bible.*
+
+> [!music]- Sung: Psalm 150, Laudate Dominum (Latin, tone 8G)
+> ![[ps-150.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+
+## 4. The word: the Shema and its blessings
 ![[08 The Shema and Its Blessings#Yotzer Or – Creator of light]]
 ![[08 The Shema and Its Blessings#Ahavah Rabbah – Great love]]
 ![[08 The Shema and Its Blessings#The Shema]]
@@ -208,13 +302,15 @@ hebrew_checked:
 
 ---
 
-## V. The Amidah
+## 5. The Amidah (once a day) ◆
+*Prayed once a day, here in the morning, straight after "who redeemed Israel".*
+
 - **Full:** [[07 The Amidah]], with Sim Shalom.
 - ◆ **Short:** blessings 1–3, *Havinenu*, then blessings 17–19. See [[07 The Amidah#Short form – Havinenu]].
 
 ---
 
-## VI. The word
+## 6. Reading and responsory
 - **Reading:** the short reading from Lauds for the day, *or* a few verses of the week's Torah portion (*parashah*).
 - **Silence.**
 - **Responsory:**
@@ -225,7 +321,10 @@ hebrew_checked:
 
 ---
 
-## VII. Benedictus – Song of Zechariah (Luke 1:68–79) ◆
+## 7. Benedictus – Song of Zechariah (Luke 1:68–79) ◆
+> [!antiphon] Antiphon (Collins)
+> *Paste from Morning and Evening Prayer.*
+
 *Sign yourself with the cross. Zechariah is a priest of Israel, singing at the Temple's incense hour (Luke 1:9–10) of the dawn of redemption.*
 
 Blessed be the Lord, the God of Israel, for he has visited his people and redeemed them.
@@ -244,11 +343,12 @@ by which the Dawn from on high will visit us,
 to shine on those who sit in darkness and the shadow of death,
 and to guide our feet into the way of peace.
 
+*English: Luke 1:68–79, in your Bible.*
+
 | עברית | English |
 | --- | --- |
 | כָּבוֹד לָאָב וְלַבֵּן וּלְרוּחַ הַקֹּדֶשׁ,<br>*Kavod la'av velaben ulruach hakodesh,* | Glory to the Father, and to the Son, and to the Holy Spirit, |
 | כְּפִי שֶׁהָיָה בְּרֵאשִׁית וְעַתָּה וְתָמִיד וּלְעוֹלְמֵי עוֹלָמִים. אָמֵן.<br>*Kefi shehayah bereshit ve'atah vetamid ulolmei olamim. amen.* | as it was in the beginning, is now, and ever shall be, world without end. Amen. |
-
 
 *(My translation from the Greek.)*
 
@@ -260,7 +360,8 @@ and to guide our feet into the way of peace.
 > ![[benedictus-8G.png]]
 > *Score:* Set to the simple tone 8G as the Liber Usualis (1961) sets it, pp. 212 and 776; Vulgate text.
 
-## VII-b. The Apostles' Creed (full days, Sundays)
+### The Apostles' Creed (full days, Sundays)
+%% when: creed %%
 *Israel's confession (the Shema) and the Church's, in one hour. It is said here rather than after the Shema, so as not to interrupt between "who redeemed Israel" and the Amidah.* *Hebrew: Saint James Vicariate Mass texts, with יְהוָה where the Vicariate prints ה׳. English: my translation of the Hebrew.*
 
 | עברית | English |
@@ -276,15 +377,15 @@ and to guide our feet into the way of peace.
 
 ---
 
-## VIII. Intercessions ◆
+## 8. Intercessions ◆
 Let us pray to the God of Abraham, Isaac and Jacob:
 - For the Church, and for the Jewish people, the first to hear the word of God. *Lord, hear our prayer.*
 - For my husband and our daughter, for our home and our day. *Lord, hear our prayer.*
-- For my study and teaching, that it may serve truth and love. *Lord, hear our prayer.*
+- For my work today and the people I work with, that it may serve truth and love. *Lord, hear our prayer.*
 - For the people I will meet today. *Lord, hear our prayer.*
 - *(own intentions)*
 
-## IX. Our Father
+## 9. Our Father
 | עברית | English |
 | --- | --- |
 | אָבִינוּ שֶׁבַּשָּׁמַיִם, יִתְקַדֵּשׁ שְׁמֶךָ.<br>*Avinu shebashamayim, yitkadesh shemecha.* | Our Father in heaven, hallowed be your name. |
@@ -311,15 +412,15 @@ Let us pray to the God of Abraham, Isaac and Jacob:
 >
 > *Study note: Jerome says the Gospel "according to the Hebrews" read* מָחָר, *"of tomorrow", for the bread of the fourth petition (Commentary on Matthew 6:11); Eby's Hebrew follows it:* אֶת לַחְמֵנוּ לְמָחָר תֵּן לָנוּ הַיּוֹם, *"give us today our bread for tomorrow". The book keeps the Vicariate's* לֶחֶם חֻקֵּנוּ.
 
-## X. Concluding prayer and blessing ◆
-*Collect of the day (from Universalis), or:*
+## 10. Concluding prayer and dismissal ◆
+*Collect of the day (from Morning and Evening Prayer), or:*
 
-Lord God, Creator of light, you have brought us to the beginning of this day. Open our minds to your Torah and our hearts to your Son. Guard us in all we do and teach, that our words may be true and our work done in love; through Jesus the Messiah our Lord. **Amen.**
+Lord God, Creator of light, you have brought us to the beginning of this day. Open our minds to your Torah and our hearts to your Son. Guard us in all we do and make, that our words may be true and our work done in love; through Jesus the Messiah our Lord. **Amen.**
 
 May the Lord bless us, protect us from all evil, and bring us to everlasting life. **Amen.**
 
-### Aleinu (optional, full days)
+## After the Office: Aleinu (optional, full days)
 See [[02 Afternoon - Mincha and Midday Prayer#Aleinu]].
 
 ---
-*Study as prayer:* the morning study block follows straight on. The Torah blessings above cover the day's study.
+*Into the day:* work begins from here. The Torah blessings above cover whatever Scripture you read today.

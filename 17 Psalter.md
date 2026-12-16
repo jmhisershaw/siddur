@@ -5,17 +5,18 @@ status: draft
 order: 17
 has_short_form: false
 hebrew_source: ["Sefaria Tanach with Nikkud"]
-english: ["NRSV (to paste)"]
+english: ["your Bible (references)"]
 hebrew_checked:
 status_note: "Weeks I–IV drafted 15 Dec 2026; Greek canticle texts and Latin chant to follow. Verse selections to check against the breviary."
 ---
 # The Psalter of Morning and Evening Prayer
 
-The psalms and canticles of Lauds and Vespers in the Church's four-week psalter, prayed in Hebrew beside the English of the hours. Each hour takes two psalms and a canticle; the Gospel canticle (Benedictus, Magnificat) follows from [[01 Morning - Shacharit and Lauds]] and [[03 Evening - Maariv and Vespers]]. The app shows which week and day it is.
+The psalms and canticles of Lauds and Vespers in the Church's four-week psalter, prayed in Hebrew beside the English of the hours. Each hour takes two psalms and a canticle, and Night Prayer's weekly psalms come at the end; the Gospel canticle (Benedictus, Magnificat) follows from [[01 Morning - Shacharit and Lauds]] and [[03 Evening - Maariv and Vespers]]. The app shows which week and day it is.
 
 - **Numbering:** Hebrew, as in the rest of the book; the Grail/Greek number used in *Morning and Evening Prayer* (Collins) in brackets.
 - **Hebrew:** Sefaria's *Tanach with Nikkud* (public domain), the same text as the book's other psalms. Transliteration generated in the book's style; check it as you pray.
-- **Antiphons and English:** the antiphon slot is for the Collins antiphon; the English slot for your NRSV. Both are left for you to paste.
+- **Antiphons:** the antiphon slot is for the Collins antiphon, left for you to paste.
+- **English:** read each passage in your Bible; the reference is given under the Hebrew. Verse numbers are Hebrew: where a psalm has a title, English Bibles usually number its verses one lower (two for Psalms 51, 52, 54 and 60).
 - **Verses:** where the Liturgy of the Hours leaves out verses, the heading gives the verses used. Check these against the breviary.
 
 ## Week I
@@ -39,8 +40,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> שָׁמְרֵנִי מִידֵי פַח יָקְשׁוּ לִי וּמֹקְשׁוֹת פֹּעֲלֵי אָוֶן׃<br>*Shamreni midei fach yakshu li umokshot po'alei aven.* |
 | <sup>10</sup> יִפְּלוּ בְמַכְמֹרָיו רְשָׁעִים יַחַד אָנֹכִי עַד־אֶעֱבוֹר׃<br>*Yipelu vemachmorav resha'im yachad anochi ad-e'evor.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 141, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -59,8 +59,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>7</sup> הַקְשִׁיבָה אֶל־רִנָּתִי כִּי־דַלּוֹתִי מְאֹד הַצִּילֵנִי מֵרֹדְפַי כִּי אָמְצוּ מִמֶּנִּי׃<br>*Hakshivah el-rinati ki-daloti me'od hatzileni merodfai ki amtzu mimeni.* |
 | <sup>8</sup> הוֹצִיאָה מִמַּסְגֵּר נַפְשִׁי לְהוֹדוֹת אֶת־שְׁמֶךָ בִּי יַכְתִּרוּ צַדִּיקִים כִּי תִגְמֹל עָלָי׃<br>*Hotzi'ah mimasger nafshi lehodot et-shemecha bi yachtiru tzadikim ki tigmol alai.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 142, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -72,8 +71,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Philippians 2:6–11, in your Bible.*
 
 ### Sunday · Morning Prayer
 
@@ -92,8 +90,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>8</sup> כִּי־הָיִיתָ עֶזְרָתָה לִּי וּבְצֵל כְּנָפֶיךָ אֲרַנֵּן׃<br>*Ki-hayita ezratah li uvtzel kenafecha aranen.* |
 | <sup>9</sup> דָּבְקָה נַפְשִׁי אַחֲרֶיךָ בִּי תָּמְכָה יְמִינֶךָ׃<br>*Davkah nafshi acharecha bi tamchah yeminecha.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 63:2–9, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -105,8 +102,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Daniel 3:57–88, 56, in your Bible.*
 
 #### Psalm 149
 > [!antiphon] Antiphon (Collins)
@@ -124,8 +120,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>8</sup> לֶאְסֹר מַלְכֵיהֶם בְּזִקִּים וְנִכְבְּדֵיהֶם בְּכַבְלֵי בַרְזֶל׃<br>*Lesor malcheihem bezikim venichbedeihem bechavlei varzel.* |
 | <sup>9</sup> לַעֲשׂוֹת בָּהֶם מִשְׁפָּט כָּתוּב הָדָר הוּא לְכָל־חֲסִידָיו הַלְלוּ־יָהּ׃<br>*La'asot bahem mishpat katuv hadar hu lechol-chasidav halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 149, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -144,8 +139,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>5</sup> אֲדֹנָי עַל־יְמִינְךָ מָחַץ בְּיוֹם־אַפּוֹ מְלָכִים׃<br>*Adonai al-yemincha machatz beyom-apo melachim.* |
 | <sup>7</sup> מִנַּחַל בַּדֶּרֶךְ יִשְׁתֶּה עַל־כֵּן יָרִים רֹאשׁ׃<br>*Minachal baderech yishteh al-ken yarim rosh.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 110:1–5, 7, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -164,8 +158,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>7</sup> מִלִּפְנֵי אָדוֹן חוּלִי אָרֶץ מִלִּפְנֵי אֱלוֹהַּ יַעֲקֹב׃<br>*Milifnei adon chuli aretz milifnei eloah ya'akov.* |
 | <sup>8</sup> הַהֹפְכִי הַצּוּר אֲגַם־מָיִם חַלָּמִישׁ לְמַעְיְנוֹ־מָיִם׃<br>*Hahofchi hatzur agam-mayim chalamish lemayeno-mayim.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 114, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -177,8 +170,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 19:1–7, in your Bible.*
 
 ### Monday · Morning Prayer
 
@@ -200,8 +192,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>12</sup> וְיִשְׂמְחוּ כָל־חוֹסֵי בָךְ לְעוֹלָם יְרַנֵּנוּ וְתָסֵךְ עָלֵימוֹ וְיַעְלְצוּ בְךָ אֹהֲבֵי שְׁמֶךָ׃<br>*Veyismechu chol-chosei vach le'olam yeranenu vetasech aleimo veyaletzu vecha ohavei shemecha.* |
 | <sup>13</sup> כִּי־אַתָּה תְּבָרֵךְ צַדִּיק יְהוָה כַּצִּנָּה רָצוֹן תַּעְטְרֶנּוּ׃<br>*Ki-atah tevarech tzadik Adonai katzinah ratzon taterenu.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 5:2–10, 12–13, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -220,8 +211,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: 1 Chronicles 29:10–13, in your Bible.*
 
 #### Psalm 29 (28)
 > [!antiphon] Antiphon (Collins)
@@ -241,8 +231,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>10</sup> יְהוָה לַמַּבּוּל יָשָׁב וַיֵּשֶׁב יְהוָה מֶלֶךְ לְעוֹלָם׃<br>*Adonai lamabul yashav vayeshev Adonai melech le'olam.* |
 | <sup>11</sup> יְהוָה עֹז לְעַמּוֹ יִתֵּן יְהוָה יְבָרֵךְ אֶת־עַמּוֹ בַשָּׁלוֹם׃<br>*Adonai oz le'amo yiten Adonai yevarech et-amo vashalom.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 29, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -262,8 +251,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>6</sup> יַמְטֵר עַל־רְשָׁעִים פַּחִים אֵשׁ וְגָפְרִית וְרוּחַ זִלְעָפוֹת מְנָת כּוֹסָם׃<br>*Yamter al-resha'im pachim esh vegafrit veruach zilafot menat kosam.* |
 | <sup>7</sup> כִּי־צַדִּיק יְהוָה צְדָקוֹת אָהֵב יָשָׁר יֶחֱזוּ פָנֵימוֹ׃<br>*Ki-tzadik Adonai tzedakot ahev yashar yechezu faneimo.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 11, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -279,8 +267,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>4</sup> נִבְזֶה בְּעֵינָיו נִמְאָס וְאֶת־יִרְאֵי יְהוָה יְכַבֵּד נִשְׁבַּע לְהָרַע וְלֹא יָמִר׃<br>*Nivzeh be'einav nimas ve'et-yirei Adonai yechabed nishba lehara velo yamir.* |
 | <sup>5</sup> כַּסְפּוֹ לֹא־נָתַן בְּנֶשֶׁךְ וְשֹׁחַד עַל־נָקִי לֹא לָקָח עֹשֵׂה־אֵלֶּה לֹא יִמּוֹט לְעוֹלָם׃<br>*Kaspo lo-natan beneshech veshochad al-naki lo lakach oseh-eleh lo yimot le'olam.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 15, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -292,8 +279,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Ephesians 1:3–10, in your Bible.*
 
 ### Tuesday · Morning Prayer
 
@@ -314,8 +300,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> שְׂאוּ שְׁעָרִים רָאשֵׁיכֶם וּשְׂאוּ פִּתְחֵי עוֹלָם וְיָבֹא מֶלֶךְ הַכָּבוֹד׃<br>*Se'u she'arim rasheichem usu pitchei olam veyavo melech hakavod.* |
 | <sup>10</sup> מִי הוּא זֶה מֶלֶךְ הַכָּבוֹד יְהוָה צְבָאוֹת הוּא מֶלֶךְ הַכָּבוֹד סֶלָה׃<br>*Mi hu zeh melech hakavod Adonai tzeva'ot hu melech hakavod selah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 24, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -327,8 +312,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Tobit 13:1–8, in your Bible.*
 
 #### Psalm 33 (32)
 > [!antiphon] Antiphon (Collins)
@@ -359,8 +343,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>21</sup> כִּי־בוֹ יִשְׂמַח לִבֵּנוּ כִּי בְשֵׁם קָדְשׁוֹ בָטָחְנוּ׃<br>*Ki-vo yismach libenu ki veshem kodsho vatachnu.* |
 | <sup>22</sup> יְהִי־חַסְדְּךָ יְהוָה עָלֵינוּ כַּאֲשֶׁר יִחַלְנוּ לָךְ׃<br>*Yehi-chasdecha Adonai aleinu ka'asher yichalnu lach.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 33, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -383,8 +366,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> הֵמָּה כָּרְעוּ וְנָפָלוּ וַאֲנַחְנוּ קַּמְנוּ וַנִּתְעוֹדָד׃<br>*Hemah karu venafalu va'anachnu kamnu vanitodad.* |
 | <sup>10</sup> יְהוָה הוֹשִׁיעָה הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם־קָרְאֵנוּ׃<br>*Adonai hoshi'ah hamelech ya'anenu veyom-karenu.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 20, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -403,8 +385,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>8</sup> כִּי־הַמֶּלֶךְ בֹּטֵחַ בַּיהוָה וּבְחֶסֶד עֶלְיוֹן בַּל־יִמּוֹט׃<br>*Ki-hamelech boteach ba'Adonai uvchesed elyon bal-yimot.* |
 | <sup>14</sup> רוּמָה יְהוָה בְּעֻזֶּךָ נָשִׁירָה וּנְזַמְּרָה גְּבוּרָתֶךָ׃<br>*Rumah Adonai be'uzecha nashirah unzamerah gevuratecha.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 21:2–8, 14, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -416,8 +397,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 4:11; 5:9, 10, 12, in your Bible.*
 
 ### Wednesday · Morning Prayer
 
@@ -441,8 +421,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>12</sup> אַל־תְּבוֹאֵנִי רֶגֶל גַּאֲוָה וְיַד־רְשָׁעִים אַל־תְּנִדֵנִי׃<br>*Al-tevo'eni regel ga'avah veyad-resha'im al-tenideni.* |
 | <sup>13</sup> שָׁם נָפְלוּ פֹּעֲלֵי אָוֶן דֹּחוּ וְלֹא־יָכְלוּ קוּם׃<br>*Sham naflu po'alei aven dochu velo-yachlu kum.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 36, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -454,8 +433,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Judith 16:1–2, 13–15, in your Bible.*
 
 #### Psalm 47 (46)
 > [!antiphon] Antiphon (Collins)
@@ -474,8 +452,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> מָלַךְ אֱלֹהִים עַל־גּוֹיִם אֱלֹהִים יָשַׁב עַל־כִּסֵּא קָדְשׁוֹ׃<br>*Malach elohim al-goyim elohim yashav al-kise kodsho.* |
 | <sup>10</sup> נְדִיבֵי עַמִּים נֶאֱסָפוּ עַם אֱלֹהֵי אַבְרָהָם כִּי לֵאלֹהִים מָגִנֵּי־אֶרֶץ מְאֹד נַעֲלָה׃<br>*Nedivei amim ne'esafu am elohei avraham ki le'elohim maginei-eretz me'od na'alah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 47, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -494,8 +471,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>5</sup> כִּי יִצְפְּנֵנִי בְּסֻכֹּה בְּיוֹם רָעָה יַסְתִּרֵנִי בְּסֵתֶר אָהֳלוֹ בְּצוּר יְרוֹמְמֵנִי׃<br>*Ki yitzpeneni besukoh beyom ra'ah yastireni beseter aholo betzur yeromemeni.* |
 | <sup>6</sup> וְעַתָּה יָרוּם רֹאשִׁי עַל אֹיְבַי סְבִיבוֹתַי וְאֶזְבְּחָה בְאָהֳלוֹ זִבְחֵי תְרוּעָה אָשִׁירָה וַאֲזַמְּרָה לַיהוָה׃<br>*Ve'atah yarum roshi al oyvai sevivotai ve'ezbechah ve'aholo zivchei teru'ah ashirah va'azamerah la'Adonai.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 27:1–6, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -514,8 +490,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>13</sup> לוּלֵא הֶאֱמַנְתִּי לִרְאוֹת בְּטוּב־יְהוָה בְּאֶרֶץ חַיִּים׃<br>*Lule he'emanti lirot betuv-Adonai be'eretz chayim.* |
 | <sup>14</sup> קַוֵּה אֶל־יְהוָה חֲזַק וְיַאֲמֵץ לִבֶּךָ וְקַוֵּה אֶל־יְהוָה׃<br>*Kaveh el-Adonai chazak veya'ametz libecha vekaveh el-Adonai.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 27:7–14, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -527,8 +502,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Colossians 1:12–20, in your Bible.*
 
 ### Thursday · Morning Prayer
 
@@ -551,8 +525,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>11</sup> כִּי־גָדֹל עַד־שָׁמַיִם חַסְדֶּךָ וְעַד־שְׁחָקִים אֲמִתֶּךָ׃<br>*Ki-gadol ad-shamayim chasdecha ve'ad-shechakim amitecha.* |
 | <sup>12</sup> רוּמָה עַל־שָׁמַיִם אֱלֹהִים עַל כָּל־הָאָרֶץ כְּבוֹדֶךָ׃<br>*Rumah al-shamayim elohim al kol-ha'aretz kevodecha.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 57, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -572,8 +545,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Jeremiah 31:10–14, in your Bible.*
 
 #### Psalm 48 (47)
 > [!antiphon] Antiphon (Collins)
@@ -597,8 +569,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>14</sup> שִׁיתוּ לִבְּכֶם לְחֵילָה פַּסְּגוּ אַרְמְנוֹתֶיהָ לְמַעַן תְּסַפְּרוּ לְדוֹר אַחֲרוֹן׃<br>*Shitu libechem lecheilah pasegu armenoteha lema'an tesaperu ledor acharon.* |
 | <sup>15</sup> כִּי זֶה אֱלֹהִים אֱלֹהֵינוּ עוֹלָם וָעֶד הוּא יְנַהֲגֵנוּ עַל־מוּת׃<br>*Ki zeh elohim eloheinu olam va'ed hu yenahagenu al-mut.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 48, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -624,8 +595,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>12</sup> הָפַכְתָּ מִסְפְּדִי לְמָחוֹל לִי פִּתַּחְתָּ שַׂקִּי וַתְּאַזְּרֵנִי שִׂמְחָה׃<br>*Hafachta mispedi lemachol li pitachta saki vate'azereni simchah.* |
 | <sup>13</sup> לְמַעַן יְזַמֶּרְךָ כָבוֹד וְלֹא יִדֹּם יְהוָה אֱלֹהַי לְעוֹלָם אוֹדֶךָּ׃<br>*Lema'an yezamercha chavod velo yidom Adonai elohai le'olam odeka.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 30, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -647,8 +617,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>10</sup> רַבִּים מַכְאוֹבִים לָרָשָׁע וְהַבּוֹטֵחַ בַּיהוָה חֶסֶד יְסוֹבְבֶנּוּ׃<br>*Rabim machovim larasha vehaboteach ba'Adonai chesed yesovevenu.* |
 | <sup>11</sup> שִׂמְחוּ בַיהוָה וְגִילוּ צַדִּיקִים וְהַרְנִינוּ כָּל־יִשְׁרֵי־לֵב׃<br>*Simchu va'Adonai vegilu tzadikim veharninu kol-yishrei-lev.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 32, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -660,8 +629,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 11:17–18; 12:10b–12a, in your Bible.*
 
 ### Friday · Morning Prayer
 
@@ -693,8 +661,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>20</sup> הֵיטִיבָה בִרְצוֹנְךָ אֶת־צִיּוֹן תִּבְנֶה חוֹמוֹת יְרוּשָׁלִָם׃<br>*Heitivah virtzoncha et-tzion tivneh chomot yerushalam.* |
 | <sup>21</sup> אָז תַּחְפֹּץ זִבְחֵי־צֶדֶק עוֹלָה וְכָלִיל אָז יַעֲלוּ עַל־מִזְבַּחֲךָ פָרִים׃<br>*Az tachpotz zivchei-tzedek olah vechalil az ya'alu al-mizbachacha farim.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 51, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -720,8 +687,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Isaiah 45:15–25, in your Bible.*
 
 #### Psalm 100 (99)
 > [!antiphon] Antiphon (Collins)
@@ -735,8 +701,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>4</sup> בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה הוֹדוּ־לוֹ בָּרֲכוּ שְׁמוֹ׃<br>*Bo'u she'arav betodah chatzerotav bithilah hodu-lo barachu shemo.* |
 | <sup>5</sup> כִּי־טוֹב יְהֹוָה לְעוֹלָם חַסְדּוֹ וְעַד־דֹּר וָדֹר אֱמוּנָתוֹ׃<br>*Ki-tov Adonai le'olam chasdo ve'ad-dor vador emunato.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 100, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -763,8 +728,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>13</sup> וַאֲנִי בְּתֻמִּי תָּמַכְתָּ בִּי וַתַּצִּיבֵנִי לְפָנֶיךָ לְעוֹלָם׃<br>*Va'ani betumi tamachta bi vatatziveni lefanecha le'olam.* |
 | <sup>14</sup> בָּרוּךְ יְהוָה אֱלֹהֵי יִשְׂרָאֵל מֵהָעוֹלָם וְעַד הָעוֹלָם אָמֵן וְאָמֵן׃<br>*Baruch Adonai elohei yisra'el meha'olam ve'ad ha'olam amen ve'amen.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 41, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -787,8 +751,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>11</sup> הַרְפּוּ וּדְעוּ כִּי־אָנֹכִי אֱלֹהִים אָרוּם בַּגּוֹיִם אָרוּם בָּאָרֶץ׃<br>*Harpu udu ki-anochi elohim arum bagoyim arum ba'aretz.* |
 | <sup>12</sup> יְהוָה צְבָאוֹת עִמָּנוּ מִשְׂגָּב־לָנוּ אֱלֹהֵי יַעֲקֹב סֶלָה׃<br>*Adonai tzeva'ot imanu misgav-lanu elohei ya'akov selah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 46, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -800,8 +763,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 15:3–4, in your Bible.*
 
 ### Saturday · Morning Prayer
 
@@ -820,8 +782,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>151</sup> קָרוֹב אַתָּה יְהוָה וְכָל־מִצְוֺתֶיךָ אֱמֶת׃<br>*Karov atah Adonai vechol-mitzvotecha emet.* |
 | <sup>152</sup> קֶדֶם יָדַעְתִּי מֵעֵדֹתֶיךָ כִּי לְעוֹלָם יְסַדְתָּם׃<br>*Kedem yadati me'edotecha ki le'olam yesadtam.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 119:145–152, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -854,8 +815,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Exodus 15:1–4a, 8–13, 17–18, in your Bible.*
 
 #### Psalm 117 (116)
 > [!antiphon] Antiphon (Collins)
@@ -866,8 +826,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>1</sup> הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים׃<br>*Halelu et-Adonai kol-goyim shabechuhu kol-ha'umim.* |
 | <sup>2</sup> כִּי גָבַר עָלֵינוּ חַסְדּוֹ וֶאֱמֶת־יְהוָה לְעוֹלָם הַלְלוּ־יָהּ׃<br>*Ki gavar aleinu chasdo ve'emet-Adonai le'olam halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 117, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -890,8 +849,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>111</sup> נָחַלְתִּי עֵדְוֺתֶיךָ לְעוֹלָם כִּי־שְׂשׂוֹן לִבִּי הֵמָּה׃<br>*Nachalti edvotecha le'olam ki-seson libi hemah.* |
 | <sup>112</sup> נָטִיתִי לִבִּי לַעֲשׂוֹת חֻקֶּיךָ לְעוֹלָם עֵקֶב׃<br>*Natiti libi la'asot chukecha le'olam ekev.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 119:105–112, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -913,8 +871,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>10</sup> כִּי לֹא־תַעֲזֹב נַפְשִׁי לִשְׁאוֹל לֹא־תִתֵּן חֲסִידְךָ לִרְאוֹת שָׁחַת׃<br>*Ki lo-ta'azov nafshi lishol lo-titen chasidcha lirot shachat.* |
 | <sup>11</sup> תּוֹדִיעֵנִי אֹרַח חַיִּים שֹׂבַע שְׂמָחוֹת אֶת־פָּנֶיךָ נְעִמוֹת בִּימִינְךָ נֶצַח׃<br>*Todi'eni orach chayim sova semachot et-panecha ne'imot bimincha netzach.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 16, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -926,8 +883,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Philippians 2:6–11, in your Bible.*
 
 ### Sunday · Morning Prayer
 
@@ -967,8 +923,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>28</sup> אֵלִי אַתָּה וְאוֹדֶךָּ אֱלֹהַי אֲרוֹמְמֶךָּ׃<br>*Eli atah ve'odeka elohai aromemeka.* |
 | <sup>29</sup> הוֹדוּ לַיהוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ׃<br>*Hodu la'Adonai ki-tov ki le'olam chasdo.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 118, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -980,8 +935,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Daniel 3:52–57, in your Bible.*
 
 #### Psalm 150
 > [!antiphon] Antiphon (Collins)
@@ -996,8 +950,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>5</sup> הַלְלוּהוּ בְצִלְצְלֵי־שָׁמַע הַלְלוּהוּ בְּצִלְצְלֵי תְרוּעָה׃<br>*Haleluhu vetziltzelei-shama haleluhu betziltzelei teru'ah.* |
 | <sup>6</sup> כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ הַלְלוּ־יָהּ׃<br>*Kol haneshamah tehalel yah halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 150, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1016,8 +969,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>5</sup> אֲדֹנָי עַל־יְמִינְךָ מָחַץ בְּיוֹם־אַפּוֹ מְלָכִים׃<br>*Adonai al-yemincha machatz beyom-apo melachim.* |
 | <sup>7</sup> מִנַּחַל בַּדֶּרֶךְ יִשְׁתֶּה עַל־כֵּן יָרִים רֹאשׁ׃<br>*Minachal baderech yishteh al-ken yarim rosh.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 110:1–5, 7, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1046,8 +998,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>17</sup> לֹא הַמֵּתִים יְהַלְלוּ־יָהּ וְלֹא כָּל־יֹרְדֵי דוּמָה׃<br>*Lo hametim yehalelu-yah velo kol-yordei dumah.* |
 | <sup>18</sup> וַאֲנַחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד־עוֹלָם הַלְלוּ־יָהּ׃<br>*Va'anachnu nevarech yah me'atah ve'ad-olam halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 115, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1059,8 +1010,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 19:1–7, in your Bible.*
 
 ### Monday · Morning Prayer
 
@@ -1082,8 +1032,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>11</sup> בְּרֶצַח בְּעַצְמוֹתַי חֵרְפוּנִי צוֹרְרָי בְּאָמְרָם אֵלַי כָּל־הַיּוֹם אַיֵּה אֱלֹהֶיךָ׃<br>*Beretzach be'atzmotai cherfuni tzorerai be'amram elai kol-hayom ayeh elohecha.* |
 | <sup>12</sup> מַה־תִּשְׁתּוֹחֲחִי נַפְשִׁי וּמַה־תֶּהֱמִי עָלָי הוֹחִילִי לֵאלֹהִים כִּי־עוֹד אוֹדֶנּוּ יְשׁוּעֹת פָּנַי וֵאלֹהָי׃<br>*Mah-tishtochachi nafshi umah-tehemi alai hochili le'elohim ki-od odenu yeshu'ot panai ve'elohai.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 42:2–12, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1095,8 +1044,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Sirach 36:1–7, 13–16, in your Bible.*
 
 #### Psalm 19:2–7 (18A)
 > [!antiphon] Antiphon (Collins)
@@ -1111,8 +1059,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>6</sup> וְהוּא כְּחָתָן יֹצֵא מֵחֻפָּתוֹ יָשִׂישׂ כְּגִבּוֹר לָרוּץ אֹרַח׃<br>*Vehu kechatan yotze mechupato yasis kegibor larutz orach.* |
 | <sup>7</sup> מִקְצֵה הַשָּׁמַיִם מוֹצָאוֹ וּתְקוּפָתוֹ עַל־קְצוֹתָם וְאֵין נִסְתָּר מֵחַמָּתוֹ׃<br>*Miktzeh hashamayim motza'o utkufato al-ketzotam ve'ein nistar mechamato.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 19:2–7, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1134,8 +1081,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> מֹר־וַאֲהָלוֹת קְצִיעוֹת כָּל־בִּגְדֹתֶיךָ מִן־הֵיכְלֵי שֵׁן מִנִּי שִׂמְּחוּךָ׃<br>*Mor-va'ahalot ketzi'ot kol-bigdotecha min-heichlei shen mini simechucha.* |
 | <sup>10</sup> בְּנוֹת מְלָכִים בְּיִקְּרוֹתֶיךָ נִצְּבָה שֵׁגַל לִימִינְךָ בְּכֶתֶם אוֹפִיר׃<br>*Benot melachim beyikerotecha nitzevah shegal limincha bechetem ofir.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 45:2–10, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1154,8 +1100,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>17</sup> תַּחַת אֲבֹתֶיךָ יִהְיוּ בָנֶיךָ תְּשִׁיתֵמוֹ לְשָׂרִים בְּכָל־הָאָרֶץ׃<br>*Tachat avotecha yihyu vanecha teshitemo lesarim bechol-ha'aretz.* |
 | <sup>18</sup> אַזְכִּירָה שִׁמְךָ בְּכָל־דֹּר וָדֹר עַל־כֵּן עַמִּים יְהוֹדֻךָ לְעֹלָם וָעֶד׃<br>*Azkirah shimcha bechol-dor vador al-ken amim yehoducha le'olam va'ed.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 45:11–18, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1167,8 +1112,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Ephesians 1:3–10, in your Bible.*
 
 ### Tuesday · Morning Prayer
 
@@ -1184,8 +1128,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>4</sup> וְאָבוֹאָה אֶל־מִזְבַּח אֱלֹהִים אֶל־אֵל שִׂמְחַת גִּילִי וְאוֹדְךָ בְכִנּוֹר אֱלֹהִים אֱלֹהָי׃<br>*Ve'avo'ah el-mizbach elohim el-el simchat gili ve'odcha vechinor elohim elohai.* |
 | <sup>5</sup> מַה־תִּשְׁתּוֹחֲחִי נַפְשִׁי וּמַה־תֶּהֱמִי עָלָי הוֹחִילִי לֵאלֹהִים כִּי־עוֹד אוֹדֶנּוּ יְשׁוּעֹת פָּנַי וֵאלֹהָי׃<br>*Mah-tishtochachi nafshi umah-tehemi alai hochili le'elohim ki-od odenu yeshu'ot panai ve'elohai.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 43, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1211,8 +1154,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Isaiah 38:10–14, 17–20, in your Bible.*
 
 #### Psalm 65:2–14 (64)
 > [!antiphon] Antiphon (Collins)
@@ -1234,8 +1176,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>13</sup> יִרְעֲפוּ נְאוֹת מִדְבָּר וְגִיל גְּבָעוֹת תַּחְגֹּרְנָה׃<br>*Yirafu ne'ot midbar vegil geva'ot tachgornah.* |
 | <sup>14</sup> לָבְשׁוּ כָרִים הַצֹּאן וַעֲמָקִים יַעַטְפוּ־בָר יִתְרוֹעֲעוּ אַף־יָשִׁירוּ׃<br>*Lavshu charim hatzon va'amakim ya'atfu-var yitro'a'u af-yashiru.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 65:2–14, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1260,8 +1201,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>12</sup> קִרְבָּם בָּתֵּימוֹ לְעוֹלָם מִשְׁכְּנֹתָם לְדֹר וָדֹר קָרְאוּ בִשְׁמוֹתָם עֲלֵי אֲדָמוֹת׃<br>*Kirbam bateimo le'olam mishkenotam ledor vador karu vishmotam alei adamot.* |
 | <sup>13</sup> וְאָדָם בִּיקָר בַּל־יָלִין נִמְשַׁל כַּבְּהֵמוֹת נִדְמוּ׃<br>*Ve'adam bikar bal-yalin nimshal kabehemot nidmu.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 49:2–13, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1280,8 +1220,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>20</sup> תָּבוֹא עַד־דּוֹר אֲבוֹתָיו עַד־נֵצַח לֹא יִרְאוּ־אוֹר׃<br>*Tavo ad-dor avotav ad-netzach lo yiru-or.* |
 | <sup>21</sup> אָדָם בִּיקָר וְלֹא יָבִין נִמְשַׁל כַּבְּהֵמוֹת נִדְמוּ׃<br>*Adam bikar velo yavin nimshal kabehemot nidmu.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 49:14–21, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1293,8 +1232,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 4:11; 5:9, 10, 12, in your Bible.*
 
 ### Wednesday · Morning Prayer
 
@@ -1325,8 +1263,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>20</sup> בַּיָּם דַּרְכֶּךָ ושביליך [וּשְׁבִילְךָ] בְּמַיִם רַבִּים וְעִקְּבוֹתֶיךָ לֹא נֹדָעוּ׃<br>*Bayam darkecha vshvylych ushvilcha bemayim rabim ve'ikevotecha lo noda'u.* |
 | <sup>21</sup> נָחִיתָ כַצֹּאן עַמֶּךָ בְּיַד־מֹשֶׁה וְאַהֲרֹן׃<br>*Nachita chatzon amecha beyad-moshe ve'aharon.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 77:2–21, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1351,8 +1288,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: 1 Samuel 2:1–10, in your Bible.*
 
 #### Psalm 97 (96)
 > [!antiphon] Antiphon (Collins)
@@ -1373,8 +1309,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>11</sup> אוֹר זָרֻעַ לַצַּדִּיק וּלְיִשְׁרֵי־לֵב שִׂמְחָה׃<br>*Or zarua latzadik ulyishrei-lev simchah.* |
 | <sup>12</sup> שִׂמְחוּ צַדִּיקִים בַּיהוָה וְהוֹדוּ לְזֵכֶר קָדְשׁוֹ׃<br>*Simchu tzadikim ba'Adonai vehodu lezecher kodsho.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 97, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1399,8 +1334,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>12</sup> אַחַת דִּבֶּר אֱלֹהִים שְׁתַּיִם־זוּ שָׁמָעְתִּי כִּי עֹז לֵאלֹהִים׃<br>*Achat diber elohim shetayim-zu shamati ki oz le'elohim.* |
 | <sup>13</sup> וּלְךָ־אֲדֹנָי חָסֶד כִּי־אַתָּה תְשַׁלֵּם לְאִישׁ כְּמַעֲשֵׂהוּ׃<br>*Ulcha-Adonai chased ki-atah teshalem le'ish kema'asehu.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 62:2–13, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1418,8 +1352,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>7</sup> אֶרֶץ נָתְנָה יְבוּלָהּ יְבָרְכֵנוּ אֱלֹהִים אֱלֹהֵינוּ׃<br>*Eretz natnah yevulah yevarchenu elohim eloheinu.* |
 | <sup>8</sup> יְבָרְכֵנוּ אֱלֹהִים וְיִירְאוּ אֹתוֹ כָּל־אַפְסֵי־אָרֶץ׃<br>*Yevarchenu elohim veyiru oto kol-afsei-aretz.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 67:2–8, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1431,8 +1364,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Colossians 1:12–20, in your Bible.*
 
 ### Thursday · Morning Prayer
 
@@ -1462,8 +1394,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>19</sup> וְלֹא־נָסוֹג מִמֶּךָּ תְּחַיֵּנוּ וּבְשִׁמְךָ נִקְרָא׃<br>*Velo-nasog mimeka techayenu uvshimcha nikra.* |
 | <sup>20</sup> יְהוָה אֱלֹהִים צְבָאוֹת הֲשִׁיבֵנוּ הָאֵר פָּנֶיךָ וְנִוָּשֵׁעָה׃<br>*Adonai elohim tzeva'ot hashivenu ha'er panecha venivashe'ah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 80:2–20, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1484,8 +1415,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Isaiah 12:1–6, in your Bible.*
 
 #### Psalm 81:2–17 (80)
 > [!antiphon] Antiphon (Collins)
@@ -1510,8 +1440,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>16</sup> מְשַׂנְאֵי יְהוָה יְכַחֲשׁוּ־לוֹ וִיהִי עִתָּם לְעוֹלָם׃<br>*Mesanei Adonai yechachashu-lo vihi itam le'olam.* |
 | <sup>17</sup> וַיַּאֲכִילֵהוּ מֵחֵלֶב חִטָּה וּמִצּוּר דְּבַשׁ אַשְׂבִּיעֶךָ׃<br>*Vaya'achilehu mechelev chitah umitzur devash asbi'echa.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 81:2–17, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1535,8 +1464,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>10</sup> מַלְכֵי תַרְשִׁישׁ וְאִיִּים מִנְחָה יָשִׁיבוּ מַלְכֵי שְׁבָא וּסְבָא אֶשְׁכָּר יַקְרִיבוּ׃<br>*Malchei tarshish ve'iyim minchah yashivu malchei sheva usva eshkar yakrivu.* |
 | <sup>11</sup> וְיִשְׁתַּחֲווּ־לוֹ כָל־מְלָכִים כָּל־גּוֹיִם יַעַבְדוּהוּ׃<br>*Veyishtachavu-lo chol-melachim kol-goyim ya'avduhu.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 72:1–11, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1555,8 +1483,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>18</sup> בָּרוּךְ יְהוָה אֱלֹהִים אֱלֹהֵי יִשְׂרָאֵל עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ׃<br>*Baruch Adonai elohim elohei yisra'el oseh nifla'ot levado.* |
 | <sup>19</sup> וּבָרוּךְ שֵׁם כְּבוֹדוֹ לְעוֹלָם וְיִמָּלֵא כְבוֹדוֹ אֶת־כֹּל הָאָרֶץ אָמֵן וְאָמֵן׃<br>*Uvaruch shem kevodo le'olam veyimale chevodo et-kol ha'aretz amen ve'amen.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 72:12–19, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1568,8 +1495,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 11:17–18; 12:10b–12a, in your Bible.*
 
 ### Friday · Morning Prayer
 
@@ -1599,8 +1525,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>20</sup> הֵיטִיבָה בִרְצוֹנְךָ אֶת־צִיּוֹן תִּבְנֶה חוֹמוֹת יְרוּשָׁלִָם׃<br>*Heitivah virtzoncha et-tzion tivneh chomot yerushalam.* |
 | <sup>21</sup> אָז תַּחְפֹּץ זִבְחֵי־צֶדֶק עוֹלָה וְכָלִיל אָז יַעֲלוּ עַל־מִזְבַּחֲךָ פָרִים׃<br>*Az tachpotz zivchei-tzedek olah vechalil az ya'alu al-mizbachacha farim.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 51:3–21, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1633,8 +1558,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Habakkuk 3:2–4, 13a, 15–19, in your Bible.*
 
 #### Psalm 147:12–20
 > [!antiphon] Antiphon (Collins)
@@ -1652,8 +1576,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>19</sup> מַגִּיד דברו [דְּבָרָיו] לְיַעֲקֹב חֻקָּיו וּמִשְׁפָּטָיו לְיִשְׂרָאֵל׃<br>*Magid dvrv devarav leya'akov chukav umishpatav leyisra'el.* |
 | <sup>20</sup> לֹא עָשָׂה כֵן לְכָל־גּוֹי וּמִשְׁפָּטִים בַּל־יְדָעוּם הַלְלוּ־יָהּ׃<br>*Lo asah chen lechol-goy umishpatim bal-yeda'um halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 147:12–20, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1675,8 +1598,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>8</sup> כִּי חִלַּצְתָּ נַפְשִׁי מִמָּוֶת אֶת־עֵינִי מִן־דִּמְעָה אֶת־רַגְלִי מִדֶּחִי׃<br>*Ki chilatzta nafshi mimavet et-eini min-dimah et-ragli midechi.* |
 | <sup>9</sup> אֶתְהַלֵּךְ לִפְנֵי יְהוָה בְּאַרְצוֹת הַחַיִּים׃<br>*Ethalech lifnei Adonai be'artzot hachayim.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 116:1–9, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1695,8 +1617,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>7</sup> יְהוָה יִשְׁמָרְךָ מִכָּל־רָע יִשְׁמֹר אֶת־נַפְשֶׁךָ׃<br>*Adonai yishmarcha mikol-ra yishmor et-nafshecha.* |
 | <sup>8</sup> יְהוָה יִשְׁמָר־צֵאתְךָ וּבוֹאֶךָ מֵעַתָּה וְעַד־עוֹלָם׃<br>*Adonai yishmar-tzetcha uvo'echa me'atah ve'ad-olam.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 121, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1708,8 +1629,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 15:3–4, in your Bible.*
 
 ### Saturday · Morning Prayer
 
@@ -1735,8 +1655,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>15</sup> עוֹד יְנוּבוּן בְּשֵׂיבָה דְּשֵׁנִים וְרַעֲנַנִּים יִהְיוּ׃<br>*Od yenuvun beseivah deshenim vera'ananim yihyu.* |
 | <sup>16</sup> לְהַגִּיד כִּי־יָשָׁר יְהוָה צוּרִי וְלֹא־עלתה [עַוְלָתָה] בּוֹ׃<br>*Lehagid ki-yashar Adonai tzuri velo-lt avlatah bo.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 92:2–16, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1763,8 +1682,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Deuteronomy 32:1–12, in your Bible.*
 
 #### Psalm 8:2–10
 > [!antiphon] Antiphon (Collins)
@@ -1782,8 +1700,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> צִפּוֹר שָׁמַיִם וּדְגֵי הַיָּם עֹבֵר אָרְחוֹת יַמִּים׃<br>*Tzipor shamayim udgei hayam over archot yamim.* |
 | <sup>10</sup> יְהוָה אֲדֹנֵינוּ מָה־אַדִּיר שִׁמְךָ בְּכָל־הָאָרֶץ׃<br>*Adonai adoneinu mah-adir shimcha bechol-ha'aretz.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 8:2–10, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1807,8 +1724,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>8</sup> לְהוֹשִׁיבִי עִם־נְדִיבִים עִם נְדִיבֵי עַמּוֹ׃<br>*Lehoshivi im-nedivim im nedivei amo.* |
 | <sup>9</sup> מוֹשִׁיבִי עֲקֶרֶת הַבַּיִת אֵם־הַבָּנִים שְׂמֵחָה הַלְלוּ־יָהּ׃<br>*Moshivi akeret habayit em-habanim semechah halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 113, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1829,8 +1745,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>18</sup> נְדָרַי לַיהוָה אֲשַׁלֵּם נֶגְדָה־נָּא לְכָל־עַמּוֹ׃<br>*Nedarai la'Adonai ashalem negdah-na lechol-amo.* |
 | <sup>19</sup> בְּחַצְרוֹת בֵּית יְהוָה בְּתוֹכֵכִי יְרוּשָׁלִָם הַלְלוּ־יָהּ׃<br>*Bechatzrot beit Adonai betochechi yerushalam halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 116:10–19, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1842,8 +1757,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Philippians 2:6–11, in your Bible.*
 
 ### Sunday · Morning Prayer
 
@@ -1859,8 +1773,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>4</sup> מִקֹּלוֹת מַיִם רַבִּים אַדִּירִים מִשְׁבְּרֵי־יָם אַדִּיר בַּמָּרוֹם יְהוָה׃<br>*Mikolot mayim rabim adirim mishberei-yam adir bamarom Adonai.* |
 | <sup>5</sup> עֵדֹתֶיךָ נֶאֶמְנוּ מְאֹד לְבֵיתְךָ נַאֲוָה־קֹדֶשׁ יְהוָה לְאֹרֶךְ יָמִים׃<br>*Edotecha ne'emnu me'od leveitcha na'avah-kodesh Adonai le'orech yamim.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 93, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1872,8 +1785,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Daniel 3:57–88, 56, in your Bible.*
 
 #### Psalm 148
 > [!antiphon] Antiphon (Collins)
@@ -1896,8 +1808,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>13</sup> יְהַלְלוּ אֶת־שֵׁם יְהוָה כִּי־נִשְׂגָּב שְׁמוֹ לְבַדּוֹ הוֹדוֹ עַל־אֶרֶץ וְשָׁמָיִם׃<br>*Yehalelu et-shem Adonai ki-nisgav shemo levado hodo al-eretz veshamayim.* |
 | <sup>14</sup> וַיָּרֶם קֶרֶן לְעַמּוֹ תְּהִלָּה לְכָל־חֲסִידָיו לִבְנֵי יִשְׂרָאֵל עַם־קְרֹבוֹ הַלְלוּ־יָהּ׃<br>*Vayarem keren le'amo tehilah lechol-chasidav livnei yisra'el am-kerovo halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 148, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1916,8 +1827,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>5</sup> אֲדֹנָי עַל־יְמִינְךָ מָחַץ בְּיוֹם־אַפּוֹ מְלָכִים׃<br>*Adonai al-yemincha machatz beyom-apo melachim.* |
 | <sup>7</sup> מִנַּחַל בַּדֶּרֶךְ יִשְׁתֶּה עַל־כֵּן יָרִים רֹאשׁ׃<br>*Minachal baderech yishteh al-ken yarim rosh.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 110:1–5, 7, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1938,8 +1848,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> פְּדוּת שָׁלַח לְעַמּוֹ צִוָּה־לְעוֹלָם בְּרִיתוֹ קָדוֹשׁ וְנוֹרָא שְׁמוֹ׃<br>*Pedut shalach le'amo tzivah-le'olam berito kadosh venora shemo.* |
 | <sup>10</sup> רֵאשִׁית חָכְמָה יִרְאַת יְהוָה שֵׂכֶל טוֹב לְכָל־עֹשֵׂיהֶם תְּהִלָּתוֹ עֹמֶדֶת לָעַד׃<br>*Reshit chochmah yirat Adonai sechel tov lechol-oseihem tehilato omedet la'ad.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 111, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1951,8 +1860,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 19:1–7, in your Bible.*
 
 ### Monday · Morning Prayer
 
@@ -1975,8 +1883,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>12</sup> כִּי שֶׁמֶשׁ וּמָגֵן יְהוָה אֱלֹהִים חֵן וְכָבוֹד יִתֵּן יְהוָה לֹא יִמְנַע־טוֹב לַהֹלְכִים בְּתָמִים׃<br>*Ki shemesh umagen Adonai elohim chen vechavod yiten Adonai lo yimna-tov laholchim betamim.* |
 | <sup>13</sup> יְהוָה צְבָאוֹת אַשְׁרֵי אָדָם בֹּטֵחַ בָּךְ׃<br>*Adonai tzeva'ot ashrei adam boteach bach.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 84:2–13, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -1995,8 +1902,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Isaiah 2:2–5, in your Bible.*
 
 #### Psalm 96 (95)
 > [!antiphon] Antiphon (Collins)
@@ -2018,8 +1924,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>12</sup> יַעֲלֹז שָׂדַי וְכָל־אֲשֶׁר־בּוֹ אָז יְרַנְּנוּ כָּל־עֲצֵי־יָעַר׃<br>*Ya'aloz sadai vechol-asher-bo az yeranenu kol-atzei-ya'ar.* |
 | <sup>13</sup> לִפְנֵי יְהוָה כִּי בָא כִּי בָא לִשְׁפֹּט הָאָרֶץ יִשְׁפֹּט־תֵּבֵל בְּצֶדֶק וְעַמִּים בֶּאֱמוּנָתוֹ׃<br>*Lifnei Adonai ki va ki va lishpot ha'aretz yishpot-tevel betzedek ve'amim be'emunato.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 96, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2036,8 +1941,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>3</sup> חָנֵּנוּ יְהוָה חָנֵּנוּ כִּי־רַב שָׂבַעְנוּ בוּז׃<br>*Chanenu Adonai chanenu ki-rav savanu vuz.* |
 | <sup>4</sup> רַבַּת שָׂבְעָה־לָּהּ נַפְשֵׁנוּ הַלַּעַג הַשַּׁאֲנַנִּים הַבּוּז לִגְאֵיוֹנִים׃<br>*Rabat savah-lah nafshenu hala'ag hasha'ananim habuz ligeionim.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 123, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2056,8 +1960,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>7</sup> נַפְשֵׁנוּ כְּצִפּוֹר נִמְלְטָה מִפַּח יוֹקְשִׁים הַפַּח נִשְׁבָּר וַאֲנַחְנוּ נִמְלָטְנוּ׃<br>*Nafshenu ketzipor nimletah mipach yokshim hapach nishbar va'anachnu nimlatnu.* |
 | <sup>8</sup> עֶזְרֵנוּ בְּשֵׁם יְהוָה עֹשֵׂה שָׁמַיִם וָאָרֶץ׃<br>*Ezrenu beshem Adonai oseh shamayim va'aretz.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 124, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2069,8 +1972,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Ephesians 1:3–10, in your Bible.*
 
 ### Tuesday · Morning Prayer
 
@@ -2094,8 +1996,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>13</sup> גַּם־יְהוָה יִתֵּן הַטּוֹב וְאַרְצֵנוּ תִּתֵּן יְבוּלָהּ׃<br>*Gam-Adonai yiten hatov ve'artzenu titen yevulah.* |
 | <sup>14</sup> צֶדֶק לְפָנָיו יְהַלֵּךְ וְיָשֵׂם לְדֶרֶךְ פְּעָמָיו׃<br>*Tzedek lefanav yehalech veyasem lederech pe'amav.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 85:2–14, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2122,8 +2023,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Isaiah 26:1–4, 7–9, 12, in your Bible.*
 
 #### Psalm 67:2–8 (66)
 > [!antiphon] Antiphon (Collins)
@@ -2139,8 +2039,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>7</sup> אֶרֶץ נָתְנָה יְבוּלָהּ יְבָרְכֵנוּ אֱלֹהִים אֱלֹהֵינוּ׃<br>*Eretz natnah yevulah yevarchenu elohim eloheinu.* |
 | <sup>8</sup> יְבָרְכֵנוּ אֱלֹהִים וְיִירְאוּ אֹתוֹ כָּל־אַפְסֵי־אָרֶץ׃<br>*Yevarchenu elohim veyiru oto kol-afsei-aretz.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 67:2–8, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2158,8 +2057,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>4</sup> הֵיטִיבָה יְהוָה לַטּוֹבִים וְלִישָׁרִים בְּלִבּוֹתָם׃<br>*Heitivah Adonai latovim velisharim belibotam.* |
 | <sup>5</sup> וְהַמַּטִּים עַקַלְקַלּוֹתָם יוֹלִיכֵם יְהוָה אֶת־פֹּעֲלֵי הָאָוֶן שָׁלוֹם עַל־יִשְׂרָאֵל׃<br>*Vehamatim akalkalotam yolichem Adonai et-po'alei ha'aven shalom al-yisra'el.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 125, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2173,8 +2071,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>2</sup> אִם־לֹא שִׁוִּיתִי וְדוֹמַמְתִּי נַפְשִׁי כְּגָמֻל עֲלֵי אִמּוֹ כַּגָּמֻל עָלַי נַפְשִׁי׃<br>*Im-lo shiviti vedomamti nafshi kegamul alei imo kagamul alai nafshi.* |
 | <sup>3</sup> יַחֵל יִשְׂרָאֵל אֶל־יְהוָה מֵעַתָּה וְעַד־עוֹלָם׃<br>*Yachel yisra'el el-Adonai me'atah ve'ad-olam.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 131, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2186,8 +2083,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 4:11; 5:9, 10, 12, in your Bible.*
 
 ### Wednesday · Morning Prayer
 
@@ -2215,8 +2111,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>16</sup> פְּנֵה אֵלַי וְחָנֵּנִי תְּנָה־עֻזְּךָ לְעַבְדֶּךָ וְהוֹשִׁיעָה לְבֶן־אֲמָתֶךָ׃<br>*Peneh elai vechaneni tenah-uzecha le'avdecha vehoshi'ah leven-amatecha.* |
 | <sup>17</sup> עֲשֵׂה־עִמִּי אוֹת לְטוֹבָה וְיִרְאוּ שֹׂנְאַי וְיֵבֹשׁוּ כִּי־אַתָּה יְהוָה עֲזַרְתַּנִי וְנִחַמְתָּנִי׃<br>*Aseh-imi ot letovah veyiru sonai veyevoshu ki-atah Adonai azartani venichamtani.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 86, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2235,8 +2130,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Isaiah 33:13–16, in your Bible.*
 
 #### Psalm 98 (97)
 > [!antiphon] Antiphon (Collins)
@@ -2254,8 +2148,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>8</sup> נְהָרוֹת יִמְחֲאוּ־כָף יַחַד הָרִים יְרַנֵּנוּ׃<br>*Neharot yimcha'u-chaf yachad harim yeranenu.* |
 | <sup>9</sup> לִפְנֵי־יְהוָה כִּי בָא לִשְׁפֹּט הָאָרֶץ יִשְׁפֹּט־תֵּבֵל בְּצֶדֶק וְעַמִּים בְּמֵישָׁרִים׃<br>*Lifnei-Adonai ki va lishpot ha'aretz yishpot-tevel betzedek ve'amim bemeisharim.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 98, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2274,8 +2167,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>5</sup> הַזֹּרְעִים בְּדִמְעָה בְּרִנָּה יִקְצֹרוּ׃<br>*Hazorim bedimah berinah yiktzoru.* |
 | <sup>6</sup> הָלוֹךְ יֵלֵךְ וּבָכֹה נֹשֵׂא מֶשֶׁךְ־הַזָּרַע בֹּא־יָבוֹא בְרִנָּה נֹשֵׂא אֲלֻמֹּתָיו׃<br>*Haloch yelech uvachoh nose meshech-hazara bo-yavo verinah nose alumotav.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 126, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2291,8 +2183,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>4</sup> כְּחִצִּים בְּיַד־גִּבּוֹר כֵּן בְּנֵי הַנְּעוּרִים׃<br>*Kechitzim beyad-gibor ken benei hane'urim.* |
 | <sup>5</sup> אַשְׁרֵי הַגֶּבֶר אֲשֶׁר מִלֵּא אֶת־אַשְׁפָּתוֹ מֵהֶם לֹא־יֵבֹשׁוּ כִּי־יְדַבְּרוּ אֶת־אוֹיְבִים בַּשָּׁעַר׃<br>*Ashrei hagever asher mile et-ashpato mehem lo-yevoshu ki-yedaberu et-oyvim basha'ar.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 127, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2304,8 +2195,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Colossians 1:12–20, in your Bible.*
 
 ### Thursday · Morning Prayer
 
@@ -2323,8 +2213,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>6</sup> יְהוָה יִסְפֹּר בִּכְתוֹב עַמִּים זֶה יֻלַּד־שָׁם סֶלָה׃<br>*Adonai yispor bichtov amim zeh yulad-sham selah.* |
 | <sup>7</sup> וְשָׁרִים כְּחֹלְלִים כָּל־מַעְיָנַי בָּךְ׃<br>*Vesharim kecholelim kol-mayanai bach.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 87, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2347,8 +2236,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Isaiah 40:10–17, in your Bible.*
 
 #### Psalm 99 (98)
 > [!antiphon] Antiphon (Collins)
@@ -2366,8 +2254,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>8</sup> יְהוָה אֱלֹהֵינוּ אַתָּה עֲנִיתָם אֵל נֹשֵׂא הָיִיתָ לָהֶם וְנֹקֵם עַל־עֲלִילוֹתָם׃<br>*Adonai eloheinu atah anitam el nose hayita lahem venokem al-alilotam.* |
 | <sup>9</sup> רוֹמְמוּ יְהוָה אֱלֹהֵינוּ וְהִשְׁתַּחֲווּ לְהַר קָדְשׁוֹ כִּי־קָדוֹשׁ יְהוָה אֱלֹהֵינוּ׃<br>*Romemu Adonai eloheinu vehishtachavu lehar kodsho ki-kadosh Adonai eloheinu.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 99, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2390,8 +2277,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> כֹּהֲנֶיךָ יִלְבְּשׁוּ־צֶדֶק וַחֲסִידֶיךָ יְרַנֵּנוּ׃<br>*Kohanecha yilbeshu-tzedek vachasidecha yeranenu.* |
 | <sup>10</sup> בַּעֲבוּר דָּוִד עַבְדֶּךָ אַל־תָּשֵׁב פְּנֵי מְשִׁיחֶךָ׃<br>*Ba'avur david avdecha al-tashev penei meshichecha.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 132:1–10, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2410,8 +2296,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>17</sup> שָׁם אַצְמִיחַ קֶרֶן לְדָוִד עָרַכְתִּי נֵר לִמְשִׁיחִי׃<br>*Sham atzmiach keren ledavid arachti ner limshichi.* |
 | <sup>18</sup> אוֹיְבָיו אַלְבִּישׁ בֹּשֶׁת וְעָלָיו יָצִיץ נִזְרוֹ׃<br>*Oyvav albish boshet ve'alav yatzitz nizro.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 132:11–18, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2423,8 +2308,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 11:17–18; 12:10b–12a, in your Bible.*
 
 ### Friday · Morning Prayer
 
@@ -2454,8 +2338,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>20</sup> הֵיטִיבָה בִרְצוֹנְךָ אֶת־צִיּוֹן תִּבְנֶה חוֹמוֹת יְרוּשָׁלִָם׃<br>*Heitivah virtzoncha et-tzion tivneh chomot yerushalam.* |
 | <sup>21</sup> אָז תַּחְפֹּץ זִבְחֵי־צֶדֶק עוֹלָה וְכָלִיל אָז יַעֲלוּ עַל־מִזְבַּחֲךָ פָרִים׃<br>*Az tachpotz zivchei-tzedek olah vechalil az ya'alu al-mizbachacha farim.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 51:3–21, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2475,8 +2358,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Jeremiah 14:17–21, in your Bible.*
 
 #### Psalm 100 (99)
 > [!antiphon] Antiphon (Collins)
@@ -2490,8 +2372,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>4</sup> בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה הוֹדוּ־לוֹ בָּרֲכוּ שְׁמוֹ׃<br>*Bo'u she'arav betodah chatzerotav bithilah hodu-lo barachu shemo.* |
 | <sup>5</sup> כִּי־טוֹב יְהֹוָה לְעוֹלָם חַסְדּוֹ וְעַד־דֹּר וָדֹר אֱמוּנָתוֹ׃<br>*Ki-tov Adonai le'olam chasdo ve'ad-dor vador emunato.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 100, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2516,8 +2397,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>11</sup> לְסִיחוֹן מֶלֶךְ הָאֱמֹרִי וּלְעוֹג מֶלֶךְ הַבָּשָׁן וּלְכֹל מַמְלְכוֹת כְּנָעַן׃<br>*Lesichon melech ha'emori ulog melech habashan ulchol mamlechot kena'an.* |
 | <sup>12</sup> וְנָתַן אַרְצָם נַחֲלָה נַחֲלָה לְיִשְׂרָאֵל עַמּוֹ׃<br>*Venatan artzam nachalah nachalah leyisra'el amo.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 135:1–12, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2537,8 +2417,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>20</sup> בֵּית הַלֵּוִי בָּרֲכוּ אֶת־יְהוָה יִרְאֵי יְהוָה בָּרֲכוּ אֶת־יְהוָה׃<br>*Beit halevi barachu et-Adonai yirei Adonai barachu et-Adonai.* |
 | <sup>21</sup> בָּרוּךְ יְהוָה מִצִּיּוֹן שֹׁכֵן יְרוּשָׁלִָם הַלְלוּ־יָהּ׃<br>*Baruch Adonai mitzion shochen yerushalam halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 135:13–21, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2550,8 +2429,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 15:3–4, in your Bible.*
 
 ### Saturday · Morning Prayer
 
@@ -2570,8 +2448,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>151</sup> קָרוֹב אַתָּה יְהוָה וְכָל־מִצְוֺתֶיךָ אֱמֶת׃<br>*Karov atah Adonai vechol-mitzvotecha emet.* |
 | <sup>152</sup> קֶדֶם יָדַעְתִּי מֵעֵדֹתֶיךָ כִּי לְעוֹלָם יְסַדְתָּם׃<br>*Kedem yadati me'edotecha ki le'olam yesadtam.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 119:145–152, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2583,8 +2460,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Wisdom 9:1–6, 9–11, in your Bible.*
 
 #### Psalm 117 (116)
 > [!antiphon] Antiphon (Collins)
@@ -2595,8 +2471,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>1</sup> הַלְלוּ אֶת־יְהוָה כָּל־גּוֹיִם שַׁבְּחוּהוּ כָּל־הָאֻמִּים׃<br>*Halelu et-Adonai kol-goyim shabechuhu kol-ha'umim.* |
 | <sup>2</sup> כִּי גָבַר עָלֵינוּ חַסְדּוֹ וֶאֱמֶת־יְהוָה לְעוֹלָם הַלְלוּ־יָהּ׃<br>*Ki gavar aleinu chasdo ve'emet-Adonai le'olam halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 117, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2620,8 +2495,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>8</sup> לְמַעַן אַחַי וְרֵעָי אֲדַבְּרָה־נָּא שָׁלוֹם בָּךְ׃<br>*Lema'an achai vere'ai adaberah-na shalom bach.* |
 | <sup>9</sup> לְמַעַן בֵּית־יְהוָה אֱלֹהֵינוּ אֲבַקְשָׁה טוֹב לָךְ׃<br>*Lema'an beit-Adonai eloheinu avakshah tov lach.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 122, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2640,8 +2514,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>7</sup> יַחֵל יִשְׂרָאֵל אֶל־יְהוָה כִּי־עִם־יְהוָה הַחֶסֶד וְהַרְבֵּה עִמּוֹ פְדוּת׃<br>*Yachel yisra'el el-Adonai ki-im-Adonai hachesed veharbeh imo fedut.* |
 | <sup>8</sup> וְהוּא יִפְדֶּה אֶת־יִשְׂרָאֵל מִכֹּל עֲוֺנֹתָיו׃<br>*Vehu yifdeh et-yisra'el mikol avonotav.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 130, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2653,8 +2526,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Philippians 2:6–11, in your Bible.*
 
 ### Sunday · Morning Prayer
 
@@ -2694,8 +2566,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>28</sup> אֵלִי אַתָּה וְאוֹדֶךָּ אֱלֹהַי אֲרוֹמְמֶךָּ׃<br>*Eli atah ve'odeka elohai aromemeka.* |
 | <sup>29</sup> הוֹדוּ לַיהוָה כִּי־טוֹב כִּי לְעוֹלָם חַסְדּוֹ׃<br>*Hodu la'Adonai ki-tov ki le'olam chasdo.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 118, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2707,8 +2578,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Daniel 3:52–57, in your Bible.*
 
 #### Psalm 150
 > [!antiphon] Antiphon (Collins)
@@ -2723,8 +2593,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>5</sup> הַלְלוּהוּ בְצִלְצְלֵי־שָׁמַע הַלְלוּהוּ בְּצִלְצְלֵי תְרוּעָה׃<br>*Haleluhu vetziltzelei-shama haleluhu betziltzelei teru'ah.* |
 | <sup>6</sup> כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ הַלְלוּ־יָהּ׃<br>*Kol haneshamah tehalel yah halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 150, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2743,8 +2612,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>5</sup> אֲדֹנָי עַל־יְמִינְךָ מָחַץ בְּיוֹם־אַפּוֹ מְלָכִים׃<br>*Adonai al-yemincha machatz beyom-apo melachim.* |
 | <sup>7</sup> מִנַּחַל בַּדֶּרֶךְ יִשְׁתֶּה עַל־כֵּן יָרִים רֹאשׁ׃<br>*Minachal baderech yishteh al-ken yarim rosh.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 110:1–5, 7, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2765,8 +2633,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> פִּזַּר נָתַן לָאֶבְיוֹנִים צִדְקָתוֹ עֹמֶדֶת לָעַד קַרְנוֹ תָּרוּם בְּכָבוֹד׃<br>*Pizar natan la'evyonim tzidkato omedet la'ad karno tarum bechavod.* |
 | <sup>10</sup> רָשָׁע יִרְאֶה וְכָעָס שִׁנָּיו יַחֲרֹק וְנָמָס תַּאֲוַת רְשָׁעִים תֹּאבֵד׃<br>*Rasha yireh vecha'as shinav yacharok venamas ta'avat resha'im toved.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 112, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2778,8 +2645,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 19:1–7, in your Bible.*
 
 ### Monday · Morning Prayer
 
@@ -2807,8 +2673,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>16</sup> יֵרָאֶה אֶל־עֲבָדֶיךָ פָעֳלֶךָ וַהֲדָרְךָ עַל־בְּנֵיהֶם׃<br>*Yera'eh el-avadecha fa'olecha vahadarcha al-beneihem.* |
 | <sup>17</sup> וִיהִי נֹעַם אֲדֹנָי אֱלֹהֵינוּ עָלֵינוּ וּמַעֲשֵׂה יָדֵינוּ כּוֹנְנָה עָלֵינוּ וּמַעֲשֵׂה יָדֵינוּ כּוֹנְנֵהוּ׃<br>*Vihi no'am Adonai eloheinu aleinu uma'aseh yadeinu konenah aleinu uma'aseh yadeinu konenehu.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 90, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2830,8 +2695,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Isaiah 42:10–16, in your Bible.*
 
 #### Psalm 135:1–12 (134)
 > [!antiphon] Antiphon (Collins)
@@ -2852,8 +2716,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>11</sup> לְסִיחוֹן מֶלֶךְ הָאֱמֹרִי וּלְעוֹג מֶלֶךְ הַבָּשָׁן וּלְכֹל מַמְלְכוֹת כְּנָעַן׃<br>*Lesichon melech ha'emori ulog melech habashan ulchol mamlechot kena'an.* |
 | <sup>12</sup> וְנָתַן אַרְצָם נַחֲלָה נַחֲלָה לְיִשְׂרָאֵל עַמּוֹ׃<br>*Venatan artzam nachalah nachalah leyisra'el amo.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 135:1–12, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2875,8 +2738,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>8</sup> אֶת־הַשֶּׁמֶשׁ לְמֶמְשֶׁלֶת בַּיּוֹם כִּי לְעוֹלָם חַסְדּוֹ׃<br>*Et-hashemesh lememshelet bayom ki le'olam chasdo.* |
 | <sup>9</sup> אֶת־הַיָּרֵחַ וְכוֹכָבִים לְמֶמְשְׁלוֹת בַּלָּיְלָה כִּי לְעוֹלָם חַסְדּוֹ׃<br>*Et-hayareach vechochavim lememshelot balaylah ki le'olam chasdo.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 136:1–9, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2904,8 +2766,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>25</sup> נֹתֵן לֶחֶם לְכָל־בָּשָׂר כִּי לְעוֹלָם חַסְדּוֹ׃<br>*Noten lechem lechol-basar ki le'olam chasdo.* |
 | <sup>26</sup> הוֹדוּ לְאֵל הַשָּׁמָיִם כִּי לְעוֹלָם חַסְדּוֹ׃<br>*Hodu le'el hashamayim ki le'olam chasdo.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 136:10–26, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2917,8 +2778,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Ephesians 1:3–10, in your Bible.*
 
 ### Tuesday · Morning Prayer
 
@@ -2937,8 +2797,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>7</sup> לֹא־יֵשֵׁב בְּקֶרֶב בֵּיתִי עֹשֵׂה רְמִיָּה דֹּבֵר שְׁקָרִים לֹא־יִכּוֹן לְנֶגֶד עֵינָי׃<br>*Lo-yeshev bekerev beiti oseh remiyah dover shekarim lo-yikon leneged einai.* |
 | <sup>8</sup> לַבְּקָרִים אַצְמִית כָּל־רִשְׁעֵי־אָרֶץ לְהַכְרִית מֵעִיר־יְהוָה כָּל־פֹּעֲלֵי אָוֶן׃<br>*Labekarim atzmit kol-rishei-aretz lehachrit me'ir-Adonai kol-po'alei aven.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 101, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2950,8 +2809,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Daniel 3:26, 27, 29, 34–41, in your Bible.*
 
 #### Psalm 144:1–10 (143)
 > [!antiphon] Antiphon (Collins)
@@ -2970,8 +2828,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> אֱלֹהִים שִׁיר חָדָשׁ אָשִׁירָה לָּךְ בְּנֵבֶל עָשׂוֹר אֲזַמְּרָה־לָּךְ׃<br>*Elohim shir chadash ashirah lach benevel asor azamerah-lach.* |
 | <sup>10</sup> הַנּוֹתֵן תְּשׁוּעָה לַמְּלָכִים הַפּוֹצֶה אֶת־דָּוִד עַבְדּוֹ מֵחֶרֶב רָעָה׃<br>*Hanoten teshu'ah lamelachim hapotzeh et-david avdo mecherev ra'ah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 144:1–10, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -2990,8 +2847,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>5</sup> אִם־אֶשְׁכָּחֵךְ יְרוּשָׁלִָם תִּשְׁכַּח יְמִינִי׃<br>*Im-eshkachech yerushalam tishkach yemini.* |
 | <sup>6</sup> תִּדְבַּק־לְשׁוֹנִי לְחִכִּי אִם־לֹא אֶזְכְּרֵכִי אִם־לֹא אַעֲלֶה אֶת־יְרוּשָׁלִַם עַל רֹאשׁ שִׂמְחָתִי׃<br>*Tidbak-leshoni lechiki im-lo ezkerechi im-lo a'aleh et-yerushalayim al rosh simchati.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 137:1–6, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3010,8 +2866,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>7</sup> אִם־אֵלֵךְ בְּקֶרֶב צָרָה תְּחַיֵּנִי עַל אַף אֹיְבַי תִּשְׁלַח יָדֶךָ וְתוֹשִׁיעֵנִי יְמִינֶךָ׃<br>*Im-elech bekerev tzarah techayeni al af oyvai tishlach yadecha vetoshi'eni yeminecha.* |
 | <sup>8</sup> יְהוָה יִגְמֹר בַּעֲדִי יְהוָה חַסְדְּךָ לְעוֹלָם מַעֲשֵׂי יָדֶיךָ אַל־תֶּרֶף׃<br>*Adonai yigmor ba'adi Adonai chasdecha le'olam ma'asei yadecha al-teref.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 138, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3023,8 +2878,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 4:11; 5:9, 10, 12, in your Bible.*
 
 ### Wednesday · Morning Prayer
 
@@ -3041,8 +2895,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>6</sup> רוּמָה עַל־שָׁמַיִם אֱלֹהִים וְעַל כָּל־הָאָרֶץ כְּבוֹדֶךָ׃<br>*Rumah al-shamayim elohim ve'al kol-ha'aretz kevodecha.* |
 | <sup>7</sup> לְמַעַן יֵחָלְצוּן יְדִידֶיךָ הוֹשִׁיעָה יְמִינְךָ וַעֲנֵנִי׃<br>*Lema'an yechaltzun yedidecha hoshi'ah yemincha va'aneni.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 108:2–7, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3064,8 +2917,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Isaiah 61:10–62:5, in your Bible.*
 
 #### Psalm 146 (145)
 > [!antiphon] Antiphon (Collins)
@@ -3084,8 +2936,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> יְהוָה שֹׁמֵר אֶת־גֵּרִים יָתוֹם וְאַלְמָנָה יְעוֹדֵד וְדֶרֶךְ רְשָׁעִים יְעַוֵּת׃<br>*Adonai shomer et-gerim yatom ve'almanah ye'oded vederech resha'im ye'avet.* |
 | <sup>10</sup> יִמְלֹךְ יְהוָה לְעוֹלָם אֱלֹהַיִךְ צִיּוֹן לְדֹר וָדֹר הַלְלוּ־יָהּ׃<br>*Yimloch Adonai le'olam elohayich tzion ledor vador halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 146, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3110,8 +2961,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>11</sup> וָאֹמַר אַךְ־חֹשֶׁךְ יְשׁוּפֵנִי וְלַיְלָה אוֹר בַּעֲדֵנִי׃<br>*Va'omar ach-choshech yeshufeni velaylah or ba'adeni.* |
 | <sup>12</sup> גַּם־חֹשֶׁךְ לֹא־יַחְשִׁיךְ מִמֶּךָ וְלַיְלָה כַּיּוֹם יָאִיר כַּחֲשֵׁיכָה כָּאוֹרָה׃<br>*Gam-choshech lo-yachshich mimecha velaylah kayom ya'ir kachasheichah ka'orah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 139:1–12, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3130,8 +2980,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>23</sup> חָקְרֵנִי אֵל וְדַע לְבָבִי בְּחָנֵנִי וְדַע שַׂרְעַפָּי׃<br>*Chakreni el veda levavi bechaneni veda sarapai.* |
 | <sup>24</sup> וּרְאֵה אִם־דֶּרֶךְ־עֹצֶב בִּי וּנְחֵנִי בְּדֶרֶךְ עוֹלָם׃<br>*Ureh im-derech-otzev bi uncheni bederech olam.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 139:13–18, 23–24, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3143,8 +2992,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Colossians 1:12–20, in your Bible.*
 
 ### Thursday · Morning Prayer
 
@@ -3166,8 +3014,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>10</sup> לַמְּדֵנִי לַעֲשׂוֹת רְצוֹנֶךָ כִּי־אַתָּה אֱלוֹהָי רוּחֲךָ טוֹבָה תַּנְחֵנִי בְּאֶרֶץ מִישׁוֹר׃<br>*Lamedeni la'asot retzonecha ki-atah elohai ruchacha tovah tancheni be'eretz mishor.* |
 | <sup>11</sup> לְמַעַן־שִׁמְךָ יְהוָה תְּחַיֵּנִי בְּצִדְקָתְךָ תוֹצִיא מִצָּרָה נַפְשִׁי׃<br>*Lema'an-shimcha Adonai techayeni betzidkatcha totzi mitzarah nafshi.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 143:1–11, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3187,8 +3034,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Isaiah 66:10–14a, in your Bible.*
 
 #### Psalm 147:1–11 (146)
 > [!antiphon] Antiphon (Collins)
@@ -3208,8 +3054,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>10</sup> לֹא בִגְבוּרַת הַסּוּס יֶחְפָּץ לֹא־בְשׁוֹקֵי הָאִישׁ יִרְצֶה׃<br>*Lo vigvurat hasus yechpatz lo-veshokei ha'ish yirtzeh.* |
 | <sup>11</sup> רוֹצֶה יְהוָה אֶת־יְרֵאָיו אֶת־הַמְיַחֲלִים לְחַסְדּוֹ׃<br>*Rotzeh Adonai et-yere'av et-hamyachalim lechasdo.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 147:1–11, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3230,8 +3075,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>7</sup> שְׁלַח יָדֶיךָ מִמָּרוֹם פְּצֵנִי וְהַצִּילֵנִי מִמַּיִם רַבִּים מִיַּד בְּנֵי נֵכָר׃<br>*Shelach yadecha mimarom petzeni vehatzileni mimayim rabim miyad benei nechar.* |
 | <sup>8</sup> אֲשֶׁר פִּיהֶם דִּבֶּר־שָׁוְא וִימִינָם יְמִין שָׁקֶר׃<br>*Asher pihem diber-shav viminam yemin shaker.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 144:1–8, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3249,8 +3093,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>14</sup> אַלּוּפֵינוּ מְסֻבָּלִים אֵין־פֶּרֶץ וְאֵין יוֹצֵאת וְאֵין צְוָחָה בִּרְחֹבֹתֵינוּ׃<br>*Alufeinu mesubalim ein-peretz ve'ein yotzet ve'ein tzevachah birchovoteinu.* |
 | <sup>15</sup> אַשְׁרֵי הָעָם שֶׁכָּכָה לּוֹ אַשְׁרֵי הָעָם שֶׁיֲהוָה אֱלֹהָיו׃<br>*Ashrei ha'am shekachah lo ashrei ha'am she'Adonai elohav.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 144:9–15, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3262,8 +3105,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 11:17–18; 12:10b–12a, in your Bible.*
 
 ### Friday · Morning Prayer
 
@@ -3293,8 +3135,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>20</sup> הֵיטִיבָה בִרְצוֹנְךָ אֶת־צִיּוֹן תִּבְנֶה חוֹמוֹת יְרוּשָׁלִָם׃<br>*Heitivah virtzoncha et-tzion tivneh chomot yerushalam.* |
 | <sup>21</sup> אָז תַּחְפֹּץ זִבְחֵי־צֶדֶק עוֹלָה וְכָלִיל אָז יַעֲלוּ עַל־מִזְבַּחֲךָ פָרִים׃<br>*Az tachpotz zivchei-tzedek olah vechalil az ya'alu al-mizbachacha farim.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 51:3–21, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3306,8 +3147,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Tobit 13:8–11, 13–15, in your Bible.*
 
 #### Psalm 147:12–20
 > [!antiphon] Antiphon (Collins)
@@ -3325,8 +3165,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>19</sup> מַגִּיד דברו [דְּבָרָיו] לְיַעֲקֹב חֻקָּיו וּמִשְׁפָּטָיו לְיִשְׂרָאֵל׃<br>*Magid dvrv devarav leya'akov chukav umishpatav leyisra'el.* |
 | <sup>20</sup> לֹא עָשָׂה כֵן לְכָל־גּוֹי וּמִשְׁפָּטִים בַּל־יְדָעוּם הַלְלוּ־יָהּ׃<br>*Lo asah chen lechol-goy umishpatim bal-yeda'um halelu-yah.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 147:12–20, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3352,8 +3191,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>12</sup> לְהוֹדִיעַ לִבְנֵי הָאָדָם גְּבוּרֹתָיו וּכְבוֹד הֲדַר מַלְכוּתוֹ׃<br>*Lehodia livnei ha'adam gevurotav uchvod hadar malchuto.* |
 | <sup>13</sup> מַלְכוּתְךָ מַלְכוּת כָּל־עֹלָמִים וּמֶמְשֶׁלְתְּךָ בְּכָל־דּוֹר וָדוֹר׃<br>*Malchutcha malchut kol-olamim umemsheltecha bechol-dor vador.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 145:1–13, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3372,8 +3210,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>20</sup> שׁוֹמֵר יְהוָה אֶת־כָּל־אֹהֲבָיו וְאֵת כָּל־הָרְשָׁעִים יַשְׁמִיד׃<br>*Shomer Adonai et-kol-ohavav ve'et kol-harsha'im yashmid.* |
 | <sup>21</sup> תְּהִלַּת יְהוָה יְדַבֶּר־פִּי וִיבָרֵךְ כָּל־בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד׃<br>*Tehilat Adonai yedaber-pi vivarech kol-basar shem kodsho le'olam va'ed.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 145:14–21, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3385,8 +3222,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *No Hebrew original in the Tanakh: the canticle survives in Greek. English and Latin to follow.*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Revelation 15:3–4, in your Bible.*
 
 ### Saturday · Morning Prayer
 
@@ -3412,8 +3248,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>15</sup> עוֹד יְנוּבוּן בְּשֵׂיבָה דְּשֵׁנִים וְרַעֲנַנִּים יִהְיוּ׃<br>*Od yenuvun beseivah deshenim vera'ananim yihyu.* |
 | <sup>16</sup> לְהַגִּיד כִּי־יָשָׁר יְהוָה צוּרִי וְלֹא־עלתה [עַוְלָתָה] בּוֹ׃<br>*Lehagid ki-yashar Adonai tzuri velo-lt avlatah bo.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 92:2–16, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 
@@ -3433,8 +3268,7 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 
 *Hebrew for the whole passage; the breviary may leave out some verses (see the reference above).*
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Ezekiel 36:24–28, in your Bible.*
 
 #### Psalm 8:2–10
 > [!antiphon] Antiphon (Collins)
@@ -3452,8 +3286,223 @@ The psalms and canticles of Lauds and Vespers in the Church's four-week psalter,
 | <sup>9</sup> צִפּוֹר שָׁמַיִם וּדְגֵי הַיָּם עֹבֵר אָרְחוֹת יַמִּים׃<br>*Tzipor shamayim udgei hayam over archot yamim.* |
 | <sup>10</sup> יְהוָה אֲדֹנֵינוּ מָה־אַדִּיר שִׁמְךָ בְּכָל־הָאָרֶץ׃<br>*Adonai adoneinu mah-adir shimcha bechol-ha'aretz.* |
 
-> [!nrsv]- English (NRSV)
-> *Paste from your NRSV.*
+*English: Psalm 8:2–10, in your Bible.*
+
+*Glory to the Father…*, then the antiphon again.
+
+## Night Prayer
+
+*The same each week. Night Prayer's psalms follow this weekly cycle; Psalm 91 is also said every night with the bedtime Shema in [[04 Night - Bedtime Shema and Compline]]. The Nunc Dimittis is there too.*
+
+### Saturday (after Evening Prayer I)
+
+#### Psalm 4
+> [!antiphon] Antiphon (Collins)
+> *Paste from Morning and Evening Prayer.*
+
+| עברית |
+| --- |
+| <sup>1</sup> לַמְנַצֵּחַ בִּנְגִינוֹת מִזְמוֹר לְדָוִד׃<br>*Lamnatzeach binginot mizmor ledavid.* |
+| <sup>2</sup> בְּקָרְאִי עֲנֵנִי אֱלֹהֵי צִדְקִי בַּצָּר הִרְחַבְתָּ לִּי חָנֵּנִי וּשְׁמַע תְּפִלָּתִי׃<br>*Bekari aneni elohei tzidki batzar hirchavta li chaneni ushma tefilati.* |
+| <sup>3</sup> בְּנֵי אִישׁ עַד־מֶה כְבוֹדִי לִכְלִמָּה תֶּאֱהָבוּן רִיק תְּבַקְשׁוּ כָזָב סֶלָה׃<br>*Benei ish ad-meh chevodi lichlimah te'ehavun rik tevakshu chazav selah.* |
+| <sup>4</sup> וּדְעוּ כִּי־הִפְלָה יְהוָה חָסִיד לוֹ יְהוָה יִשְׁמַע בְּקָרְאִי אֵלָיו׃<br>*Udu ki-hiflah Adonai chasid lo Adonai yishma bekari elav.* |
+| <sup>5</sup> רִגְזוּ וְאַל־תֶּחֱטָאוּ אִמְרוּ בִלְבַבְכֶם עַל־מִשְׁכַּבְכֶם וְדֹמּוּ סֶלָה׃<br>*Rigzu ve'al-techeta'u imru vilvavchem al-mishkavchem vedomu selah.* |
+| <sup>6</sup> זִבְחוּ זִבְחֵי־צֶדֶק וּבִטְחוּ אֶל־יְהוָה׃<br>*Zivchu zivchei-tzedek uvitchu el-Adonai.* |
+| <sup>7</sup> רַבִּים אֹמְרִים מִי־יַרְאֵנוּ טוֹב נְסָה־עָלֵינוּ אוֹר פָּנֶיךָ יְהוָה׃<br>*Rabim omrim mi-yarenu tov nesah-aleinu or panecha Adonai.* |
+| <sup>8</sup> נָתַתָּה שִׂמְחָה בְלִבִּי מֵעֵת דְּגָנָם וְתִירוֹשָׁם רָבּוּ׃<br>*Natatah simchah velibi me'et deganam vetirosham rabu.* |
+| <sup>9</sup> בְּשָׁלוֹם יַחְדָּו אֶשְׁכְּבָה וְאִישָׁן כִּי־אַתָּה יְהוָה לְבָדָד לָבֶטַח תּוֹשִׁיבֵנִי׃<br>*Beshalom yachdav eshkevah ve'ishan ki-atah Adonai levadad lavetach toshiveni.* |
+
+*English: Psalm 4, in your Bible.*
+
+*Glory to the Father…*, then the antiphon again.
+
+#### Psalm 134 (133)
+> [!antiphon] Antiphon (Collins)
+> *Paste from Morning and Evening Prayer.*
+
+| עברית |
+| --- |
+| <sup>1</sup> שִׁיר הַמַּעֲלוֹת הִנֵּה בָּרֲכוּ אֶת־יְהוָה כָּל־עַבְדֵי יְהוָה הָעֹמְדִים בְּבֵית־יְהוָה בַּלֵּילוֹת׃<br>*Shir hama'alot hineh barachu et-Adonai kol-avdei Adonai ha'omdim beveit-Adonai baleilot.* |
+| <sup>2</sup> שְׂאוּ־יְדֵכֶם קֹדֶשׁ וּבָרֲכוּ אֶת־יְהוָה׃<br>*Se'u-yedechem kodesh uvarachu et-Adonai.* |
+| <sup>3</sup> יְבָרֶכְךָ יְהוָה מִצִּיּוֹן עֹשֵׂה שָׁמַיִם וָאָרֶץ׃<br>*Yevarechcha Adonai mitzion oseh shamayim va'aretz.* |
+
+*English: Psalm 134, in your Bible.*
+
+*Glory to the Father…*, then the antiphon again.
+
+### Sunday (after Evening Prayer II)
+
+#### Psalm 91 (90)
+> [!antiphon] Antiphon (Collins)
+> *Paste from Morning and Evening Prayer.*
+
+| עברית |
+| --- |
+| <sup>1</sup> יֹשֵׁב בְּסֵתֶר עֶלְיוֹן בְּצֵל שַׁדַּי יִתְלוֹנָן׃<br>*Yoshev beseter elyon betzel shadai yitlonan.* |
+| <sup>2</sup> אֹמַר לַיהוָה מַחְסִי וּמְצוּדָתִי אֱלֹהַי אֶבְטַח־בּוֹ׃<br>*Omar la'Adonai machsi umtzudati elohai evtach-bo.* |
+| <sup>3</sup> כִּי הוּא יַצִּילְךָ מִפַּח יָקוּשׁ מִדֶּבֶר הַוּוֹת׃<br>*Ki hu yatzilcha mipach yakush midever havvot.* |
+| <sup>4</sup> בְּאֶבְרָתוֹ יָסֶךְ לָךְ וְתַחַת־כְּנָפָיו תֶּחְסֶה צִנָּה וְסֹחֵרָה אֲמִתּוֹ׃<br>*Be'evrato yasech lach vetachat-kenafav techseh tzinah vesocherah amito.* |
+| <sup>5</sup> לֹא־תִירָא מִפַּחַד לָיְלָה מֵחֵץ יָעוּף יוֹמָם׃<br>*Lo-tira mipachad laylah mechetz ya'uf yomam.* |
+| <sup>6</sup> מִדֶּבֶר בָּאֹפֶל יַהֲלֹךְ מִקֶּטֶב יָשׁוּד צָהֳרָיִם׃<br>*Midever ba'ofel yahaloch miketev yashud tzahorayim.* |
+| <sup>7</sup> יִפֹּל מִצִּדְּךָ אֶלֶף וּרְבָבָה מִימִינֶךָ אֵלֶיךָ לֹא יִגָּשׁ׃<br>*Yipol mitzidecha elef urvavah miminecha elecha lo yigash.* |
+| <sup>8</sup> רַק בְּעֵינֶיךָ תַבִּיט וְשִׁלֻּמַת רְשָׁעִים תִּרְאֶה׃<br>*Rak be'einecha tabit veshilumat resha'im tireh.* |
+| <sup>9</sup> כִּי־אַתָּה יְהוָה מַחְסִי עֶלְיוֹן שַׂמְתָּ מְעוֹנֶךָ׃<br>*Ki-atah Adonai machsi elyon samta me'onecha.* |
+| <sup>10</sup> לֹא־תְאֻנֶּה אֵלֶיךָ רָעָה וְנֶגַע לֹא־יִקְרַב בְּאָהֳלֶךָ׃<br>*Lo-te'uneh elecha ra'ah venega lo-yikrav be'aholecha.* |
+| <sup>11</sup> כִּי מַלְאָכָיו יְצַוֶּה־לָּךְ לִשְׁמָרְךָ בְּכָל־דְּרָכֶיךָ׃<br>*Ki malachav yetzaveh-lach lishmarcha bechol-derachecha.* |
+| <sup>12</sup> עַל־כַּפַּיִם יִשָּׂאוּנְךָ פֶּן־תִּגֹּף בָּאֶבֶן רַגְלֶךָ׃<br>*Al-kapayim yisa'uncha pen-tigof ba'even raglecha.* |
+| <sup>13</sup> עַל־שַׁחַל וָפֶתֶן תִּדְרֹךְ תִּרְמֹס כְּפִיר וְתַנִּין׃<br>*Al-shachal vafeten tidroch tirmos kefir vetanin.* |
+| <sup>14</sup> כִּי בִי חָשַׁק וַאֲפַלְּטֵהוּ אֲשַׂגְּבֵהוּ כִּי־יָדַע שְׁמִי׃<br>*Ki vi chashak va'afaletehu asagevehu ki-yada shemi.* |
+| <sup>15</sup> יִקְרָאֵנִי וְאֶעֱנֵהוּ עִמּוֹ־אָנֹכִי בְצָרָה אֲחַלְּצֵהוּ וַאֲכַבְּדֵהוּ׃<br>*Yikra'eni ve'e'enehu imo-anochi vetzarah achaletzehu va'achabedehu.* |
+| <sup>16</sup> אֹרֶךְ יָמִים אַשְׂבִּיעֵהוּ וְאַרְאֵהוּ בִּישׁוּעָתִי׃<br>*Orech yamim asbi'ehu ve'arehu bishu'ati.* |
+
+*English: Psalm 91, in your Bible.*
+
+*Glory to the Father…*, then the antiphon again.
+
+### Monday
+
+#### Psalm 86 (85)
+> [!antiphon] Antiphon (Collins)
+> *Paste from Morning and Evening Prayer.*
+
+| עברית |
+| --- |
+| <sup>1</sup> תְּפִלָּה לְדָוִד הַטֵּה־יְהוָה אָזְנְךָ עֲנֵנִי כִּי־עָנִי וְאֶבְיוֹן אָנִי׃<br>*Tefilah ledavid hateh-Adonai oznecha aneni ki-ani ve'evyon ani.* |
+| <sup>2</sup> שָׁמְרָה נַפְשִׁי כִּי־חָסִיד אָנִי הוֹשַׁע עַבְדְּךָ אַתָּה אֱלֹהַי הַבּוֹטֵחַ אֵלֶיךָ׃<br>*Shamrah nafshi ki-chasid ani hosha avdecha atah elohai haboteach elecha.* |
+| <sup>3</sup> חָנֵּנִי אֲדֹנָי כִּי אֵלֶיךָ אֶקְרָא כָּל־הַיּוֹם׃<br>*Chaneni Adonai ki elecha ekra kol-hayom.* |
+| <sup>4</sup> שַׂמֵּחַ נֶפֶשׁ עַבְדֶּךָ כִּי אֵלֶיךָ אֲדֹנָי נַפְשִׁי אֶשָּׂא׃<br>*Sameach nefesh avdecha ki elecha Adonai nafshi esa.* |
+| <sup>5</sup> כִּי־אַתָּה אֲדֹנָי טוֹב וְסַלָּח וְרַב־חֶסֶד לְכָל־קֹרְאֶיךָ׃<br>*Ki-atah Adonai tov vesalach verav-chesed lechol-korecha.* |
+| <sup>6</sup> הַאֲזִינָה יְהוָה תְּפִלָּתִי וְהַקְשִׁיבָה בְּקוֹל תַּחֲנוּנוֹתָי׃<br>*Ha'azinah Adonai tefilati vehakshivah bekol tachanunotai.* |
+| <sup>7</sup> בְּיוֹם צָרָתִי אֶקְרָאֶךָּ כִּי תַעֲנֵנִי׃<br>*Beyom tzarati ekra'eka ki ta'aneni.* |
+| <sup>8</sup> אֵין־כָּמוֹךָ בָאֱלֹהִים אֲדֹנָי וְאֵין כְּמַעֲשֶׂיךָ׃<br>*Ein-kamocha va'elohim Adonai ve'ein kema'asecha.* |
+| <sup>9</sup> כָּל־גּוֹיִם אֲשֶׁר עָשִׂיתָ יָבוֹאוּ וְיִשְׁתַּחֲווּ לְפָנֶיךָ אֲדֹנָי וִיכַבְּדוּ לִשְׁמֶךָ׃<br>*Kol-goyim asher asita yavo'u veyishtachavu lefanecha Adonai vichabedu lishmecha.* |
+| <sup>10</sup> כִּי־גָדוֹל אַתָּה וְעֹשֵׂה נִפְלָאוֹת אַתָּה אֱלֹהִים לְבַדֶּךָ׃<br>*Ki-gadol atah ve'oseh nifla'ot atah elohim levadecha.* |
+| <sup>11</sup> הוֹרֵנִי יְהוָה דַּרְכֶּךָ אֲהַלֵּךְ בַּאֲמִתֶּךָ יַחֵד לְבָבִי לְיִרְאָה שְׁמֶךָ׃<br>*Horeni Adonai darkecha ahalech ba'amitecha yached levavi leyirah shemecha.* |
+| <sup>12</sup> אוֹדְךָ אֲדֹנָי אֱלֹהַי בְּכָל־לְבָבִי וַאֲכַבְּדָה שִׁמְךָ לְעוֹלָם׃<br>*Odcha Adonai elohai bechol-levavi va'achabedah shimcha le'olam.* |
+| <sup>13</sup> כִּי־חַסְדְּךָ גָּדוֹל עָלָי וְהִצַּלְתָּ נַפְשִׁי מִשְּׁאוֹל תַּחְתִּיָּה׃<br>*Ki-chasdecha gadol alai vehitzalta nafshi mishe'ol tachtiyah.* |
+| <sup>14</sup> אֱלֹהִים זֵדִים קָמוּ־עָלַי וַעֲדַת עָרִיצִים בִּקְשׁוּ נַפְשִׁי וְלֹא שָׂמוּךָ לְנֶגְדָּם׃<br>*Elohim zedim kamu-alai va'adat aritzim bikshu nafshi velo samucha lenegdam.* |
+| <sup>15</sup> וְאַתָּה אֲדֹנָי אֵל־רַחוּם וְחַנּוּן אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וֶאֱמֶת׃<br>*Ve'atah Adonai el-rachum vechanun erech apayim verav-chesed ve'emet.* |
+| <sup>16</sup> פְּנֵה אֵלַי וְחָנֵּנִי תְּנָה־עֻזְּךָ לְעַבְדֶּךָ וְהוֹשִׁיעָה לְבֶן־אֲמָתֶךָ׃<br>*Peneh elai vechaneni tenah-uzecha le'avdecha vehoshi'ah leven-amatecha.* |
+| <sup>17</sup> עֲשֵׂה־עִמִּי אוֹת לְטוֹבָה וְיִרְאוּ שֹׂנְאַי וְיֵבֹשׁוּ כִּי־אַתָּה יְהוָה עֲזַרְתַּנִי וְנִחַמְתָּנִי׃<br>*Aseh-imi ot letovah veyiru sonai veyevoshu ki-atah Adonai azartani venichamtani.* |
+
+*English: Psalm 86, in your Bible.*
+
+*Glory to the Father…*, then the antiphon again.
+
+### Tuesday
+
+#### Psalm 143:1–11 (142)
+> [!antiphon] Antiphon (Collins)
+> *Paste from Morning and Evening Prayer.*
+
+| עברית |
+| --- |
+| <sup>1</sup> מִזְמוֹר לְדָוִד יְהוָה שְׁמַע תְּפִלָּתִי הַאֲזִינָה אֶל־תַּחֲנוּנַי בֶּאֱמֻנָתְךָ עֲנֵנִי בְּצִדְקָתֶךָ׃<br>*Mizmor ledavid Adonai shema tefilati ha'azinah el-tachanunai be'emunatcha aneni betzidkatecha.* |
+| <sup>2</sup> וְאַל־תָּבוֹא בְמִשְׁפָּט אֶת־עַבְדֶּךָ כִּי לֹא־יִצְדַּק לְפָנֶיךָ כָל־חָי׃<br>*Ve'al-tavo vemishpat et-avdecha ki lo-yitzdak lefanecha chol-chai.* |
+| <sup>3</sup> כִּי רָדַף אוֹיֵב נַפְשִׁי דִּכָּא לָאָרֶץ חַיָּתִי הוֹשִׁיבַנִי בְמַחֲשַׁכִּים כְּמֵתֵי עוֹלָם׃<br>*Ki radaf oyev nafshi dika la'aretz chayati hoshivani vemachashakim kemetei olam.* |
+| <sup>4</sup> וַתִּתְעַטֵּף עָלַי רוּחִי בְּתוֹכִי יִשְׁתּוֹמֵם לִבִּי׃<br>*Vatitatef alai ruchi betochi yishtomem libi.* |
+| <sup>5</sup> זָכַרְתִּי יָמִים מִקֶּדֶם הָגִיתִי בְכָל־פָּעֳלֶךָ בְּמַעֲשֵׂה יָדֶיךָ אֲשׂוֹחֵחַ׃<br>*Zacharti yamim mikedem hagiti vechol-pa'olecha bema'aseh yadecha asocheach.* |
+| <sup>6</sup> פֵּרַשְׂתִּי יָדַי אֵלֶיךָ נַפְשִׁי כְּאֶרֶץ־עֲיֵפָה לְךָ סֶלָה׃<br>*Perasti yadai elecha nafshi ke'eretz-ayefah lecha selah.* |
+| <sup>7</sup> מַהֵר עֲנֵנִי יְהוָה כָּלְתָה רוּחִי אַל־תַּסְתֵּר פָּנֶיךָ מִמֶּנִּי וְנִמְשַׁלְתִּי עִם־יֹרְדֵי בוֹר׃<br>*Maher aneni Adonai kaltah ruchi al-taster panecha mimeni venimshalti im-yordei vor.* |
+| <sup>8</sup> הַשְׁמִיעֵנִי בַבֹּקֶר חַסְדֶּךָ כִּי־בְךָ בָטָחְתִּי הוֹדִיעֵנִי דֶּרֶךְ־זוּ אֵלֵךְ כִּי־אֵלֶיךָ נָשָׂאתִי נַפְשִׁי׃<br>*Hashmi'eni vaboker chasdecha ki-vecha vatachti hodi'eni derech-zu elech ki-elecha nasati nafshi.* |
+| <sup>9</sup> הַצִּילֵנִי מֵאֹיְבַי יְהוָה אֵלֶיךָ כִסִּתִי׃<br>*Hatzileni me'oyvai Adonai elecha chisiti.* |
+| <sup>10</sup> לַמְּדֵנִי לַעֲשׂוֹת רְצוֹנֶךָ כִּי־אַתָּה אֱלוֹהָי רוּחֲךָ טוֹבָה תַּנְחֵנִי בְּאֶרֶץ מִישׁוֹר׃<br>*Lamedeni la'asot retzonecha ki-atah elohai ruchacha tovah tancheni be'eretz mishor.* |
+| <sup>11</sup> לְמַעַן־שִׁמְךָ יְהוָה תְּחַיֵּנִי בְּצִדְקָתְךָ תוֹצִיא מִצָּרָה נַפְשִׁי׃<br>*Lema'an-shimcha Adonai techayeni betzidkatcha totzi mitzarah nafshi.* |
+
+*English: Psalm 143:1–11, in your Bible.*
+
+*Glory to the Father…*, then the antiphon again.
+
+### Wednesday
+
+#### Psalm 31:2–6 (30)
+> [!antiphon] Antiphon (Collins)
+> *Paste from Morning and Evening Prayer.*
+
+| עברית |
+| --- |
+| <sup>2</sup> בְּךָ יְהוָה חָסִיתִי אַל־אֵבוֹשָׁה לְעוֹלָם בְּצִדְקָתְךָ פַלְּטֵנִי׃<br>*Becha Adonai chasiti al-evoshah le'olam betzidkatcha faleteni.* |
+| <sup>3</sup> הַטֵּה אֵלַי אָזְנְךָ מְהֵרָה הַצִּילֵנִי הֱיֵה לִי לְצוּר־מָעוֹז לְבֵית מְצוּדוֹת לְהוֹשִׁיעֵנִי׃<br>*Hateh elai oznecha meherah hatzileni heyeh li letzur-ma'oz leveit metzudot lehoshi'eni.* |
+| <sup>4</sup> כִּי־סַלְעִי וּמְצוּדָתִי אָתָּה וּלְמַעַן שִׁמְךָ תַּנְחֵנִי וּתְנַהֲלֵנִי׃<br>*Ki-sali umtzudati atah ulma'an shimcha tancheni utnahaleni.* |
+| <sup>5</sup> תּוֹצִיאֵנִי מֵרֶשֶׁת זוּ טָמְנוּ לִי כִּי־אַתָּה מָעוּזִּי׃<br>*Totzi'eni mereshet zu tamnu li ki-atah ma'uzi.* |
+| <sup>6</sup> בְּיָדְךָ אַפְקִיד רוּחִי פָּדִיתָה אוֹתִי יְהוָה אֵל אֱמֶת׃<br>*Beyadcha afkid ruchi paditah oti Adonai el emet.* |
+
+*English: Psalm 31:2–6, in your Bible.*
+
+*Glory to the Father…*, then the antiphon again.
+
+#### Psalm 130 (129)
+> [!antiphon] Antiphon (Collins)
+> *Paste from Morning and Evening Prayer.*
+
+| עברית |
+| --- |
+| <sup>1</sup> שִׁיר הַמַּעֲלוֹת מִמַּעֲמַקִּים קְרָאתִיךָ יְהוָה׃<br>*Shir hama'alot mima'amakim keraticha Adonai.* |
+| <sup>2</sup> אֲדֹנָי שִׁמְעָה בְקוֹלִי תִּהְיֶינָה אָזְנֶיךָ קַשֻּׁבוֹת לְקוֹל תַּחֲנוּנָי׃<br>*Adonai shimah vekoli tihyenah oznecha kashuvot lekol tachanunai.* |
+| <sup>3</sup> אִם־עֲוֺנוֹת תִּשְׁמָר־יָהּ אֲדֹנָי מִי יַעֲמֹד׃<br>*Im-avonot tishmar-yah Adonai mi ya'amod.* |
+| <sup>4</sup> כִּי־עִמְּךָ הַסְּלִיחָה לְמַעַן תִּוָּרֵא׃<br>*Ki-imecha haselichah lema'an tivare.* |
+| <sup>5</sup> קִוִּיתִי יְהוָה קִוְּתָה נַפְשִׁי וְלִדְבָרוֹ הוֹחָלְתִּי׃<br>*Kiviti Adonai kivvetah nafshi velidvaro hochalti.* |
+| <sup>6</sup> נַפְשִׁי לַאדֹנָי מִשֹּׁמְרִים לַבֹּקֶר שֹׁמְרִים לַבֹּקֶר׃<br>*Nafshi ladonai mishomrim laboker shomrim laboker.* |
+| <sup>7</sup> יַחֵל יִשְׂרָאֵל אֶל־יְהוָה כִּי־עִם־יְהוָה הַחֶסֶד וְהַרְבֵּה עִמּוֹ פְדוּת׃<br>*Yachel yisra'el el-Adonai ki-im-Adonai hachesed veharbeh imo fedut.* |
+| <sup>8</sup> וְהוּא יִפְדֶּה אֶת־יִשְׂרָאֵל מִכֹּל עֲוֺנֹתָיו׃<br>*Vehu yifdeh et-yisra'el mikol avonotav.* |
+
+*English: Psalm 130, in your Bible.*
+
+*Glory to the Father…*, then the antiphon again.
+
+### Thursday
+
+#### Psalm 16 (15)
+> [!antiphon] Antiphon (Collins)
+> *Paste from Morning and Evening Prayer.*
+
+| עברית |
+| --- |
+| <sup>1</sup> מִכְתָּם לְדָוִד שָׁמְרֵנִי אֵל כִּי־חָסִיתִי בָךְ׃<br>*Michtam ledavid shamreni el ki-chasiti vach.* |
+| <sup>2</sup> אָמַרְתְּ לַיהוָה אֲדֹנָי אָתָּה טוֹבָתִי בַּל־עָלֶיךָ׃<br>*Amart la'Adonai Adonai atah tovati bal-alecha.* |
+| <sup>3</sup> לִקְדוֹשִׁים אֲשֶׁר־בָּאָרֶץ הֵמָּה וְאַדִּירֵי כָּל־חֶפְצִי־בָם׃<br>*Likdoshim asher-ba'aretz hemah ve'adirei kol-cheftzi-vam.* |
+| <sup>4</sup> יִרְבּוּ עַצְּבוֹתָם אַחֵר מָהָרוּ בַּל־אַסִּיךְ נִסְכֵּיהֶם מִדָּם וּבַל־אֶשָּׂא אֶת־שְׁמוֹתָם עַל־שְׂפָתָי׃<br>*Yirbu atzevotam acher maharu bal-asich niskeihem midam uval-esa et-shemotam al-sefatai.* |
+| <sup>5</sup> יְהוָה מְנָת־חֶלְקִי וְכוֹסִי אַתָּה תּוֹמִיךְ גּוֹרָלִי׃<br>*Adonai menat-chelki vechosi atah tomich gorali.* |
+| <sup>6</sup> חֲבָלִים נָפְלוּ־לִי בַּנְּעִמִים אַף־נַחֲלָת שָׁפְרָה עָלָי׃<br>*Chavalim naflu-li bane'imim af-nachalat shafrah alai.* |
+| <sup>7</sup> אֲבָרֵךְ אֶת־יְהוָה אֲשֶׁר יְעָצָנִי אַף־לֵילוֹת יִסְּרוּנִי כִלְיוֹתָי׃<br>*Avarech et-Adonai asher ye'atzani af-leilot yiseruni chilyotai.* |
+| <sup>8</sup> שִׁוִּיתִי יְהוָה לְנֶגְדִּי תָמִיד כִּי מִימִינִי בַּל־אֶמּוֹט׃<br>*Shiviti Adonai lenegdi tamid ki mimini bal-emot.* |
+| <sup>9</sup> לָכֵן שָׂמַח לִבִּי וַיָּגֶל כְּבוֹדִי אַף־בְּשָׂרִי יִשְׁכֹּן לָבֶטַח׃<br>*Lachen samach libi vayagel kevodi af-besari yishkon lavetach.* |
+| <sup>10</sup> כִּי לֹא־תַעֲזֹב נַפְשִׁי לִשְׁאוֹל לֹא־תִתֵּן חֲסִידְךָ לִרְאוֹת שָׁחַת׃<br>*Ki lo-ta'azov nafshi lishol lo-titen chasidcha lirot shachat.* |
+| <sup>11</sup> תּוֹדִיעֵנִי אֹרַח חַיִּים שֹׂבַע שְׂמָחוֹת אֶת־פָּנֶיךָ נְעִמוֹת בִּימִינְךָ נֶצַח׃<br>*Todi'eni orach chayim sova semachot et-panecha ne'imot bimincha netzach.* |
+
+*English: Psalm 16, in your Bible.*
+
+*Glory to the Father…*, then the antiphon again.
+
+### Friday
+
+#### Psalm 88 (87)
+> [!antiphon] Antiphon (Collins)
+> *Paste from Morning and Evening Prayer.*
+
+| עברית |
+| --- |
+| <sup>1</sup> שִׁיר מִזְמוֹר לִבְנֵי קֹרַח לַמְנַצֵּחַ עַל־מָחֲלַת לְעַנּוֹת מַשְׂכִּיל לְהֵימָן הָאֶזְרָחִי׃<br>*Shir mizmor livnei korach lamnatzeach al-machalat le'anot maskil leheiman ha'ezrachi.* |
+| <sup>2</sup> יְהוָה אֱלֹהֵי יְשׁוּעָתִי יוֹם־צָעַקְתִּי בַלַּיְלָה נֶגְדֶּךָ׃<br>*Adonai elohei yeshu'ati yom-tza'akti valaylah negdecha.* |
+| <sup>3</sup> תָּבוֹא לְפָנֶיךָ תְּפִלָּתִי הַטֵּה־אָזְנְךָ לְרִנָּתִי׃<br>*Tavo lefanecha tefilati hateh-oznecha lerinati.* |
+| <sup>4</sup> כִּי־שָׂבְעָה בְרָעוֹת נַפְשִׁי וְחַיַּי לִשְׁאוֹל הִגִּיעוּ׃<br>*Ki-savah vera'ot nafshi vechayai lishol higi'u.* |
+| <sup>5</sup> נֶחְשַׁבְתִּי עִם־יוֹרְדֵי בוֹר הָיִיתִי כְּגֶבֶר אֵין־אֱיָל׃<br>*Nechshavti im-yordei vor hayiti kegever ein-eyal.* |
+| <sup>6</sup> בַּמֵּתִים חָפְשִׁי כְּמוֹ חֲלָלִים שֹׁכְבֵי קֶבֶר אֲשֶׁר לֹא זְכַרְתָּם עוֹד וְהֵמָּה מִיָּדְךָ נִגְזָרוּ׃<br>*Bametim chofshi kemo chalalim shochvei kever asher lo zechartam od vehemah miyadcha nigzaru.* |
+| <sup>7</sup> שַׁתַּנִי בְּבוֹר תַּחְתִּיּוֹת בְּמַחֲשַׁכִּים בִּמְצֹלוֹת׃<br>*Shatani bevor tachtiyot bemachashakim bimtzolot.* |
+| <sup>8</sup> עָלַי סָמְכָה חֲמָתֶךָ וְכָל־מִשְׁבָּרֶיךָ עִנִּיתָ סֶּלָה׃<br>*Alai samchah chamatecha vechol-mishbarecha inita selah.* |
+| <sup>9</sup> הִרְחַקְתָּ מְיֻדָּעַי מִמֶּנִּי שַׁתַּנִי תוֹעֵבוֹת לָמוֹ כָּלֻא וְלֹא אֵצֵא׃<br>*Hirchakta meyuda'ai mimeni shatani to'evot lamo kalu velo etze.* |
+| <sup>10</sup> עֵינִי דָאֲבָה מִנִּי עֹנִי קְרָאתִיךָ יְהוָה בְּכָל־יוֹם שִׁטַּחְתִּי אֵלֶיךָ כַפָּי׃<br>*Eini da'avah mini oni keraticha Adonai bechol-yom shitachti elecha chapai.* |
+| <sup>11</sup> הֲלַמֵּתִים תַּעֲשֶׂה־פֶּלֶא אִם־רְפָאִים יָקוּמוּ יוֹדוּךָ סֶּלָה׃<br>*Halametim ta'aseh-pele im-refa'im yakumu yoducha selah.* |
+| <sup>12</sup> הַיְסֻפַּר בַּקֶּבֶר חַסְדֶּךָ אֱמוּנָתְךָ בָּאֲבַדּוֹן׃<br>*Haysupar bakever chasdecha emunatcha ba'avadon.* |
+| <sup>13</sup> הֲיִוָּדַע בַּחֹשֶׁךְ פִּלְאֶךָ וְצִדְקָתְךָ בְּאֶרֶץ נְשִׁיָּה׃<br>*Hayivada bachoshech pilecha vetzidkatcha be'eretz neshiyah.* |
+| <sup>14</sup> וַאֲנִי אֵלֶיךָ יְהוָה שִׁוַּעְתִּי וּבַבֹּקֶר תְּפִלָּתִי תְקַדְּמֶךָּ׃<br>*Va'ani elecha Adonai shivati uvaboker tefilati tekademeka.* |
+| <sup>15</sup> לָמָה יְהוָה תִּזְנַח נַפְשִׁי תַּסְתִּיר פָּנֶיךָ מִמֶּנִּי׃<br>*Lamah Adonai tiznach nafshi tastir panecha mimeni.* |
+| <sup>16</sup> עָנִי אֲנִי וְגֹוֵעַ מִנֹּעַר נָשָׂאתִי אֵמֶיךָ אָפוּנָה׃<br>*Ani ani vegovea mino'ar nasati emecha afunah.* |
+| <sup>17</sup> עָלַי עָבְרוּ חֲרוֹנֶיךָ בִּעוּתֶיךָ צִמְּתוּתֻנִי׃<br>*Alai avru charonecha bi'utecha tzimetutuni.* |
+| <sup>18</sup> סַבּוּנִי כַמַּיִם כָּל־הַיּוֹם הִקִּיפוּ עָלַי יָחַד׃<br>*Sabuni chamayim kol-hayom hikifu alai yachad.* |
+| <sup>19</sup> הִרְחַקְתָּ מִמֶּנִּי אֹהֵב וָרֵעַ מְיֻדָּעַי מַחְשָׁךְ׃<br>*Hirchakta mimeni ohev varea meyuda'ai machshach.* |
+
+*English: Psalm 88, in your Bible.*
 
 *Glory to the Father…*, then the antiphon again.
 

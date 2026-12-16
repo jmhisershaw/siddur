@@ -71,7 +71,7 @@ Everything in `_build/` regenerates something from the notes. Generated output i
 - **English:** the book's own translations. Latin texts are traditional.
 - **Chant:** [GregoBase](https://gregobase.selapa.net/) data (CC0). The pointed Vulgate psalms and psalm tones come from [jgabc](https://github.com/bbloomf/jgabc) (public domain).
 - **Psalter distribution:** the four-week psalter table of the Liturgy Office of England and Wales.
-- **Not included:** copyrighted texts, namely the NRSV, the Collins *Morning and Evening Prayer* antiphons and modern synagogue melodies. The Psalter note has empty slots for the NRSV and the Collins antiphons, to fill from your own copies.
+- **Not included:** copyrighted texts, namely modern English Bible translations, the Collins *Morning and Evening Prayer* antiphons and modern synagogue melodies. Psalms and canticles give a reference to read in your Bible; the Collins antiphons have empty slots to fill from your own copy.
 
 ## Working on it
 

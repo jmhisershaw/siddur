@@ -147,7 +147,7 @@ function cday(d){
   const sunday=wd===0;
   const gloria=(sunday&&season!=="Advent"&&season!=="Lent"&&season!=="Holy Week")||rank==="Solemnity"||rank==="Feast"||season==="Easter"&&diff(d,E)<8||season==="Christmas"&&diff(d,mk(d.getUTCMonth()===11?y:y-1,12,25))<8;
   const creed=sunday||rank==="Solemnity";
-  const antiphon=(d>=advThis||d<=mk(y,2,2))?"Alma Redemptoris Mater":"Salve Regina";
+  const antiphon=(d>=advThis||d<=mk(y,2,2))?"Alma Redemptoris Mater":d<E?"Ave Regina Caelorum":d<=add(pent,1)?"Regina Caeli":"Salve Regina"; // seasonal Marian antiphon (the night hour asks for the next day)
   const MYS={0:"Glorious",1:"Joyful",2:"Sorrowful",3:"Glorious",4:"Luminous",5:"Sorrowful",6:"Joyful"};
   const fastDay=name==="Ash Wednesday"||(season==="Easter Triduum"&&diff(d,gFri)===0);
   const octave=(season==="Easter"&&diff(d,E)<8)||(season==="Christmas"&&d.getUTCMonth()===11&&d.getUTCDate()>=25);
@@ -156,7 +156,7 @@ function cday(d){
 }
 
 // ---------- The plan for one civil date ----------
-const FILES={m:"01 Morning - Shacharit and Lauds",a:"02 Afternoon - Mincha and Midday Prayer",e:"03 Evening - Maariv and Vespers",n:"04 Night - Bedtime Shema and Compline",r:"05 Rule of Life",am:"07 The Amidah",sh:"08 The Shema and Its Blessings",sb:"09 Shabbat at Home",ps:"11 Psalm 119 by Letter",ro:"12 The Rosary",bm:"13 Birkat HaMazon",hl:"14 Hallel",sa:"15 Shabbat and Festival Amidah",fo:"16 Fast Days and the Omer"};
+const FILES={m:"01 Morning - Shacharit and Lauds",a:"02 Afternoon - Mincha and Midday Prayer",e:"03 Evening - Maariv and Vespers",n:"04 Night - Bedtime Shema and Compline",r:"05 Rule of Life",am:"07 The Amidah",sh:"08 The Shema and Its Blessings",sb:"09 Shabbat at Home",ps:"11 Psalm 119 by Letter",ro:"12 The Rosary",bm:"13 Birkat HaMazon",hl:"14 Hallel",sa:"15 Shabbat and Festival Amidah",fo:"16 Fast Days and the Omer",pt:"17 Psalter"};
 const LET=["א Aleph","ב Bet","ג Gimel","ד Dalet","ה He","ו Vav","ז Zayin","ח Chet","ט Tet","י Yod","כ Kaf","ל Lamed","מ Mem","נ Nun","ס Samekh","ע Ayin","פ Pe","צ Tsade","ק Qof","ר Resh","ש Shin","ת Tav"];
 function omerText(n){const w=Math.floor(n/7),r=n%7;return "Today is "+n+" day"+(n>1?"s":"")+(n>=7?", which is "+w+" week"+(w>1?"s":"")+(r?" and "+r+" day"+(r>1?"s":""):""):"")+" of the Omer.";}
 
@@ -187,31 +187,31 @@ function plan(d,opt){
   // Morning
   const M={id:"morning",title:"Morning",sub:"Shacharit and Lauds",from:Z.alot||Z.sunrise,best:Z.sunrise,until:Z.tefila,
     times:[["Shema by",Z.shma],["Amidah by",Z.tefila]],items:[]};
-  M.items.push(it("On waking: Modeh Ani, the morning blessings, the Torah blessings",{f:"m",s:"I. On waking"}));
+  M.items.push(it("On waking: Modeh Ani, the morning blessings, the Torah blessings",{f:"m",s:"Before the Office: on waking"}));
   M.items.push(it("Hareini, I bind myself (optional)",{f:"m",s:"Hareini – I bind myself (optional)",opt:1}));
-  M.items.push(it("Invitatory: Psalm 95, then Psalm 150",{f:"m",s:"II. The invitatory (the shared hinge) ◆"}));
+  M.items.push(it("Introduction and invitatory: Psalm 95",{f:"m",s:"1. Introduction and invitatory ◆"}));
   const penit=["Advent","Lent","Holy Week","Easter Triduum"].includes(C.season);
   if(C.gloria||(J.shabbat&&!penit)) M.items.push(it("Gloria today",{k:"add",f:"m",s:"Gloria (Shabbat, Sundays and feasts)"}));
-  M.items.push(it("The Shema and its blessings",{f:"sh"}));
-  M.items.push(it("The Amidah",{f:"am"}), ...amidahIns(J,"shacharit","shacharit"));
+  M.items.push(it("Psalmody of the day (short form: Psalm 150)",{f:"m",s:"3. Psalmody"}));
+  M.items.push(it("The Shema and its blessings",{f:"m",s:"4. The word: the Shema and its blessings"}));
+  M.items.push(it("The Amidah (once a day)",{f:"am"}), ...amidahIns(J,"shacharit","shacharit"));
   if(J.purim) M.items.push(it("Purim: hear the Megillah again; gifts to the poor, food to friends, the festive meal",{k:"add"}));
   if(J.hallel) M.items.push(it((J.hallel==="full"?"Full":"Half")+" Hallel after the Amidah",{k:"add",f:"hl",s:J.hallel==="full"?"Blessing before":"Psalm 115"}));
   if((J.fast&&!J.yk&&!/Tish'a B'Av/.test(J.fast.t))||(J.tenDays&&!J.shabbat)) M.items.push(it("Avinu Malkeinu after the Amidah",{k:"add",f:"fo",s:"Avinu Malkeinu – Our Father, our King"}));
-  M.items.push(it("The word, then the Benedictus",{f:"m",s:"VII. Benedictus – Song of Zechariah (Luke 1:68–79) ◆"}));
-  if(C.creed) M.items.push(it("Apostles' Creed",{k:"add",f:"m",s:"VII-b. The Apostles' Creed (full days, Sundays)"}));
-  M.items.push(it("Intercessions, Our Father and its closing line, blessing",{f:"m",s:"IX. Our Father"}));
+  M.items.push(it("Reading and responsory, then the Benedictus",{f:"m",s:"7. Benedictus – Song of Zechariah (Luke 1:68–79) ◆"}));
+  if(C.creed) M.items.push(it("Apostles' Creed",{k:"add",f:"m",s:"The Apostles' Creed (full days, Sundays)"}));
+  M.items.push(it("Intercessions, Our Father, concluding prayer and dismissal",{f:"m",s:"8. Intercessions ◆"}));
   hours.push(M);
   // Afternoon
   const L=LET[((diff(d,mk(2026,12,13))%22)+22+(opt.psOffset||0))%22];
   const A={id:"afternoon",title:"Afternoon",sub:"Mincha and Midday Prayer",from:Z.minchaG,best:Z.minchaK,until:Z.sunset,
     times:[["Midday",Z.chatzot],["Mincha from",Z.minchaG],["Sunset",Z.sunset]],items:[]};
-  A.items.push(it("Ashrei (Psalm 145)",{f:"a",s:"2. Ashrei ◆"}));
+  A.items.push(it("Introduction; psalmody: Ashrei (Psalm 145)",{f:"a",s:"3. Psalmody"}));
   A.items.push(it("Psalm 119, letter "+L,{f:"ps",s:L.replace(/^(\S+) (.*)$/,"$1 $2")}));
-  A.items.push(it("The Amidah",{f:"am"}), ...amidahIns(J,"mincha","mincha"));
-  if(((J.fast&&!J.yk&&!/Tish'a B'Av/.test(J.fast.t))||J.tenDays)&&J.wd!==5&&J.wd!==6) A.items.push(it("Avinu Malkeinu after the Amidah",{k:"add",f:"fo",s:"Avinu Malkeinu – Our Father, our King"}));
+  if(((J.fast&&!J.yk&&!/Tish'a B'Av/.test(J.fast.t))||J.tenDays)&&J.wd!==5&&J.wd!==6) A.items.push(it("Avinu Malkeinu",{k:"add",f:"fo",s:"Avinu Malkeinu – Our Father, our King"}));
   const zion=J.wd===4||J.threeWeeks||/Tish'a B'Av/.test(J.e.map(x=>x.t).join());
-  A.items.push(it("Prayer for the Restoration of Zion"+(zion?" (today)":" (optional)"),{k:zion?"add":"",f:"a",s:"4-b. Prayer for the Restoration of Zion (optional)",opt:!zion}));
-  A.items.push(it("Short reading and prayer; Aleinu",{f:"a",s:"5. Short reading and prayer ◆"}));
+  A.items.push(it("Prayer for the Restoration of Zion"+(zion?" (today)":" (optional)"),{k:zion?"add":"",f:"a",s:"Prayer for the Restoration of Zion (optional)",opt:!zion}));
+  A.items.push(it("Reading and concluding prayer",{f:"a",s:"4. Reading and concluding prayer ◆"}));
   hours.push(A);
   // Evening (belongs to tomorrow's Hebrew day)
   const E={id:"evening",title:"Evening",sub:"Maariv and Vespers",from:Z.sunset,best:Z.tzeit||Z.sunset,until:Z.chatzotNight,
@@ -226,22 +226,25 @@ function plan(d,opt){
   else if(J.wd===6) E.items.push(it("Havdalah after nightfall ("+fmt(Z.tzeit)+"), then the vigil Mass, then the short Night prayer",{k:"add",f:"sb",s:"Saturday evening: Havdalah"}));
   if(Jn.purim) E.items.push(it("Purim begins: hear the Megillah (Esther) after nightfall"+notBook,{k:"add"}));
   if(Jn.chan) E.items.push(it("Chanukah: light "+Jn.chan+" candle"+(Jn.chan>1?"s":"")+(J.wd===5?" before the Shabbat candles":J.wd===6?" after Havdalah":" after nightfall"),{k:"add"}));
-  E.items.push(it("Lucernarium, Phos Hilaron, Psalm 141, Psalm 121",{f:"e",s:"1. Lighting the lamp (Lucernarium) ◆"}));
-  E.items.push(it("The Shema and its evening blessings",{f:"e",s:"4. The Shema and its evening blessings"}));
-  E.items.push(it("The Amidah (full form)",{f:"am"}), ...amidahIns(Jn,"shacharit","maariv"));
+  E.items.push(it("The lamp, introduction, Phos Hilaron",{f:"e",s:"1. Introduction and the lamp ◆"}));
+  E.items.push(it("Psalmody: Psalm 141, then the psalms of the day",{f:"e",s:"3. Psalmody"}));
+  E.items.push(it("The Shema and its evening blessings",{f:"e",s:"4. The word: the Shema and its evening blessings"}));
   if(Jn.omer) E.items.push(it("Count the Omer after nightfall: "+omerText(Jn.omer).replace("Today","Tonight"),{k:"add",f:"fo",s:"Sefirat HaOmer – Counting the Omer"}));
-  E.items.push(it("Magnificat, intercessions, Our Father",{f:"e",s:"7. Magnificat – Song of Mary (Luke 1:46–55) ◆"}));
-  E.items.push(it("Blessing the children",{f:"e",s:"11. Blessing the children"}));
+  E.items.push(it("Reading, Magnificat, intercessions, Our Father",{f:"e",s:"6. Magnificat – Song of Mary (Luke 1:46–55) ◆"}));
+  {const OA=["O Sapientia","O Adonai","O Radix Iesse","O Clavis David","O Oriens","O Rex Gentium","O Emmanuel"],mo=d.getUTCMonth()+1,dd=d.getUTCDate(); if(mo===12&&dd>=17&&dd<=23) E.items.push(it("O antiphon at the Magnificat: "+OA[dd-17],{k:"add",f:"e",s:dd+" December: "+OA[dd-17]}));}
+  E.items.push(it("Blessing the children",{f:"e",s:"After the Office: blessing the children"}));
   hours.push(E);
   // Night
   const sat=J.wd===6;
   const N={id:"night",title:"Night",sub:"Bedtime Shema and Compline"+(sat?" (short form tonight)":""),from:Z.tzeit||Z.sunset,best:null,until:Z.chatzotNight,
     times:[["Ideally before",Z.chatzotNight]],items:[]};
-  N.items.push(it("Forgiving and being forgiven; examination",{f:"n",s:"2. Forgiving and being forgiven ◆"}));
-  N.items.push(it(sat?"Psalm 4:9 and Psalm 134 (Saturday night)":"Psalm 91",{f:"n",s:sat?"Saturday night: Psalm 4:9 and Psalm 134":"Every night: Psalm 91 ◆"}));
-  N.items.push(it("The Shema, responsory, Nunc Dimittis",{f:"n",s:"4. The Shema ◆"}));
-  N.items.push(it("Marian antiphon: "+Cn.antiphon,{f:"n",s:"Marian antiphon (optional; pray it with your wife)"}));
-  N.items.push(it("Hamapil",{f:"n",s:"10. Hamapil – the last words before sleep ◆"}));
+  N.items.push(it("With your daughter: the angels, guardian angel",{f:"n",s:"Before the Office: with your daughter ◆",opt:1}));
+  N.items.push(it("Examination: forgiving and being forgiven",{f:"n",s:"2. Examination of conscience ◆"}));
+  const NPS=["Psalm 91","Psalm 86","Psalm 143","Psalms 31 and 130","Psalm 16","Psalm 88","Psalms 4 and 134"],NDAY=["Sunday (after Evening Prayer II)","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday (after Evening Prayer I)"];
+  N.items.push(it("Psalmody: "+NPS[J.wd]+(J.wd?", and Psalm 91":""),{f:"pt",s:NDAY[J.wd]}));
+  N.items.push(it("The Shema, reading, responsory, Nunc Dimittis",{f:"n",s:"5. The word: the Shema ◆"}));
+  N.items.push(it("Marian antiphon: "+Cn.antiphon,{f:"n",s:Cn.antiphon}));
+  N.items.push(it("Hamapil",{f:"n",s:"11. Hamapil – the last words before sleep ◆"}));
   hours.push(N);
 
   // Through the day

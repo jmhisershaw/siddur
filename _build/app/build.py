@@ -6,15 +6,14 @@ import json, os, re, html, shutil
 import markdown
 from PIL import Image
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-VAULT = os.environ.get("SIDDUR_VAULT", os.path.abspath(os.path.join(HERE, "..", "..")))
-PNG_SRC = os.path.join(VAULT, "Music")
-OUT = os.path.join(HERE, "site")
+VAULT = os.environ.get("SIDDUR_VAULT", "/mnt/user-data/uploads/Siddur")
+PNG_SRC = "/home/claude/music/out"
+OUT = "/home/claude/app/site"
 KEYS = {"m": "01 Morning - Shacharit and Lauds", "a": "02 Afternoon - Mincha and Midday Prayer",
         "e": "03 Evening - Maariv and Vespers", "n": "04 Night - Bedtime Shema and Compline",
         "am": "07 The Amidah", "sh": "08 The Shema and Its Blessings", "sb": "09 Shabbat at Home",
         "ps": "11 Psalm 119 by Letter", "ro": "12 The Rosary", "bm": "13 Birkat HaMazon", "hl": "14 Hallel",
-        "sa": "15 Shabbat and Festival Amidah", "fo": "16 Fast Days and the Omer", "ix": "00 Index and Principles"}
+        "sa": "15 Shabbat and Festival Amidah", "fo": "16 Fast Days and the Omer", "pt": "17 Psalter", "ix": "00 Index and Principles"}
 BYNAME = {v: k for k, v in KEYS.items()}
 HEB = re.compile(r"[֐-׿]")
 
@@ -91,7 +90,8 @@ def callouts(md):
             while i < len(lines) and lines[i].startswith(">"):
                 body.append(re.sub(r"^> ?", "", lines[i])); i += 1
             inner = md2html("\n".join(body))
-            out += ["", f'<details class="{m.group(1)}"><summary>{html.escape(m.group(3))}</summary>{inner}</details>', ""]
+            op = "" if m.group(2) == "-" else " open"
+            out += ["", f'<details class="{m.group(1)}"{op}><summary>{html.escape(m.group(3))}</summary>{inner}</details>', ""]
             continue
         out.append(lines[i]); i += 1
     return "\n".join(out)
@@ -114,9 +114,43 @@ def md2html(md):
     h = markdown.markdown(obsidianish(md), extensions=["tables", "sane_lists", "nl2br"])
     # bilingual tables: stack on phones; Hebrew cells right-to-left; transliteration on its own line
     h = h.replace("<table>", '<table class="bi">')
-    h = re.sub(r"<td>(.*?)</td>", lambda m: ('<td class="he" lang="he" dir="rtl">' if HEB.match(re.sub(r"<[^>]+>", "", m.group(1)).lstrip("( *")) else "<td>") + m.group(1) + "</td>", h, flags=re.S)
+    h = re.sub(r"<td>(.*?)</td>", lambda m: ('<td class="he" lang="he" dir="rtl">' if HEB.match(re.sub(r"<sup>.*?</sup>|<[^>]+>", "", m.group(1)).lstrip("( *0123456789:")) else "<td>") + m.group(1) + "</td>", h, flags=re.S)
     h = re.sub(r"(<td[^>]*>)(.*?)(</td>)", lambda m: m.group(1) + re.sub(r"<br\s*/?>\s*<em>(.*?)</em>", r'<em class="tl" dir="ltr">\1</em>', m.group(2)) + m.group(3), h, flags=re.S)
     return h
+
+
+PASTE = re.compile(r"^> \[!(nrsv|antiphon)\][-+]? ?[^\n]*\n> \*Paste from[^\n]*\*\n?", re.M)
+
+
+def day_specific(text):
+    """Pull out the `%% when: flag %%` marker, drop Obsidian comments and empty paste slots.
+    Where an NRSV text has been pasted, it replaces the book's own English for that passage."""
+    m = re.search(r"%%\s*when:\s*([\w-]+)\s*%%", text)
+    when = m.group(1) if m else None
+    text = re.sub(r"%%.*?%%\n?", "", text, flags=re.S)
+    text = PASTE.sub("", text)
+    if re.search(r"^> \[!nrsv\]", text, re.M):
+        # the NRSV is in: keep the Hebrew column of tables and drop the book's own English
+        lines = text.split("\n")
+        k0 = next(i for i, l in enumerate(lines) if l.startswith("> [!nrsv]"))
+        for i, l in enumerate(lines[:k0]):
+            if l.startswith("|") and l.count("|") >= 3:
+                lines[i] = "|" + l.split("|")[1] + "|"
+        text = "\n".join(lines)
+        lines = text.split("\n")
+        k = next(i for i, l in enumerate(lines) if l.startswith("> [!nrsv]"))
+        j = k - 1
+        while j >= 0 and not lines[j].strip():
+            j -= 1
+        top = j
+        while top >= 0 and lines[top].strip() and not re.match(r"^[|>*#]", lines[top]):
+            top -= 1
+        if top < j:  # a block of plain prose right above the NRSV: the book's own translation
+            del lines[top + 1:j + 1]
+        text = "\n".join(lines)
+        text = text.replace("*(My translation from the Greek.)*", "")
+        text = re.sub(r"^> \[!nrsv\]-", "> [!nrsv]", text, flags=re.M)  # show it open
+    return text, when
 
 
 def build_file(key):
@@ -129,8 +163,12 @@ def build_file(key):
             stack.pop()
         anc_short = any("◆" in x[1] for x in stack)
         own = "◆" in h
-        out.append({"lv": lv, "h": re.sub(r"\s*◆\s*$", "", h), "dia": own, "short": own or anc_short,
-                    "html": md2html(callouts(inline("\n".join(body)))) if "\n".join(body).strip() else ""})
+        text, when = day_specific("\n".join(body))
+        sec = {"lv": lv, "h": re.sub(r"\s*◆\s*$", "", h), "dia": own, "short": own or anc_short,
+               "html": md2html(callouts(inline(text))) if text.strip() else ""}
+        if when:
+            sec["when"] = when
+        out.append(sec)
         if lv:
             stack.append((lv, h))
     # mark ancestors of short sections so their headings show in short form
@@ -149,8 +187,6 @@ def build_file(key):
 
 def main():
     os.makedirs(os.path.join(OUT, "Music"), exist_ok=True)
-    shutil.copy(os.path.join(HERE, "index.html"), os.path.join(OUT, "index.html"))
-    shutil.copytree(os.path.join(HERE, "fonts"), os.path.join(OUT, "fonts"), dirs_exist_ok=True)
     book = {k: build_file(k) for k in KEYS}
     json.dump(book, open(os.path.join(OUT, "book.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     used = set()
@@ -165,7 +201,7 @@ def main():
     end = next(i for i, l in enumerate(src) if l.startswith("// ---------- Obsidian plugin"))
     engine = "\n".join(src[:end]) + "\nwindow.TD=TD;TD.load(HEBCAL,VICARIATE);\n"
     open(os.path.join(OUT, "engine.js"), "w", encoding="utf-8").write(
-        "/* Calendar engine from Aaron Shaw's 'Siddur and Office: Today' Obsidian plugin (v1.1.0), unchanged. */\n" + engine)
+        "/* Calendar engine from Aaron Shaw's 'Siddur and Office: Today' Obsidian plugin (v1.1.0), with its headings updated for the Collins order. */\n" + engine)
     size = sum(os.path.getsize(os.path.join(OUT, "Music", f)) for f in used)
     print("sections", sum(len(b["sections"]) for b in book.values()), "images", len(used), f"{size/1e6:.1f} MB",
           "book.json", f"{os.path.getsize(os.path.join(OUT, 'book.json'))/1e3:.0f} KB")

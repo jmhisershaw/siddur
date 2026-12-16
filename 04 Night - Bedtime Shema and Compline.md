@@ -17,11 +17,32 @@ hebrew_checked:
 
 ---
 
-## 1. Opening ◆
+## Before the Office: with your daughter ◆
+*At her bedtime, before your own Night Prayer.*
+
+### The angels around the bed
+| עברית | English |
+| --- | --- |
+| בְּשֵׁם יְהוָה אֱלֹהֵי יִשְׂרָאֵל:<br>*Beshem Adonai elohei Yisra'el:* | In the name of the LORD, the God of Israel: |
+| מִימִינִי מִיכָאֵל, וּמִשְּׂמֹאלִי גַבְרִיאֵל,<br>*Mimini micha'el, umisemoli gavri'el,* | at my right hand Michael, at my left Gabriel, |
+| וּמִלְּפָנַי אוֹרִיאֵל, וּמֵאֲחוֹרַי רְפָאֵל,<br>*Umilefanai ori'el, ume'achorai refa'el,* | before me Uriel, behind me Raphael, |
+| וְעַל רֹאשִׁי שְׁכִינַת אֵל.<br>*Ve'al roshi shechinat el.* | and over my head the Presence of God. |
+
+*(Point to each side as you say it; children love this.)*
+
+> [!music]- Sung (Hebrew): Beshem Adonai (the angels)
+> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [B'sheim Hashem](https://www.zemirotdatabase.org/view_song.php?id=18)
+
+### Guardian angel prayer
+Angel of God, my guardian dear,
+to whom God's love commits me here,
+ever this day be at my side,
+to light and guard, to rule and guide. Amen.
+
+## 1. Introduction ◆
 | עברית | English |
 | --- | --- |
 | אֱלֹהִים לְהַצִּילֵנִי יְהוָה לְעֶזְרָתִי חוּשָׁה׃<br>*Elohim lehatzileni Adonai le'ezrati chushah.* | O God, come to my aid; O LORD, make haste to help me. (Ps 70:2) |
-
 
 | עברית | English |
 | --- | --- |
@@ -29,7 +50,7 @@ hebrew_checked:
 | כְּפִי שֶׁהָיָה בְּרֵאשִׁית וְעַתָּה וְתָמִיד וּלְעוֹלְמֵי עוֹלָמִים. אָמֵן.<br>*Kefi shehayah bereshit ve'atah vetamid ulolmei olamim. amen.* | as it was in the beginning, is now, and ever shall be, world without end. Amen. |
 | הַלְלוּ־יָהּ.<br>*Halelu-Yah.* | Alleluia. *(Leave out in Lent.)* |
 
-## 2. Forgiving and being forgiven ◆
+## 2. Examination of conscience ◆
 
 ### I forgive (Ribbono shel Olam)
 | עברית                                                                                                                                                                                                                                                                     | English                                                                                                                      |
@@ -75,23 +96,15 @@ hebrew_checked:
 
 ---
 
-## 3. Psalms
+## 3. Hymn
 
-### Saturday night: Psalm 4:9 and Psalm 134
-| עברית | English |
-| --- | --- |
-| בְּשָׁלוֹם יַחְדָּו אֶשְׁכְּבָה וְאִישָׁן כִּי־אַתָּה יְהוָה לְבָדָד לָבֶטַח תּוֹשִׁיבֵנִי׃<br>*Beshalom yachdav eshkevah ve'ishan ki-atah Adonai levadad lavetach toshiveni.* | In peace I will both lie down and sleep, for you alone, LORD, make me dwell in safety. (Ps 4:9) |
-| שִׁיר הַמַּעֲלוֹת הִנֵּה בָּרֲכוּ אֶת־יְהוָה כָּל־עַבְדֵי יְהוָה הָעֹמְדִים בְּבֵית־יְהוָה בַּלֵּילוֹת׃<br>*Shir hama'alot hineh barachu et-Adonai kol-avdei Adonai ha'omdim beveit-Adonai baleilot.* | A song of ascents. Come, bless the LORD, all you servants of the LORD, who stand in the house of the LORD by night. |
-| שְׂאוּ־יְדֵכֶם קֹדֶשׁ וּבָרֲכוּ אֶת־יְהוָה׃<br>*Se'u-yedechem kodesh uvarachu et-Adonai.* | Lift up your hands to the holy place, and bless the LORD. |
-| יְבָרֶכְךָ יְהוָה מִצִּיּוֹן עֹשֵׂה שָׁמַיִם וָאָרֶץ׃<br>*Yevarechcha Adonai mitzion oseh shamayim va'aretz.* | May the LORD bless you from Zion, the maker of heaven and earth. (Ps 134) |
+*A hymn from Night Prayer in Morning and Evening Prayer, if you wish.*
 
-> [!music]- Sung: Psalm 4:9–10, In pace in idipsum (Latin, tone 8G)
-> ![[ps-004-in-pace.png]]
-> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+## 4. Psalmody
 
-> [!music]- Sung: Psalm 134 (Vulgate 133), Ecce nunc (Latin, tone 8G)
-> ![[ps-133-ecce-nunc.png]]
-> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+*The psalms follow the weekly cycle of Night Prayer: Sunday, Psalm 91; Monday, 86; Tuesday, 143; Wednesday, 31 and 130; Thursday, 16; Friday, 88; Saturday, 4 and 134. They are in [[17 Psalter#Night Prayer]], and the app sets them out here.*
+
+*Psalm 91, the psalm of the bedtime Shema, is said every night as well.*
 
 ### Every night: Psalm 91 ◆
 *Prayed in the bedtime Shema and at Sunday Compline. ◆ Short form: verses 1–2 and 11.*
@@ -115,7 +128,9 @@ hebrew_checked:
 | יִקְרָאֵנִי וְאֶעֱנֵהוּ עִמּוֹ־אָנֹכִי בְצָרָה אֲחַלְּצֵהוּ וַאֲכַבְּדֵהוּ׃<br>*Yikra'eni ve'e'enehu imo-anochi vetzarah achaletzehu va'achabdehu.* | He will call on me, and I will answer him; I will be with him in trouble; I will rescue him and honour him. |
 | אֹרֶךְ יָמִים אַשְׂבִּיעֵהוּ וְאַרְאֵהוּ בִּישׁוּעָתִי׃<br>*Orech yamim asbi'ehu ve'arehu bishu'ati.* | With length of days I will satisfy him and show him my salvation." |
 
-> **Second Temple note.** At Qumran, 11QApocryphal Psalms (11Q11) closes a collection of apotropaic songs with Ps 91, read as protection against demons. The bedtime Shema and Compline keep that same use. Ps 91:11–12 is the verse the tempter quotes in Matt 4:6 and Luke 4:10–11.
+> **Note.** At Qumran, 11QApocryphal Psalms (11Q11) closes a collection of apotropaic songs with Ps 91, read as protection against demons. The bedtime Shema and Compline keep that same use. Ps 91:11–12 is the verse the tempter quotes in Matt 4:6 and Luke 4:10–11.
+
+*English: Psalm 91, in your Bible.*
 
 > [!music]- Sung: Psalm 91 (Vulgate 90), Qui habitat (Latin, tone 8G)
 > ![[ps-090-qui-habitat.png]]
@@ -123,7 +138,26 @@ hebrew_checked:
 
 ---
 
-## 4. The Shema ◆
+### Saturday night: Psalm 4:9 and Psalm 134
+%% when: sat %%
+| עברית | English |
+| --- | --- |
+| בְּשָׁלוֹם יַחְדָּו אֶשְׁכְּבָה וְאִישָׁן כִּי־אַתָּה יְהוָה לְבָדָד לָבֶטַח תּוֹשִׁיבֵנִי׃<br>*Beshalom yachdav eshkevah ve'ishan ki-atah Adonai levadad lavetach toshiveni.* | In peace I will both lie down and sleep, for you alone, LORD, make me dwell in safety. (Ps 4:9) |
+| שִׁיר הַמַּעֲלוֹת הִנֵּה בָּרֲכוּ אֶת־יְהוָה כָּל־עַבְדֵי יְהוָה הָעֹמְדִים בְּבֵית־יְהוָה בַּלֵּילוֹת׃<br>*Shir hama'alot hineh barachu et-Adonai kol-avdei Adonai ha'omdim beveit-Adonai baleilot.* | A song of ascents. Come, bless the LORD, all you servants of the LORD, who stand in the house of the LORD by night. |
+| שְׂאוּ־יְדֵכֶם קֹדֶשׁ וּבָרֲכוּ אֶת־יְהוָה׃<br>*Se'u-yedechem kodesh uvarachu et-Adonai.* | Lift up your hands to the holy place, and bless the LORD. |
+| יְבָרֶכְךָ יְהוָה מִצִּיּוֹן עֹשֵׂה שָׁמַיִם וָאָרֶץ׃<br>*Yevarechcha Adonai mitzion oseh shamayim va'aretz.* | May the LORD bless you from Zion, the maker of heaven and earth. (Ps 134) |
+
+*English: Psalm 4:8 and Psalm 134, in your Bible.*
+
+> [!music]- Sung: Psalm 4:9–10, In pace in idipsum (Latin, tone 8G)
+> ![[ps-004-in-pace.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+
+> [!music]- Sung: Psalm 134 (Vulgate 133), Ecce nunc (Latin, tone 8G)
+> ![[ps-133-ecce-nunc.png]]
+> *Score:* Latin Vulgate text, pointed (jgabc, public domain); tone 8G.
+
+## 5. The word: the Shema ◆
 | עברית | English |
 | --- | --- |
 | שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ יְהוָה אֶחָד׃<br>*Shema Yisra'el Adonai eloheinu Adonai echad.* | Hear, O Israel: the LORD is our God, the LORD is one. |
@@ -136,12 +170,12 @@ See [[08 The Shema and Its Blessings#Hashkiveinu – Lay us down in peace]].
 
 ---
 
-## 5. Short reading
+## 6. Reading
 > "Be sober, be watchful. Your adversary the devil prowls around like a roaring lion, seeking someone to devour. Resist him, firm in your faith." (1 Pet 5:8–9)
 
 *Or the Compline reading for the day.*
 
-## 6. Responsory ◆
+## 7. Responsory ◆
 | עברית | English |
 | --- | --- |
 | בְּיָדְךָ אַפְקִיד רוּחִי פָּדִיתָה אוֹתִי יְהוָה אֵל אֱמֶת׃<br>*Beyadcha afkid ruchi paditah oti Adonai el emet.* | Into your hand I commit my spirit; you have redeemed me, LORD, God of truth. (Ps 31:6) |
@@ -156,7 +190,7 @@ See [[08 The Shema and Its Blessings#Hashkiveinu – Lay us down in peace]].
 > ![[in-manus-tuas.png]]
 > *Score:* Liber Usualis (1961), p. 269, via GregoBase.
 
-## 7. Nunc Dimittis – Song of Simeon (Luke 2:29–32) ◆
+## 8. Nunc Dimittis – Song of Simeon (Luke 2:29–32) ◆
 *Antiphon:* Save us, Lord, while we are awake; protect us while we sleep; that we may keep watch with Christ and rest with him in peace.
 *(Salva nos, Domine, vigilantes, custodi nos dormientes, ut vigilemus cum Christo et requiescamus in pace.)*
 
@@ -165,6 +199,8 @@ for my eyes have seen your salvation,
 which you have prepared in the presence of all peoples:
 a light for revelation to the Gentiles,
 and the glory of your people Israel.
+
+*English: Luke 2:29–32, in your Bible.*
 *(My translation from the Greek.)*
 
 | עברית | English |
@@ -174,13 +210,13 @@ and the glory of your people Israel.
 
 *Antiphon repeated.*
 
-> An old Jew holding a child in the Temple, praying to be let go in peace: a fitting prayer for a father at bedtime.
+> An old Jew holding a child in the Temple, praying to be let go in peace: a fitting prayer for a parent at bedtime.
 
 > [!music]- Sung: Salva nos and Nunc dimittis (Latin, mode 3, tone 3a)
 > ![[nunc-dimittis-3a.png]]
 > *Score:* Antiphon: Liber Usualis (1961), p. 271, via GregoBase; canticle: Latin Vulgate text, pointed (jgabc, public domain), in tone 3a. Repeat the antiphon after the Gloria Patri. [Sung recording](https://www.gregorian-chant-hymns.com/hymns-2/salve-nos-and-nunc-dimittis.html)
 
-## 8. Concluding prayer ◆
+## 9. Concluding prayer and blessing ◆
 *Visita, quaesumus (traditional Compline prayer):*
 
 Visit this house, we pray you, Lord, and drive far from it all the snares of the enemy. May your holy angels dwell here to keep us in peace, and may your blessing be always upon us; through Christ our Lord. **Amen.**
@@ -191,29 +227,12 @@ May the all-powerful Lord grant us a restful night and a peaceful death. **Amen.
 
 ---
 
-## 9. With your daughter ◆
+## 10. Marian antiphon (optional; pray it with your husband)
+*One antiphon for each season; the app shows tonight's.*
 
-### The angels around the bed
-| עברית | English |
-| --- | --- |
-| בְּשֵׁם יְהוָה אֱלֹהֵי יִשְׂרָאֵל:<br>*Beshem Adonai elohei Yisra'el:* | In the name of the LORD, the God of Israel: |
-| מִימִינִי מִיכָאֵל, וּמִשְּׂמֹאלִי גַבְרִיאֵל,<br>*Mimini micha'el, umisemoli gavri'el,* | at my right hand Michael, at my left Gabriel, |
-| וּמִלְּפָנַי אוֹרִיאֵל, וּמֵאֲחוֹרַי רְפָאֵל,<br>*Umilefanai ori'el, ume'achorai refa'el,* | before me Uriel, behind me Raphael, |
-| וְעַל רֹאשִׁי שְׁכִינַת אֵל.<br>*Ve'al roshi shechinat el.* | and over my head the Presence of God. |
-
-*(Point to each side as you say it; children love this.)*
-
-> [!music]- Sung (Hebrew): Beshem Adonai (the angels)
-> No public-domain score yet. Recordings in several tunes, from the Zemirot Database: [B'sheim Hashem](https://www.zemirotdatabase.org/view_song.php?id=18)
-
-### Guardian angel prayer
-Angel of God, my guardian dear,
-to whom God's love commits me here,
-ever this day be at my side,
-to light and guard, to rule and guide. Amen.
-
-### Marian antiphon (optional; pray it with your husband)
-**Salve Regina** *(from Trinity Sunday to Advent, and as an alternative any time)*
+### Salve Regina
+%% when: salve %%
+*From after Pentecost to Advent.*
 
 Salve, Regina, mater misericordiae, vita, dulcedo, et spes nostra, salve.
 Ad te clamamus, exsules filii Hevae.
@@ -226,10 +245,10 @@ O clemens, O pia, O dulcis Virgo Maria.
 > ![[salve-regina-simple.png]]
 > *Score:* Liber Usualis (1961), p. 279, via GregoBase. [Sung recording](https://www.gregorian-chant-hymns.com/hymns-2/salve-regina-simple.html)
 
-
 *Hail, holy Queen, mother of mercy, our life, our sweetness and our hope. To you we cry, the exiled children of Eve; to you we send up our sighs, mourning and weeping in this valley of tears. Turn then, our advocate, your eyes of mercy toward us, and after this exile show us Jesus, the blessed fruit of your womb. O clement, O loving, O sweet Virgin Mary.*
 
-**In Hebrew** *(the Saint James Vicariate's Hebrew Rosary; my English from the Hebrew)*
+#### Salve Regina in Hebrew
+*(the Saint James Vicariate's Hebrew Rosary; my English from the Hebrew)*
 
 | עברית | English |
 | --- | --- |
@@ -245,7 +264,9 @@ O clemens, O pia, O dulcis Virgo Maria.
 
 > The Hebrew Salve speaks the language of Israel's exile: "the land of our exile", "the end of our captivity", and "the valley of weeping" (עֵמֶק הַבָּכָא, Ps 84:7), the same phrase as in Lecha Dodi. It ends with Mary as הָעַלְמָה, "the maiden", the word of Isa 7:14, where the Latin has *Virgo*.
 
-**Alma Redemptoris Mater** *(Advent to the Presentation, 2 February: the current season)*
+### Alma Redemptoris Mater
+%% when: alma %%
+*From Advent to the Presentation (2 February).*
 
 Alma Redemptoris Mater, quae pervia caeli porta manes, et stella maris,
 succurre cadenti, surgere qui curat, populo:
@@ -256,13 +277,43 @@ Virgo prius ac posterius, Gabrielis ab ore sumens illud Ave, peccatorum miserere
 > ![[alma-redemptoris-simple.png]]
 > *Score:* Liber Usualis (1961), p. 277, via GregoBase. [Sung recording](https://www.gregorian-chant-hymns.com/hymns-2/alma-redemptoris-mater.html)
 
-
 *Loving Mother of the Redeemer, open gate of heaven and star of the sea, help your fallen people who strive to rise. You who, while nature marvelled, gave birth to your holy Creator, virgin before and after, who received Gabriel's Ave: have mercy on sinners.*
-
 
 ---
 
-## 10. Hamapil – the last words before sleep ◆
+### Ave Regina Caelorum
+%% when: avereg %%
+*From the night of the Presentation (2 February) to Holy Week.*
+
+Ave, Regina caelorum, ave, Domina angelorum:
+salve, radix, salve, porta, ex qua mundo lux est orta.
+Gaude, Virgo gloriosa, super omnes speciosa;
+vale, o valde decora, et pro nobis Christum exora.
+
+*Hail, Queen of heaven; hail, Lady of the angels. Hail, root; hail, gate, from which the light rose on the world. Rejoice, glorious Virgin, lovely above all; farewell, most beautiful, and pray to Christ for us. (My translation.)*
+
+> [!music]- Sung: Ave Regina caelorum (simple tone, mode 6)
+> ![[ave-regina-caelorum-simple.png]]
+> *Score:* Liber Usualis (1961), p. 278, via GregoBase.
+
+### Regina Caeli
+%% when: reginacaeli %%
+*Eastertide, from Easter night to Pentecost.*
+
+Regina caeli, laetare, alleluia:
+quia quem meruisti portare, alleluia,
+resurrexit, sicut dixit, alleluia.
+Ora pro nobis Deum, alleluia.
+
+*Queen of heaven, rejoice, alleluia: for he whom you were worthy to bear, alleluia, has risen as he said, alleluia. Pray to God for us, alleluia. (My translation.)*
+
+> [!music]- Sung: Regina caeli (simple tone, mode 6)
+> ![[regina-caeli-simple.png]]
+> *Score:* Liber Usualis (1961), p. 278, via GregoBase.
+
+---
+
+## 11. Hamapil – the last words before sleep ◆
 *Said in bed, after everything else. Traditionally, no talking after it.*
 
 | עברית | English |

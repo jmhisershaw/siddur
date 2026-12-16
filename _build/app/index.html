@@ -81,6 +81,9 @@ h3.sec{font-size:25px;margin:30px 0 6px;font-weight:600}
 h4.sec{font-size:20px;margin:22px 0 4px;font-weight:600}
 .dia{color:var(--lit);font-size:.6em;margin-left:8px;vertical-align:3px}
 .ctx{color:var(--mute)}
+.psalmody{border-left:3px solid var(--band);padding:2px 0 8px 16px;margin:14px 0 26px}
+.psalmody h3.sec{margin-top:6px}
+.pslabel{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
 table.bi{width:100%;border-collapse:collapse;margin:10px 0 16px}
 table.bi th{font:500 12px Satoshi,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:var(--mute);text-align:start;padding:4px 8px;border-bottom:1px solid var(--line)}
 table.bi td{vertical-align:top;padding:9px 8px;border-bottom:1px solid var(--line)}
@@ -93,6 +96,9 @@ details.music{margin:16px 0;border:1px solid var(--line);border-radius:4px;paddi
 details.music summary{cursor:pointer;font:500 14px/1.4 Satoshi,sans-serif;padding:12px 0;color:var(--ink);list-style:none}
 details.music summary::before{content:"♪ ";}
 details.music[open] summary{border-bottom:1px solid var(--line);margin-bottom:10px}
+details.antiphon,details.nrsv{margin:14px 0;border-left:2px solid var(--lit);padding:2px 0 2px 14px}
+details.antiphon summary,details.nrsv summary{cursor:pointer;font:500 12px Satoshi,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:var(--mute);list-style:none;padding:4px 0}
+details.antiphon p,details.nrsv p{margin:4px 0}
 details.music img{width:100%;height:auto;background:#fff;border-radius:6px;display:block}
 details.music p{font-size:14px;color:var(--mute)}
 a.xref{text-decoration-thickness:1px}
@@ -124,6 +130,7 @@ const COL={violet:"#6b4a8a",rose:"#c9849f",white:"#f3ead2",red:"#a3202a",green:"
 const HC={morning:["#cad7cc","#1a1a1a","#405a50"],afternoon:["#b8b0ab","#1a1a1a","#405a50"],evening:["#a97955","#fffaee","#733624"],night:["#435663","#fffaee","#435663"],day:["#405a50","#fffaee","#405a50"],book:["#405a50","#fffaee","#405a50"]};
 const HOURS=[["morning","Morning","m"],["afternoon","Afternoon","a"],["evening","Evening","e"],["night","Night","n"],["day","Day",null],["book","Book",null]];
 const MK={add:"+",omit:"−",swap:"⇄"};
+const WDN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 let BOOK=null,cur=null,short=store.get("siddur-short",false);
 const $=id=>document.getElementById(id);
 const fmt=t=>t?TD.fmt(t):"—";
@@ -168,19 +175,43 @@ function officeItem(d,hour){
     else if(wd===6)refs=PS[wk].v;
     else{refs=PS[wk][wd][1].slice();if(wd===0&&(Cd.season==="Lent"||Cd.season==="Holy Week"))refs[2]="1 Pet 2";}
   }
-  const t=refs?`${label}, Week ${["","I","II","III","IV"][wk]}: ${refs.map(fmtRef).join("; ")}`:`${label}: proper to ${Cd.name||Cd.season} (see your breviary)`;
-  return {t};
+  const R=["","I","II","III","IV"][wk];
+  const t=refs?`${label}, Week ${R}: ${refs.map(fmtRef).join("; ")}`:`${label}: proper to ${Cd.name||Cd.season} (see your breviary)`;
+  let i=-1,where="";
+  if(refs&&BOOK&&BOOK.pt){const S=BOOK.pt.sections,dn=WDN[day.getUTCDay()];
+    const hn=hour==="morning"?"Morning Prayer":wd===6?"Evening Prayer I":day.getUTCDay()===0?"Evening Prayer II":"Evening Prayer";
+    const w=S.findIndex(x=>x.lv===2&&x.h==="Week "+R);
+    if(w>=0)for(let k=w+1;k<S.length&&!(S[k].lv===2);k++)if(S[k].lv===3&&S[k].h.startsWith(dn+" · "+hn)&&!(hn==="Evening Prayer"&&/ II?\b|\(/.test(S[k].h.slice((dn+" · "+hn).length)))){i=k;break}
+    where=`Psalter, Week ${R}, ${dn}`;}
+  return {t,i,where};
+}
+// What today asks for: which seasonal and day-specific sections to show
+function litFlags(d){
+  const C=TD.cday(d),J=TD.jday(d),Cn=TD.cday(TD.add(d,1)),m=d.getUTCMonth()+1,dd=d.getUTCDate(),wd=d.getUTCDay();
+  const penit=["Advent","Lent","Holy Week","Easter Triduum"].includes(C.season),F={};
+  F.gloria=C.gloria||(J.shabbat&&!penit); F.creed=C.creed; F.sat=wd===6;
+  F.zion=wd===4||J.threeWeeks||/Tish'a B'Av/.test(J.e.map(x=>x.t).join());
+  F.notlent=!(C.lent||C.season==="Easter Triduum");
+  const s=C.season,inv=s==="Advent"?(m===12&&dd>=17?"adv2":"adv1"):s==="Christmas"?(m===1&&dd>=6?"epiph":"xmas"):s==="Lent"?"lent":(s==="Holy Week"||s==="Easter Triduum")?"hw":s==="Easter"?(/Pentecost/.test(C.name||"")?"pent":"easter"):((wd===0||C.rank==="Solemnity")?"otsun":"otwk");
+  F["inv-"+inv]=1;
+  if(m===12&&dd>=17&&dd<=23){F.oant=1;F["o"+(dd-16)]=1}
+  F[{"Alma Redemptoris Mater":"alma","Ave Regina Caelorum":"avereg","Regina Caeli":"reginacaeli","Salve Regina":"salve"}[Cn.antiphon]]=1;
+  return F;
 }
 function findSec(key,s){const secs=BOOK[key].sections;if(!s)return -1;const t=norm(s);
   let i=secs.findIndex(x=>x.lv&&norm(x.h)===t);if(i<0)i=secs.findIndex(x=>x.lv&&norm(x.h).startsWith(t.split(" ").slice(0,3).join(" ")));return i}
 
-function renderNote(key,useShort,prefix){
-  const secs=BOOK[key].sections;let out="";
+function renderNote(key,useShort,prefix,inj,F){
+  const secs=BOOK[key].sections;let out="",hide=0;inj=inj||{};
   secs.forEach((s,i)=>{
+    if(hide&&s.lv&&s.lv<=hide)hide=0;
+    if(!hide&&F&&s.when&&!F[s.when])hide=s.lv||99;
+    if(hide)return;
     const show=!useShort||s.short,ctx=useShort&&!s.short&&s.ctx;
     if(!show&&!ctx)return;
     if(s.lv){const L=Math.min(s.lv,4);out+=`<h${L} class="sec${ctx?" ctx":""}" id="${prefix}-${key}-${i}">${esc(s.h)}${s.dia?'<span class="dia" aria-label="short form">◆</span>':""}</h${L}>`;}
     if(show&&s.html&&!(s.lv===0&&useShort))out+=s.html;
+    if(inj[i]&&!useShort)out+=inj[i];
   });
   return out||"<p>Nothing in the short form here; switch to Full.</p>";
 }
@@ -224,9 +255,16 @@ function render(){
     const win=[H.from&&"from "+fmt(H.from),H.until&&"until "+fmt(H.until)].filter(Boolean).join(" ")+(H.times||[]).map(t=>` · ${t[0]} ${fmt(t[1])}`).join("");
     const alerts=id==="morning"?p.fasts.map(x=>`<div class="alert"><b>${esc(x.name)}${x.tomorrow?" (tomorrow)":""}</b>: from ${fmt(x.begins)} until ${fmt(x.ends)}</div>`).join(""):"";
     let its=H.items.map(i=>item(i,key));
-    if(id==="morning"||id==="evening"){const o=officeItem(cur,id),at=id==="morning"?H.items.findIndex(i=>/Invitatory/.test(i.t))+1:H.items.findIndex(i=>/Lucernarium/.test(i.t))+1;
-      its.splice(Math.max(at,0),0,`<li class="add"><span class="mk">+</span><span>${esc(o.t)}</span></li>`);}
-    v.innerHTML=alerts+`<section class="guide"><h2>${esc(H.title)} · ${esc(H.sub)}</h2><div class="win ui">${esc(win)}${H.heb?" · prayers of "+esc(H.heb):""}</div><ul>${its.join("")}</ul></section>`+renderNote(key,short,"h");
+    const inj={},psi=BOOK[key].sections.findIndex(s=>s.lv===2&&/^\d+\. Psalmody$/.test(s.h));
+    if(id==="morning"||id==="evening"){const o=officeItem(cur,id),at=H.items.findIndex(i=>/^Psalmody/.test(i.t))+1;
+      its.splice(Math.max(at,0),0,`<li class="add"><span class="mk">+</span><span>${esc(o.t)}${o.i>=0?`<button class="go" data-f="pt" data-i="${o.i}">Open · ${esc(o.where)}</button>`:""}</span></li>`);
+      if(psi>=0&&o.i>=0)inj[psi]=`<div class="psalmody"><div class="ui pslabel">Today · ${esc(o.where)}</div>${renderSub("pt",o.i,"h")}</div>`;}
+    if(id==="night"){const ni=H.items.find(i=>i.f==="pt"),S=BOOK.pt?BOOK.pt.sections:[],np=S.findIndex(s=>s.lv===2&&s.h==="Night Prayer");
+      const k=ni&&np>=0?S.findIndex((s,j)=>j>np&&s.lv===3&&s.h===ni.s):-1;
+      if(psi>=0&&k>=0&&cur.getUTCDay()!==6)inj[psi]=`<div class="psalmody"><div class="ui pslabel">Tonight · Night Prayer, ${esc(ni.s)}</div>${renderSub("pt",k,"h")}</div>`;}
+    const F=litFlags(cur);
+    v.innerHTML=alerts+`<section class="guide"><h2>${esc(H.title)} · ${esc(H.sub)}</h2><div class="win ui">${esc(win)}${H.heb?" · prayers of "+esc(H.heb):""}</div><ul>${its.join("")}</ul></section>`+renderNote(key,short,"h",inj,F);
+    if(!F.notlent)v.querySelectorAll("tr").forEach(r=>{if(/Leave out in Lent/.test(r.textContent))r.remove()});
   } else if(id==="day"){
     const V=p.C.vic,Z=p.Z;
     const rows=[["Dawn",Z.alot],["Sunrise",Z.sunrise],["Shema by",Z.shma],["Amidah by",Z.tefila],["Midday",Z.chatzot],["Mincha from",Z.minchaG],["Sunset",Z.sunset],["Nightfall",Z.tzeit],["Midnight",Z.chatzotNight]];
@@ -243,6 +281,16 @@ function render(){
   }
 }
 
+function renderSub(key,start,pre){pre=pre||"r";const S=BOOK[key].sections,L=S[start].lv;let out="";
+  for(let i=start;i<S.length;i++){const x=S[i];if(i>start&&x.lv&&x.lv<=L)break;
+    if(x.lv){const H=Math.min(x.lv,4);out+=`<h${H} class="sec" id="${pre}-${key}-${i}">${esc(x.h)}</h${H}>`}out+=x.html}
+  return out}
+function openSub(key,i){
+  const S=BOOK[key].sections;let w="";for(let k=i;k>=0;k--)if(S[k].lv===2){w=S[k].h;break}
+  $("rtitle").textContent=(w?w+" · ":"")+S[i].h;
+  $("rbody").innerHTML=renderSub(key,i);
+  const r=$("reader");r.classList.add("open");r.scrollTop=0;document.body.style.overflow="hidden";$("rclose").focus();
+}
 function openReader(key,s){
   $("rtitle").textContent=BOOK[key].title;
   $("rbody").innerHTML=renderNote(key,false,"r");
@@ -261,6 +309,7 @@ function jump(key,s,own){
 
 document.addEventListener("click",e=>{
   const b=e.target.closest("[data-f]");if(!b)return;e.preventDefault();
+  if(b.dataset.i!=null){openSub(b.dataset.f,+b.dataset.i);return}
   jump(b.dataset.f,b.dataset.s,b.dataset.own==="1");
 });
 $("rclose").addEventListener("click",closeReader);

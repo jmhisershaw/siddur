@@ -13,11 +13,11 @@ hebrew_checked:
 
 *Mincha recalls the afternoon offering (Dan 9:21; Ezra 9:5). Midday Prayer keeps the hours of the Passion. "Peter and John were going up to the Temple at the hour of prayer, the ninth hour" (Acts 3:1). Elijah's prayer on Carmel was answered "at the time of the offering of the minchah" (1 Kgs 18:36).*
 
-◆ = short form (about 5 minutes; can be prayed at a desk in the library)
+◆ = short form (about 5 minutes; can be prayed at your desk)
 
 ---
 
-## 1. Opening ◆
+## 1. Introduction ◆
 | עברית | English |
 | --- | --- |
 | אֱלֹהִים לְהַצִּילֵנִי יְהוָה לְעֶזְרָתִי חוּשָׁה׃<br>*Elohim lehatzileni Adonai le'ezrati chushah.* | O God, come to my aid; O LORD, make haste to help me. (Ps 70:2) |
@@ -30,7 +30,15 @@ hebrew_checked:
 | כְּפִי שֶׁהָיָה בְּרֵאשִׁית וְעַתָּה וְתָמִיד וּלְעוֹלְמֵי עוֹלָמִים. אָמֵן.<br>*Kefi shehayah bereshit ve'atah vetamid ulolmei olamim. amen.* | as it was in the beginning, is now, and ever shall be, world without end. Amen. |
 | הַלְלוּ־יָהּ.<br>*Halelu-Yah.* | Alleluia. *(Leave out in Lent.)* |
 
-## 2. Ashrei ◆
+## 2. Hymn
+
+*A short hymn, if you wish. Morning and Evening Prayer has no midday hour; this one follows its pattern.*
+
+## 3. Psalmody
+
+*Ashrei, then the day's letter of Psalm 119, the Torah psalm the Church prays at the Little Hours.*
+
+### Ashrei ◆
 | עברית | English |
 | --- | --- |
 | אַשְׁרֵי יוֹשְׁבֵי בֵיתֶךָ, עוֹד יְהַלְלוּךָ סֶּלָה.<br>*Ashrei yoshvei veitecha, od yehalelucha selah.* | Happy are those who dwell in your house; they will praise you for ever. Selah. (Ps 84:5) |
@@ -60,8 +68,10 @@ hebrew_checked:
 | תְּהִלַּת יְהוָה יְדַבֶּר פִּי, וִיבָרֵךְ כָּל בָּשָׂר שֵׁם קָדְשׁוֹ לְעוֹלָם וָעֶד.<br>*Tehilat Adonai yedaber pi, vivarech kol basar shem kodsho le'olam va'ed.* | **ת** My mouth shall speak the praise of the LORD, and let all flesh bless his holy name for ever and ever. |
 | וַאֲנַחְנוּ נְבָרֵךְ יָהּ מֵעַתָּה וְעַד עוֹלָם, הַלְלוּ־יָהּ.<br>*Va'anachnu nevarech Yah me'atah ve'ad olam, halelu-Yah.* | We will bless the LORD from now and for ever. Hallelujah! (Ps 115:18) |
 
-> **For the Second Temple scholar.** The MT acrostic lacks a *nun* line. 11QPsᵃ (11Q5) supplies one with אלוהים. The LXX supplies it too, at Ps 144:13 LXX, but with κύριος: πιστὸς κύριος ἐν τοῖς λόγοις αὐτοῦ καὶ ὅσιος ἐν πᾶσι τοῖς ἔργοις αὐτοῦ (CATSS, in the vault's BHSA note on Ps 145:13). The siddur leaves it out, as the MT does. Praying it marks the difference in versions. The Talmud (b. Ber. 4b) says whoever says Ps 145 three times a day is "a son of the world to come," because of its alphabet and verse 16.
+> **The missing *nun* verse.** The MT acrostic lacks a *nun* line. 11QPsᵃ (11Q5) supplies one with אלוהים. The LXX supplies it too, at Ps 144:13 LXX, but with κύριος: πιστὸς κύριος ἐν τοῖς λόγοις αὐτοῦ καὶ ὅσιος ἐν πᾶσι τοῖς ἔργοις αὐτοῦ (CATSS, in the vault's BHSA note on Ps 145:13). The siddur leaves it out, as the MT does. Praying it marks the difference in versions. The Talmud (b. Ber. 4b) says whoever says Ps 145 three times a day is "a son of the world to come," because of its alphabet and verse 16.
 > At meal-times, verse 16 is a good grace for your daughter: open your hand.
+
+*English: Psalm 145, in your Bible.*
 
 > [!music]- Sung: Psalm 145 (Vulgate 144), Exaltabo te (Latin, tone 8G)
 > ![[ps-144-exaltabo.png]]
@@ -69,13 +79,13 @@ hebrew_checked:
 
 ---
 
-## 3. Midday psalm: Psalm 119
+### Psalm 119: the day's letter
 *The Torah psalm, prayed through the week at the Church's Little Hours. Take one letter (eight verses) a day; the 22 letters take about three weeks.*
 
 - **Full:** the day's eight verses.
 - ◆ **Short:** one verse of the day's letter, said slowly, three times.
 
-### Example: א Aleph (Ps 119:1–8)
+#### Example: א Aleph (Ps 119:1–8)
 | עברית | English |
 | --- | --- |
 | אַשְׁרֵי תְמִימֵי־דָרֶךְ הַהֹלְכִים בְּתוֹרַת יְהוָה׃<br>*Ashrei temimei-darech haholchim betorat Adonai.* | Happy are those whose way is blameless, who follow the teaching of the LORD. |
@@ -89,16 +99,28 @@ hebrew_checked:
 
 *All 22 letters: [[11 Psalm 119 by Letter]]. English: NJPS (JPS 1985), via Sefaria.*
 
----
-
-## 4. The Amidah
-- **Full:** [[07 The Amidah]], with Shalom Rav.
-- ◆ **Short:** blessings 1–3, *Havinenu*, then blessings 17–19.
+*English: Psalm 119:1–8, in your Bible.*
 
 ---
 
-## 4-b. Prayer for the Restoration of Zion (optional)
-*After the Amidah, as desired: especially on Thursdays, in the Three Weeks and on Tisha B'Av. Daniel prayed this way for Jerusalem, and Gabriel came to him "at the time of the evening offering", the hour of Mincha (Dan 9:21).*
+## 4. Reading and concluding prayer ◆
+*The short reading of the day from the breviary, or:*
+
+> "Bear one another's burdens, and so fulfil the Torah of the Messiah." (Gal 6:2)
+
+Lord Jesus, at this hour you were lifted up on the cross, and the sun was darkened over the land. Through your Passion give us patience in our work, and draw all people to yourself; you who live and reign for ever and ever. **Amen.**
+
+Let us bless the Lord. — Thanks be to God.
+
+---
+
+## After the Office
+
+*The Amidah is prayed once a day, in the morning. At this hour, when there is time:*
+
+### Prayer for the Restoration of Zion (optional)
+%% when: zion %%
+*As desired: especially on Thursdays, in the Three Weeks and on Tisha B'Av. Daniel prayed this way for Jerusalem, and Gabriel came to him "at the time of the evening offering", the hour of Mincha (Dan 9:21).*
 
 | עברית | English |
 | --- | --- |
@@ -121,18 +143,7 @@ hebrew_checked:
 
 ---
 
-## 5. Short reading and prayer ◆
-*Midday reading from Universalis, or:*
-
-> "Bear one another's burdens, and so fulfil the Torah of the Messiah." (Gal 6:2)
-
-Lord Jesus, at this hour you were lifted up on the cross, and the sun was darkened over the land. Through your Passion give us patience in our work, and draw all people to yourself; you who live and reign for ever and ever. **Amen.**
-
-Let us bless the Lord. — Thanks be to God.
-
----
-
-## Aleinu
+### Aleinu
 *(optional at the close of any hour; traditional at the end of every service). Text: Sefaria, Siddur Ashkenaz (Metsudah, 1981); biblical verses from the BHSA; my translation.*
 
 | עברית | English |
